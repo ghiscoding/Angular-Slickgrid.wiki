@@ -1,0 +1,6 @@
+**Contents**    
+    
+* [Angular-Slickgrid Wiki](/ghiscoding/angular-slickgrid/wiki)
+* Installation
+    * [HOWTO - Step by Step](/ghiscoding/angular-slickgrid/wiki/HOWTO---Step-by-Step)
+    * [NPM Package](/ghiscoding/angular-slickgrid/wiki/Download-and-Install-it)
