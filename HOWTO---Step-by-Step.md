@@ -54,11 +54,10 @@ And finally use it your code, for example let's create a `grid-basic.component.h
 </div>
 ```
 <a name="step4"></a>
-### 4. Customize the styling (requires SASS)
-## Styling
-Load the default Bootstrap theme style and/or customize it to your taste (if you use SASS) with any of the available SASS variables defined in the file [_variables.scss](https://github.com/ghiscoding/angular-slickgrid/blob/master/src/styles/_variables.scss).
+### 4. CSS/SASS Styles
+Load the default Bootstrap theme style and/or customize it to your taste (requires SASS)
 
-### CSS
+#### CSS
 Default compiled `css` (if you use the plain Bootstrap Theme CSS, then add it to your `.angular-cli.json` file)
 ```json
 "styles": [
@@ -69,7 +68,7 @@ Default compiled `css` (if you use the plain Bootstrap Theme CSS, then add it to
 ],
 ```
 
-### SASS (scss)
+#### SASS (scss)
 You could also compile the SASS files with your customization, for that simply take any of the `_variables.scss` (without the `!default` flag, for example: `$grid-border-color: black`) variable file and make sure to import the Bootstrap Theme afterward. For example, you could modify your `style.scss` with the following:
 
 ```scss
