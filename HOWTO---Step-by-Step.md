@@ -55,10 +55,10 @@ And finally use it your code, for example let's create a `grid-basic.component.h
 ```
 <a name="step4"></a>
 ### 4. CSS/SASS Styles
-Load the default Bootstrap theme style and/or customize it to your taste (requires SASS)
+Load the default Bootstrap theme style and/or customize it to your taste (customization requires SASS)
 
 #### CSS
-Default compiled `css` (if you use the plain Bootstrap Theme CSS, then add it to your `.angular-cli.json` file)
+Default compiled `css` (if you use the plain Bootstrap Theme CSS, you could simply add it to your `.angular-cli.json` file and be done with it)
 ```json
 "styles": [
     "../node_modules/bootstrap/dist/css/bootstrap.css",
@@ -69,7 +69,7 @@ Default compiled `css` (if you use the plain Bootstrap Theme CSS, then add it to
 ```
 
 #### SASS (scss)
-You could also compile the SASS files with your customization, for that simply take any of the `_variables.scss` (without the `!default` flag, for example: `$grid-border-color: black`) variable file and make sure to import the Bootstrap Theme afterward. For example, you could modify your `style.scss` with the following:
+You could also compile the SASS files with your own customization, for that simply take any of the [_variables.scss](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/dist/styles/sass/_variables.scss) (without the `!default` flag) variable file and make sure to import the Bootstrap Theme afterward. For example, you could modify your `style.scss` with the following changes:
 
 ```scss
 /* for example, let's change the mouse hover color */
