@@ -149,3 +149,8 @@ export class GridBasicComponent implements OnInit {
   }
 }
 ```
+
+<a name="step6"></a>
+### 6. Explore the Wiki page content
+The last step is really to explore all the pages that are available in this Wiki, all the documentation will be place in here and so you should visit it often. For example a good starter is to look at all the `Grid Options` you can use:
+[Wiki - Grid Options](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/models/gridOption.interface.ts)
