@@ -23,8 +23,13 @@ Then modify your `.angular-cli.json` file with the following Styles and Scripts:
     "../node_modules/slickgrid/slick.dataview.js",
     "../node_modules/slickgrid/slick.grid.js",
     "../node_modules/slickgrid/slick.dataview.js",
+    "../node_modules/slickgrid/plugins/slick.autotooltips.js",
+    "../node_modules/slickgrid/plugins/slick.cellrangedecorator.js",
+    "../node_modules/slickgrid/plugins/slick.cellrangeselector.js",
+    "../node_modules/slickgrid/plugins/slick.cellcopymanager.js",
+    "../node_modules/slickgrid/plugins/slick.cellselectionmodel.js",
+    "../node_modules/slickgrid/plugins/slick.checkboxselectcolumn.js",
     "../node_modules/slickgrid/plugins/slick.rowselectionmodel.js",
-    "../node_modules/slickgrid/controls/slick.pager.js",
     "../node_modules/slickgrid/controls/slick.columnpicker.js"
 ]
 ```
