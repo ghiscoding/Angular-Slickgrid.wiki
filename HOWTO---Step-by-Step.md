@@ -8,7 +8,9 @@ npm install --save angular-slickgrid slickgrid jquery bootstrap font-awesome # o
 <a name="step2"></a>
 ### 2. Modify the `.angular-cli.json` file
 Then modify your `.angular-cli.json` file with the following Styles and Scripts:
-**Note:** The `Scripts` section includes every single controls/plugins, you could exclude some of them if you are sure that you will never use them (for example if you never want to use the column picker, then just delete the `slick.columnpicker.js` file from the `Scripts` list).
+
+**Note:** The `Scripts` section includes every single controls/plugins, however if you wish to exclude some of them since you might never use some functionalities then just don't include them (for example if you never want to use the column picker, then just delete the `slick.columnpicker.js` file from the `Scripts` list).
+
 ```json
 "styles": [
     "../node_modules/bootstrap/dist/css/bootstrap.css",
