@@ -5,3 +5,5 @@
     * [HOWTO - Step by Step](/ghiscoding/angular-slickgrid/wiki/HOWTO---Step-by-Step)
     * [NPM Package](/ghiscoding/angular-slickgrid/wiki/Download-and-Install-it)
     * [CSS/SASS Styling](/ghiscoding/Angular-Slickgrid/wiki/Styling)
+* Interfaces/Models
+    * [Grid Options](/ghiscoding/angular-slickgrid/wiki/grid-options)
