@@ -36,7 +36,6 @@ Then modify your `.angular-cli.json` file with the following Styles and Scripts:
     "../node_modules/slickgrid/plugins/slick.cellrangeselector.js",
     "../node_modules/slickgrid/plugins/slick.cellselectionmodel.js",
     "../node_modules/slickgrid/plugins/slick.checkboxselectcolumn.js",
-    "../node_modules/slickgrid/plugins/slick.draggablegrouping.js",
     "../node_modules/slickgrid/plugins/slick.headerbuttons.js",
     "../node_modules/slickgrid/plugins/slick.headermenu.js",
     "../node_modules/slickgrid/plugins/slick.rowmovemanager.js",
