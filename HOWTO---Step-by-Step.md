@@ -78,7 +78,7 @@ Default compiled `css` (if you use the plain Bootstrap Theme CSS, you could simp
     "../node_modules/bootstrap/dist/css/bootstrap.css",
     "../node_modules/font-awesome/css/font-awesome.css",
     "styles.scss",
-    "../node_modules/angular-slickgrid/styles/css/slickgrid-theme-bootstrap.css"
+    "../node_modules/angular-slickgrid/styles/dist/css/slickgrid-theme-bootstrap.css"
 ],
 ```
 
