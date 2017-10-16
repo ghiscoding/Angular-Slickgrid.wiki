@@ -3,7 +3,7 @@
 
 A good example of a `Formatter` could be a column name `isActive` which is a `boolean` field with input data of as `True` or `False`. User would prefer to simply see a checkbox as a visual indication representing the `True` flag, for this behavior you can use `Formatters.checkmark` which will use `Font-Awesome` icon of `fa-check` when `True` or an empty string when `False`.
 
-For a UI sample, scroll down below.
+For a [UI sample](/ghiscoding/Angular-Slickgrid/wiki/Formatters#ui-sample), scroll down below.
 
 ### Provided Formatters
 `Angular-Slickgrid` ships with a few `Formatters` by default which helps with common fields. 
@@ -64,4 +64,4 @@ const myCustomCheckboxFormatter: Formatter = (row: number, cell: number, value: 
 If you need to add more complex to a `Formatter`, you can take a look at the [percentCompleteBar](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/formatters/percentCompleteBarFormatter.ts) `Formatter` for more inspiration.
 
 ## UI Sample
-![Default Slickgrid Example](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/screenshots/formatters.png)
+![Default Slickgrid Example](/ghiscoding/Angular-Slickgrid/screenshots/formatters.png)
