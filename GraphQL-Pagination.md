@@ -1,0 +1,44 @@
+### With cursor
+With cursor, the query can have 4 arguments: 
+- `first`: integer representing how many rows of data to get from the start of dataset
+- `after`: pull data starting at `cursor` "x", where "x" is the last item `cursor`
+- `last`: integer representing how many rows of data to get from the end of dataset
+- `before`: pull data before a `cursor` "x", where "x" is the last item `cursor`
+
+For example
+```javascript
+  users (first:20, after:"YXJyYXljb25uZWN0aW9uOjM=") {
+    totalCount
+    pageInfo {
+      hasNextPage
+      endCursor
+    }
+    edges {
+      cursor
+      node {
+        name
+        gender
+      }
+    }
+  }
+```
+
+### Without cursor
+Without cursor, the query can have 3 arguments:
+- `first`: integer representing how many rows of data to get from the start of dataset
+- `last`: integer representing how many rows of data to get from the end of dataset
+- `offset`: integer representing how many to skip 
+
+For example
+```javascript
+  users (first:20, offset: 10) {
+    totalCount
+    pageInfo {
+      hasNextPage
+    }
+    nodes {
+      name
+      gender
+    }
+  }
+```
