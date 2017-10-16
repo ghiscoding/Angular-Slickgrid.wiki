@@ -64,4 +64,4 @@ const myCustomCheckboxFormatter: Formatter = (row: number, cell: number, value: 
 If you need to add more complex to a `Formatter`, you can take a look at the [percentCompleteBar](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/formatters/percentCompleteBarFormatter.ts) `Formatter` for more inspiration.
 
 ## UI Sample
-![Default Slickgrid Example](/ghiscoding/Angular-Slickgrid/screenshots/formatters.png)
+![Default Slickgrid Example](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/screenshots/formatters.png)
