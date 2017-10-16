@@ -7,9 +7,9 @@ The service supports with/without cursor, the GraphQL query output will be diffe
 #### With cursor
 With cursor, the query can have 4 arguments: 
 - `first`: integer representing how many do we want to pull starting from the start
-- `after`: string representing the `cursor` to query after
+- `after`: pull data starting at `cursor` "x", where "x" is the last item `cursor`
 - `last`: integer representing how many do we want to pull starting from the end
-- `before`: string representing the `cursor` to query before
+- `before`: pull data before a `cursor` "x", where "x" is the last item `cursor`
 
 For example
 ```javascript
