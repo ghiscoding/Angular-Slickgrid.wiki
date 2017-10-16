@@ -1,4 +1,4 @@
-### With cursor
+### With Cursor
 With cursor, the query can have 4 arguments: 
 - `first`: integer representing how many rows of data to get from the start of dataset
 - `after`: pull data starting at `cursor` "x", where "x" is the last item `cursor`
@@ -23,7 +23,7 @@ For example
   }
 ```
 
-### Without cursor
+### Without Cursor
 Without cursor, the query can have 3 arguments:
 - `first`: integer representing how many rows of data to get from the start of dataset
 - `last`: integer representing how many rows of data to get from the end of dataset
