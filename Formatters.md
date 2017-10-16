@@ -34,8 +34,8 @@ export class GridBasicComponent implements OnInit {
 - `dateTimeIso` : represents a Date in ISO format & time in 24hrs (YYYY-MM-DD h:mm:ss) 
 - `dateTimeIsoAmPm` : represents a Date in ISO format & time am/pm (YYYY-MM-DD h:mm:ss a) 
 - `dateUs` : represents a Date in US format (MM/DD/YYYY)
-- `dateTimeUs` : represents a Date in ISO format & time in 24hrs(MM/DD/YYYY h:mm:ss) 
+- `dateTimeUs` : represents a Date in ISO format & time in 24hrs (MM/DD/YYYY h:mm:ss) 
 - `dateTimeUsAmPm` : represents a Date in ISO format & time am/pm (MM/DD/YYYY h:mm:ss a) 
 - `percentComplete` : takes a percentage value (0-100%), displays a bar following this logic (`red`: < 30%, `grey`: < 70%, `green`: >= 70%)
-- `percentCompleteBar` : same as `percentComplete` but uses [Bootstrap - Progress Bar](https://getbootstrap.com/docs/3.3/components/#progress-label) with `%` label.
+- `percentCompleteBar` : same as `percentComplete` but uses [Bootstrap - Progress Bar with label](https://getbootstrap.com/docs/3.3/components/#progress-label).
 - `yesNo` : from a `boolean` value, it will display `Yes` or `No` as text
