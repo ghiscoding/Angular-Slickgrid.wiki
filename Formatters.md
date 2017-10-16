@@ -6,7 +6,24 @@ A good example of a `Formatter` could be a column name `isActive` which is a `bo
 For a UI sample, scroll down below.
 
 ### Provided Formatters
-`Angular-Slickgrid` ships with a few `Formatters` by default which helps with common fields. To use any of them, you need to import `Formatters` and in the `columnDefinitions`, you then add a `formatter: Formatters.checkmark` (replace `checkmark` by the formatter you want to call) to the column you want to use formatter (as shown below).
+`Angular-Slickgrid` ships with a few `Formatters` by default which helps with common fields. 
+
+#### List of provided `Formatters`
+- `checkbox` : a simple HTML checkbox (it's preferable to use `checkmark` for a better UI)
+- `checkmark` : uses Font-Awesome (fa-check) 
+- `dateIso` : represents a Date in ISO format (YYYY-MM-DD)
+- `dateTimeIso` : represents a Date in ISO format & time in 24hrs (YYYY-MM-DD h:mm:ss) 
+- `dateTimeIsoAmPm` : represents a Date in ISO format & time am/pm (YYYY-MM-DD h:mm:ss a) 
+- `dateUs` : represents a Date in US format (MM/DD/YYYY)
+- `dateTimeUs` : represents a Date in ISO format & time in 24hrs (MM/DD/YYYY h:mm:ss) 
+- `dateTimeUsAmPm` : represents a Date in ISO format & time am/pm (MM/DD/YYYY h:mm:ss a) 
+- `percentComplete` : takes a percentage value (0-100%), displays a bar following this logic:
+   - `red`: < 30%, `grey`: < 70%, `green`: >= 70%
+- `percentCompleteBar` : same as `percentComplete` but uses [Bootstrap - Progress Bar with label](https://getbootstrap.com/docs/3.3/components/#progress-label).
+- `yesNo` : from a `boolean` value, it will display `Yes` or `No` as text
+
+#### Usage
+To use any of them, you need to import `Formatters` from `Angular-Slickgrid` and add a `formatter: ...` in your column definitions as shown below:
 ```javascript
 import { Formatters } from 'angular-slickgrid/angular-slickgrid';
 
@@ -27,20 +44,6 @@ export class GridBasicComponent implements OnInit {
   }
 }
 ```
-
-#### List of provided `Formatters`
-- `checkbox` : a simple HTML checkbox (it's preferable to use `checkmark` for a better UI)
-- `checkmark` : uses Font-Awesome (fa-check) 
-- `dateIso` : represents a Date in ISO format (YYYY-MM-DD)
-- `dateTimeIso` : represents a Date in ISO format & time in 24hrs (YYYY-MM-DD h:mm:ss) 
-- `dateTimeIsoAmPm` : represents a Date in ISO format & time am/pm (YYYY-MM-DD h:mm:ss a) 
-- `dateUs` : represents a Date in US format (MM/DD/YYYY)
-- `dateTimeUs` : represents a Date in ISO format & time in 24hrs (MM/DD/YYYY h:mm:ss) 
-- `dateTimeUsAmPm` : represents a Date in ISO format & time am/pm (MM/DD/YYYY h:mm:ss a) 
-- `percentComplete` : takes a percentage value (0-100%), displays a bar following this logic:
-   - `red`: < 30%, `grey`: < 70%, `green`: >= 70%
-- `percentCompleteBar` : same as `percentComplete` but uses [Bootstrap - Progress Bar with label](https://getbootstrap.com/docs/3.3/components/#progress-label).
-- `yesNo` : from a `boolean` value, it will display `Yes` or `No` as text
 
 ## Custom Formatter
 You could also create your own custom `Formatter` by simply following the structure shown below.
