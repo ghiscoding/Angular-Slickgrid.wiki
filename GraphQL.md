@@ -1,1 +1,3 @@
-it's coming
+OData Backend Service to get data from a backend server with OData.
+
+This service is in the work... it's coming, stay tuned... 
