@@ -5,7 +5,13 @@ This service is in the work... it's coming, stay tuned...
 The service supports with/without cursor, the GraphQL query output will be different depending on what the flag is set to.
 
 #### With cursor
-With cursor, the query can have 4 arguments (`first`, `after`, `last`, `before`), for example:
+With cursor, the query can have 4 arguments: 
+- `first`: integer representing how many do we want to pull starting from the start
+- `after`: string representing the `cursor` to query after
+- `last`: integer representing how many do we want to pull starting from the end
+- `before`: string representing the `cursor` to query before
+
+For example
 ```javascript
   users (first:20, after:"YXJyYXljb25uZWN0aW9uOjM=") {
     totalCount
@@ -24,7 +30,12 @@ With cursor, the query can have 4 arguments (`first`, `after`, `last`, `before`)
 ```
 
 #### Without cursor
-Without cursor, the query can have 3 arguments (`first`, `last`, `offset`), for example:
+Without cursor, the query can have 3 arguments:
+- `first`: integer representing how many do we want to pull starting from the start
+- `last`: integer representing how many do we want to pull starting from the end
+- `offset`: integer representing how many to skip 
+
+For example
 ```javascript
   users (first:20, offset: 10) {
     totalCount
