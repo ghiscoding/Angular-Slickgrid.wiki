@@ -40,3 +40,18 @@ export class GridBasicComponent implements OnInit {
    - `red`: < 30%, `grey`: < 70%, `green`: >= 70%
 - `percentCompleteBar` : same as `percentComplete` but uses [Bootstrap - Progress Bar with label](https://getbootstrap.com/docs/3.3/components/#progress-label).
 - `yesNo` : from a `boolean` value, it will display `Yes` or `No` as text
+
+### Custom Formatter
+You could also create your own custom `Formatter` by simply following the structure shown below.
+
+#### TypeScript signature Type
+```javascript
+export type Formatter = (row: number, cell: number, value: any, columnDef: Column, dataContext: any) => string;
+```
+
+#### Example of a Custom Formatter
+```javascript
+// create a custom Formatter with the Formatter type
+// this example displays the Font-Awesome (fire) icon when `True` or (snowflake) when `False`
+const myCustomCheckboxFormatter: Formatter = (row: number, cell: number, value: any, columnDef: any, dataContext: any) =>
+  value ? `<i class="fa fa-fire" aria-hidden="true"></i>` : '<i class="fa fa-snowflake-o" aria-hidden="true"></i>';
