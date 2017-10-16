@@ -6,9 +6,9 @@ The service supports with/without cursor, the GraphQL query output will be diffe
 
 #### With cursor
 With cursor, the query can have 4 arguments: 
-- `first`: integer representing how many do we want to pull starting from the start
+- `first`: integer representing how many rows of data to get from the start of dataset
 - `after`: pull data starting at `cursor` "x", where "x" is the last item `cursor`
-- `last`: integer representing how many do we want to pull starting from the end
+- `last`: integer representing how many rows of data to get from the end of dataset
 - `before`: pull data before a `cursor` "x", where "x" is the last item `cursor`
 
 For example
@@ -31,8 +31,8 @@ For example
 
 #### Without cursor
 Without cursor, the query can have 3 arguments:
-- `first`: integer representing how many do we want to pull starting from the start
-- `last`: integer representing how many do we want to pull starting from the end
+- `first`: integer representing how many rows of data to get from the start of dataset
+- `last`: integer representing how many rows of data to get from the end of dataset
 - `offset`: integer representing how many to skip 
 
 For example
