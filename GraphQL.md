@@ -2,9 +2,9 @@ OData Backend Service to get data from a backend server with OData.
 
 This service is in the work... it's coming, stay tuned... 
 
-## Alpha version
+## Beta version
 
-The service supports with/without cursor, the GraphQL query output will be different depending on what the flag is set to.
+The service will supports with/without cursor (currently tested without cursor), the GraphQL query output will be different depending on what the flag is set to.
 
 #### With cursor
 With cursor, the query can have 4 arguments: 
