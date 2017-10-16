@@ -40,7 +40,7 @@ export class GridBasicComponent implements OnInit {
 - `percentCompleteBar` : same as `percentComplete` but uses [Bootstrap - Progress Bar with label](https://getbootstrap.com/docs/3.3/components/#progress-label).
 - `yesNo` : from a `boolean` value, it will display `Yes` or `No` as text
 
-### Custom Formatter
+## Custom Formatter
 You could also create your own custom `Formatter` by simply following the structure shown below.
 
 #### TypeScript signature Type
