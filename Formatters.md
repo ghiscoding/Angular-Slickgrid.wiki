@@ -1,7 +1,7 @@
 ### Definition
-`Formatters` are functions use to change and format the displayed data in the grid. Please note that they are not affecting the input data, only the displayed data in the grid changes (what shows up in the grid). 
+`Formatters` are functions use to change and format the displayed data in the grid. Please note that they are not affecting the input data, only the displayed data in the grid will be styled differently (what shows up in the grid). 
 
-A good example of a `Formatter` could be a column name `isActive` which is a `boolean` field with input data of as `True` or `False`. User would prefer to simply see a checkbox as a visual indication representing the `True` flag, for this behavior you can use `Formatters.checkmark` which will use `Font-Awesome` icon of `fa-check` when `True` or an empty string when `False`.
+A good example of a `Formatter` could be a column name `isActive` which is a `boolean` field with input data as `True` or `False`. User would prefer to simply see a checkbox as a visual indication representing the `True` flag, for this behavior you can use `Formatters.checkmark` which will use [Font-Awesome](http://fontawesome.io/icons/) icon of `fa-check` when `True` or an empty string when `False`.
 
 For a [UI sample](/ghiscoding/Angular-Slickgrid/wiki/Formatters#ui-sample), scroll down below.
 
@@ -10,7 +10,7 @@ For a [UI sample](/ghiscoding/Angular-Slickgrid/wiki/Formatters#ui-sample), scro
 
 #### List of provided `Formatters`
 - `checkbox` : a simple HTML checkbox (it's preferable to use `checkmark` for a better UI)
-- `checkmark` : uses Font-Awesome (fa-check) 
+- `checkmark` : uses Font-Awesome [(fa-check)](http://fontawesome.io/icon/check/)
 - `dateIso` : represents a Date in ISO format (YYYY-MM-DD)
 - `dateTimeIso` : represents a Date in ISO format & time in 24hrs (YYYY-MM-DD h:mm:ss) 
 - `dateTimeIsoAmPm` : represents a Date in ISO format & time am/pm (YYYY-MM-DD h:mm:ss a) 
