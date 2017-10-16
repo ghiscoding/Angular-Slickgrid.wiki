@@ -31,11 +31,11 @@ export class GridBasicComponent implements OnInit {
 - `checkbox` : a simple HTML checkbox (it's preferable to use `checkmark` for a better UI)
 - `checkmark` : uses Font-Awesome (fa-check) 
 - `dateIso` : represents a Date in ISO format (YYYY-MM-DD)
-- `dateTimeIso` : represents a Date in ISO format and time in 24hrs (YYYY-MM-DD h:mm:ss) 
-- `dateTimeIsoAmPm` : represents a Date in ISO format and time in AM/PM (YYYY-MM-DD h:mm:ss a) 
+- `dateTimeIso` : represents a Date in ISO format & time in 24hrs (YYYY-MM-DD h:mm:ss) 
+- `dateTimeIsoAmPm` : represents a Date in ISO format & time in AM/PM (YYYY-MM-DD h:mm:ss a) 
 - `dateUs` : represents a Date in US format (MM/DD/YYYY)
-- `dateTimeUs` : represents a Date in ISO format and time in 24 hours format (MM/DD/YYYY h:mm:ss) 
-- `dateTimeUsAmPm` : represents a Date in ISO format and time in AM/PM format (MM/DD/YYYY h:mm:ss a) 
-- `percentComplete` : takes a percentage value (0-100%) and displays a bar following this logic (`red`: < 30%, `grey`: < 70%, `green`: >= 70%)
+- `dateTimeUs` : represents a Date in ISO format & time in 24 hours format (MM/DD/YYYY h:mm:ss) 
+- `dateTimeUsAmPm` : represents a Date in ISO format & time in AM/PM format (MM/DD/YYYY h:mm:ss a) 
+- `percentComplete` : takes a percentage value (0-100%), displays a bar following this logic (`red`: < 30%, `grey`: < 70%, `green`: >= 70%)
 - `percentCompleteBar` : same as `percentComplete` but uses [Bootstrap - Progress Bar](https://getbootstrap.com/docs/3.3/components/#progress-label) with `%` label.
 - `yesNo` : from a `boolean` value, it will display `Yes` or `No` as text
