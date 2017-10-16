@@ -54,3 +54,6 @@ export type Formatter = (row: number, cell: number, value: any, columnDef: Colum
 // this example displays the Font-Awesome (fire) icon when `True` or (snowflake) when `False`
 const myCustomCheckboxFormatter: Formatter = (row: number, cell: number, value: any, columnDef: any, dataContext: any) =>
   value ? `<i class="fa fa-fire" aria-hidden="true"></i>` : '<i class="fa fa-snowflake-o" aria-hidden="true"></i>';
+```
+#### More Complex Example
+If you need to add more complex to a `Formatter`, you can take a look at the [percentCompleteBar](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/formatters/percentCompleteBarFormatter.ts) `Formatter` for more inspiration.
