@@ -7,3 +7,5 @@
     * [CSS/SASS Styling](/ghiscoding/Angular-Slickgrid/wiki/Styling)
 * Interfaces/Models
     * [Grid Options](/ghiscoding/Angular-Slickgrid/blob/master/src/models/gridOption.interface.ts)
+* Features
+    * [Formatters](/ghiscoding/Angular-Slickgrid/wiki/Formatters)
