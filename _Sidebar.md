@@ -9,3 +9,6 @@
     * [Grid Options](/ghiscoding/Angular-Slickgrid/blob/master/src/models/gridOption.interface.ts)
 * Column Functionalities
     * [Formatters](/ghiscoding/Angular-Slickgrid/wiki/Formatters)
+* Backend Services
+    * [OData](/ghiscoding/Angular-Slickgrid/wiki/OData)
+    * [GraphQL](/ghiscoding/Angular-Slickgrid/wiki/GraphQL)
