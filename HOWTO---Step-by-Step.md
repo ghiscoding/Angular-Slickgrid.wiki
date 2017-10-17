@@ -78,7 +78,7 @@ Default compiled `css` (if you use the plain Bootstrap Theme CSS, you could simp
     "../node_modules/bootstrap/dist/css/bootstrap.css",
     "../node_modules/font-awesome/css/font-awesome.css",
     "styles.css",
-    "../node_modules/angular-slickgrid/dist/styles/css/slickgrid-theme-bootstrap.css"
+    "../node_modules/angular-slickgrid/styles/css/slickgrid-theme-bootstrap.css"
 ],
 ```
 
@@ -91,7 +91,7 @@ $cell-odd-background-color: lightyellow;
 $selected-hover-color: lightgreen;
 
 /* make sure to add the @import the SlickGrid Bootstrap Theme AFTER the variables changes */
-@import '../node_modules/angular-slickgrid/dist/styles/sass/slickgrid-theme-bootstrap.scss';
+@import '../node_modules/angular-slickgrid/styles/sass/slickgrid-theme-bootstrap.scss';
 ```
 
 <a name="step5"></a>
