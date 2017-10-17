@@ -91,7 +91,7 @@ $cell-odd-background-color: lightyellow;
 $selected-hover-color: lightgreen;
 
 /* make sure to add the @import the SlickGrid Bootstrap Theme AFTER the variables changes */
-@import '../node_modules/angular-slickgrid/styles/sass/slickgrid-theme-bootstrap.scss';
+@import '../node_modules/angular-slickgrid/dist/styles/sass/slickgrid-theme-bootstrap.scss';
 ```
 
 <a name="step5"></a>
