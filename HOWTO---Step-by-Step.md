@@ -15,7 +15,7 @@ Then modify your `.angular-cli.json` file with the following Styles and Scripts:
 "styles": [
     "../node_modules/bootstrap/dist/css/bootstrap.css",
     "../node_modules/font-awesome/css/font-awesome.css",
-    "styles.scss"
+    "styles.css"
 ],
 "scripts": [
     "../node_modules/jquery/dist/jquery.js",
@@ -77,7 +77,7 @@ Default compiled `css` (if you use the plain Bootstrap Theme CSS, you could simp
 "styles": [
     "../node_modules/bootstrap/dist/css/bootstrap.css",
     "../node_modules/font-awesome/css/font-awesome.css",
-    "styles.scss",
+    "styles.css",
     "../node_modules/angular-slickgrid/dist/styles/css/slickgrid-theme-bootstrap.css"
 ],
 ```
