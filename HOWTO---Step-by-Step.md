@@ -120,8 +120,7 @@ export class GridBasicComponent implements OnInit {
     ];
     this.gridOptions = {
       enableAutoResize: true,       // true by default
-      enableCellNavigation: true,
-      sortable: true,
+      enableCellNavigation: true
     };
 
     // fill the dataset with your data
