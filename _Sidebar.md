@@ -4,7 +4,7 @@
 * Installation
     * [HOWTO - Step by Step](/ghiscoding/angular-slickgrid/wiki/HOWTO---Step-by-Step)
     * [NPM Package](/ghiscoding/angular-slickgrid/wiki/Download-and-Install-it)
-    * [CSS/SASS Styling](/ghiscoding/Angular-Slickgrid/wiki/Styling)
+    * [CSS / SASS Styling](/ghiscoding/Angular-Slickgrid/wiki/Styling)
 * Interfaces/Models
     * [Grid Options](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/gridOption.interface.ts)
 * Column Functionalities
