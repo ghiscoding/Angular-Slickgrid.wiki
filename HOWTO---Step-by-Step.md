@@ -44,31 +44,7 @@ Then modify your `.angular-cli.json` file with the following Styles and Scripts:
 ```
 
 <a name="step3"></a>
-### 3. Include it in your App Module
-
-Include `AngularSlickgridModule` in your App Module (app.module.ts)
-```javascript
-import { AngularSlickgridModule } from 'angular-slickgrid';
-
-@NgModule({
-  declarations: [AppComponent],
-  imports: [AngularSlickgridModule],
-  bootstrap: [AppComponent]
-})
-export class AppModule { }
-```
-And finally use it your code, for example let's create a `grid-basic.component.html` example.
-```html
-<div class="container">
-  <angular-slickgrid gridId="grid1"
-            [columnDefinitions]="columnDefinitions"
-            [gridOptions]="gridOptions"
-            [dataset]="dataset">
-  </angular-slickgrid>
-</div>
-```
-<a name="step4"></a>
-### 4. CSS/SASS Styles
+### 3. CSS/SASS Styles
 Load the default Bootstrap theme style and/or customize it to your taste (customization requires SASS)
 
 #### CSS
@@ -92,6 +68,31 @@ $selected-hover-color: lightgreen;
 
 /* make sure to add the @import the SlickGrid Bootstrap Theme AFTER the variables changes */
 @import '../node_modules/angular-slickgrid/styles/sass/slickgrid-theme-bootstrap.scss';
+```
+
+<a name="step4"></a>
+### 4. Include it in your App Module
+
+Include `AngularSlickgridModule` in your App Module (app.module.ts)
+```javascript
+import { AngularSlickgridModule } from 'angular-slickgrid';
+
+@NgModule({
+  declarations: [AppComponent],
+  imports: [AngularSlickgridModule],
+  bootstrap: [AppComponent]
+})
+export class AppModule { }
+```
+And finally use it your code, for example let's create a `grid-basic.component.html` example.
+```html
+<div class="container">
+  <angular-slickgrid gridId="grid1"
+            [columnDefinitions]="columnDefinitions"
+            [gridOptions]="gridOptions"
+            [dataset]="dataset">
+  </angular-slickgrid>
+</div>
 ```
 
 <a name="step5"></a>
