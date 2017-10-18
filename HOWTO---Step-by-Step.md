@@ -48,7 +48,7 @@ Then modify your `.angular-cli.json` file with the following Styles and Scripts:
 
 Include `AngularSlickgridModule` in your App Module (app.module.ts)
 ```javascript
-import { AngularSlickgridModule } from 'angular-slickgrid/angular-slickgrid';
+import { AngularSlickgridModule } from 'angular-slickgrid';
 
 @NgModule({
   declarations: [AppComponent],
@@ -99,7 +99,7 @@ $selected-hover-color: lightgreen;
 and then configure the Column Definitions, Grid Options and pass a Dataset to the grid:
 ```javascript
 import { Component, OnInit } from '@angular/core';
-import { Column, GridOption } from 'angular-slickgrid/angular-slickgrid';
+import { Column, GridOption } from 'angular-slickgrid';
 
 @Component({
   templateUrl: './grid-basic.component.html'
