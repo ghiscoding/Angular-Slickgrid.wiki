@@ -25,7 +25,7 @@ For a [UI sample](/ghiscoding/Angular-Slickgrid/wiki/Formatters#ui-sample), scro
 #### Usage
 To use any of them, you need to import `Formatters` from `Angular-Slickgrid` and add a `formatter: ...` in your column definitions as shown below:
 ```javascript
-import { Formatters } from 'angular-slickgrid/angular-slickgrid';
+import { Formatters } from 'angular-slickgrid';
 
 export class GridBasicComponent implements OnInit {
   columnDefinitions: Column[];
