@@ -44,7 +44,7 @@ Then modify your `.angular-cli.json` file with the following Styles and Scripts:
 ```
 
 <a name="step3"></a>
-### 3. CSS/SASS Styles
+### 3. CSS / SASS Styles
 Load the default Bootstrap theme style and/or customize it to your taste (customization requires SASS)
 
 #### CSS
