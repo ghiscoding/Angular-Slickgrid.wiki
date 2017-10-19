@@ -4,7 +4,7 @@ The implementation of a GraphQL Service requires a certain structure to follow f
 The sorting uses `orderBy` as per this [GitHub Suggestion](https://github.com/graphql/graphql-relay-js/issues/20#issuecomment-220494222) of a Facebook employee. The query will have this argument:
 - `orderBy`: array of sorting object (see below)
   - `sort`: field name to sort
-  - `direction`: a GraphQL enum that can have 1 of these choices:
+  - `direction`: a GraphQL enum (server side) that can have 1 of these choices:
     - `ASC`, `DESC`
 
 **Note:** the `orderBy` order is following the order of how the filter objects were entered in the array.
