@@ -12,7 +12,7 @@ The filtering uses `filterBy` with a structure which we think is flexible enough
  
 For example
 ```javascript
-  users (first: 20, offset: 10, orderBy: [{sort: lastName, direction: ASC}, {sort: firstName, direction: DESC}]) {
+  users (first: 20, offset: 10, filterBy: [{fieldName: lastName, fieldOperator: '*', fieldValue: 'Jo'}]) {
     totalCount
     pageInfo {
       hasNextPage
