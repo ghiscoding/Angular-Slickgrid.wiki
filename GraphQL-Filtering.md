@@ -5,7 +5,8 @@ The filtering uses `filterBy` with a structure which we think is flexible enough
 - `filterBy`: array of filter object (see below)
   - `fieldName`: field name to filter
   - `fieldOperator`: a GraphQL enum (server side) that can have 1 of these choices
-    - `<`, `>`, `>=`, `<`, `<=`, `<>`, `!=`, `=`, `==`, `*`, `IN`, `NIN`
+    - `<`, `>`, `>=`, `<`, `<=`, `<>`, `!=`, `=`, `==`, `*`, `.*`, `IN`, `NIN`
+      - `.*` is for string that endsWith
   - `fieldValue`: field value
 
 **Note:** the `filterBy` order is following the order of how the filter objects were entered in the array.
