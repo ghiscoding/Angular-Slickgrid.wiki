@@ -1,7 +1,7 @@
 The implementation of a GraphQL Service requires a certain structure to follow for `Angular-Slickgrid` to work correctly (it will fail if your structure is any different than what is shown below).
 
 ### orderBy
-The sorting uses `orderBy` as per this [GitGub Suggestion](https://github.com/graphql/graphql-relay-js/issues/20#issuecomment-220494222) of a Facebook employee. The query will have this argument:
+The sorting uses `orderBy` as per this [GitHub Suggestion](https://github.com/graphql/graphql-relay-js/issues/20#issuecomment-220494222) of a Facebook employee. The query will have this argument:
 - `orderBy`: array of sorting object (see below)
   - `sort`: field name to sort
   - `direction`: `ASC` or `DESC` (must be an `enum` type on server side with those 2 values)
