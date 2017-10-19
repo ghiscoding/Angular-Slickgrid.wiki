@@ -6,8 +6,8 @@ The filtering uses `filterBy` with a structure which we think is flexible enough
   - `field`: field name to filter
   - `operator`: a GraphQL enum (server side) that can have 1 of these choices (`=` when empty)
     - `<`, `>`, `>=`, `<`, `<=`, `<>`, `!=`, `=`, `==`, `*.`, `.*`, `IN`, `NIN`
-      - `.*` is for string that startsWith (Hello* => matches "Hello Word")
-      - `*.` is for string that endsWith (*Doe => matches: "John Doe")
+      - `.*` is for string that startsWith (`Hello*` => matches "Hello Word")
+      - `*.` is for string that endsWith (`*Doe` => matches: "John Doe")
       - `IN` and `NIN` (Not IN) are mainly used for multi-select filtering
   - `filter`: search filter value
 
