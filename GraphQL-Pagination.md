@@ -22,7 +22,7 @@ For example
   }
 ```
 
-### With Cursor
+### With Cursor (not supported yet)
 Pagination with cursor, the query can have any of the 4 arguments:
 - `first`: integer representing how many rows of data to get from the start of dataset
 - `after`: pull data starting at `cursor` "x", where "x" is the last item `cursor`
