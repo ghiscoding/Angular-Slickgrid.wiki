@@ -10,15 +10,15 @@ The sorting uses `orderBy` as per this [GitGub Suggestion](https://github.com/gr
  
 For example
 ```javascript
-  users (first:20, offset: 10, orderBy:[{sort: emailAddress, direction: ASC}, {sort: accountNumber, direction: DESC}]) {
+  users (first: 20, offset: 10, orderBy: [{sort: lastName, direction: ASC}, {sort: firstName, direction: DESC}]) {
     totalCount
     pageInfo {
       hasNextPage
     }
     nodes {
       name
-      emailAddress
-      accountNumber
+      firstName
+      lastName
       gender
     }
   }
