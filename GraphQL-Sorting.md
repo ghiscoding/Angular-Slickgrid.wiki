@@ -6,7 +6,7 @@ The sorting uses `orderBy` as per this [GitHub Suggestion](https://github.com/gr
   - `sort`: field name to sort
   - `direction`: `ASC` or `DESC` (must be an `enum` GraphQL Type on server side between these 2 values)
 
-**Note:** the sort is following the order of how the sort object are entered in the array.
+**Note:** the `orderBy` order is following the order of how the filter objects were entered in the array.
  
 For example
 ```javascript
