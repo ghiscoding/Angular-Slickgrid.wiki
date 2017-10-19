@@ -13,3 +13,4 @@
     * [OData](/ghiscoding/Angular-Slickgrid/wiki/OData)
     * [GraphQL](/ghiscoding/Angular-Slickgrid/wiki/GraphQL)
       * [Pagination](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Pagination)
+      * [Sorting](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Sorting)
