@@ -1,6 +1,6 @@
 The implementation of a GraphQL Service requires a certain structure to follow for `Angular-Slickgrid` to work correctly (it will fail if your structure is any different than what is shown below).
 
-**NOTE** Since this is still in beta testing, only the (without cursor) is supported. 
+**NOTE** Since this is still in beta testing, only the option (without cursor) is currently supported. 
 
 ### Without Cursor
 Pagination without cursor, this is the simplest implementation and is what we use on our side. The query can have any of the 3 arguments:
