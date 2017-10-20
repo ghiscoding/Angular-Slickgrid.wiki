@@ -48,7 +48,7 @@ export class GridBasicComponent implements OnInit {
 ## Custom Formatter
 You could also create your own custom `Formatter` by simply following the structure shown below.
 
-#### TypeScript signature Type
+#### TypeScript function signature
 ```javascript
 export type Formatter = (row: number, cell: number, value: any, columnDef: Column, dataContext: any) => string;
 ```
