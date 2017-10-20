@@ -13,7 +13,8 @@ The filtering uses `filterBy` with a structure which we think is flexible enough
 
 **Note:** the `filterBy` order is following the order of how the filter objects were entered in the array.
  
-For example, a filter that would search for a firstName that starts with "John" (matches: "John", "Johnny")
+For example, a filter that would search for a firstName that starts with "John"
+- matches: "John", "Johnny", ...
 ```javascript
   users (first: 20, offset: 10, filterBy: [{field: lastName, operator: '.*', filter: 'John'}]) {
     totalCount
