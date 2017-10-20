@@ -6,7 +6,7 @@ The filtering uses `filterBy` with a structure which we think is flexible enough
   - `field`: field name to filter
   - `value`: search filter value
   - `operator`: a GraphQL enum (server side) that can have 1 of these choices (`=` when empty)
-    - `lt`, `le`, `gt`, `ge`, `ne`, `eq`, `startsWith`, `endsWith`, `IN`, `NIN`
+    - `LT`, `LE`, `GT`, `GE`, `NE`, `EQ`, `StartsWith`, `EndsWith`, `IN`, `NIN`
       - `IN` and `NIN` (Not IN) are mainly used for multi-select filtering
 
 **Note:** the `filterBy` order is following the order of how the filter objects were entered in the array.
