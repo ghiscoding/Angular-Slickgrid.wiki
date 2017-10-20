@@ -9,14 +9,14 @@ The filtering uses `filterBy` with a structure which we think is flexible enough
       - `.*` is for string that startsWith (`Hello*` => matches "Hello Word")
       - `*.` is for string that endsWith (`*Doe` => matches: "John Doe")
       - `IN` and `NIN` (Not IN) are mainly used for multi-select filtering
-  - `filter`: search filter value
+  - `value`: search filter value
 
 **Note:** the `filterBy` order is following the order of how the filter objects were entered in the array.
  
 For example, a filter that would search for a firstName that starts with "John"
 - matches: "John", "Johnny", ...
 ```javascript
-  users (first: 20, offset: 10, filterBy: [{field: lastName, operator: '.*', filter: 'John'}]) {
+  users (first: 20, offset: 10, filterBy: [{field: lastName, operator: '.*', value: 'John'}]) {
     totalCount
     pageInfo {
       hasNextPage
