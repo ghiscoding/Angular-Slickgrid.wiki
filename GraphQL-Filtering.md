@@ -15,7 +15,7 @@ The filtering uses `filterBy` with a structure which we think is flexible enough
 For example, a filter that would search for a firstName that starts with "John"
 - matches: "John", "Johnny", ...
 ```javascript
-  users (first: 20, offset: 10, filterBy: [{field: lastName, operator: StartsWith, value: 'John'}]) {
+  users (first: 20, offset: 10, filterBy: [{field: firstName, operator: StartsWith, value: 'John'}]) {
     totalCount
     pageInfo {
       hasNextPage
