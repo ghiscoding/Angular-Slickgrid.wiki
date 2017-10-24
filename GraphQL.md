@@ -6,5 +6,5 @@ This service is in the work... it's coming, stay tuned...
 
 The documentation will be separate in 3 sections, which will not be implemented at the same time
 - [Pagination](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Pagination)
-- Sorting
-- Filtering
+- [Sorting](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Sorting)
+- [Filtering](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Filtering)
