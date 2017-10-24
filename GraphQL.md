@@ -1,4 +1,4 @@
-OData Backend Service to get data from a backend server with OData.
+GraphQL Backend Service to get data from a backend server with the help of GraphQL.
 
 This service is in the work... it's coming, stay tuned... 
 
