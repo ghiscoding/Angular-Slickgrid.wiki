@@ -16,37 +16,78 @@ onBackendEventApi: {
 ```
 As you can see, you mainly need to define which service to use (GridODataService or GraphQLService) and finally add the `process` and `postProcess` callback. 
 
-### Grid Options example
+
+#### App Module
+Modify your `app.module.ts` to include the `GraphqlService`
+```javascript
+import { NgModule } from '@angular/core';
+import { AppComponent } from './app.component';
+import { AngularSlickgridModule, GraphqlService  } from 'angular-slickgrid';
+// ...
+
+@NgModule({
+  declarations: [
+    AppComponent,
+    // ...
+  ],
+  imports: [
+    AppRoutingRoutingModule,
+    // ...
+    AngularSlickgridModule
+  ],
+  providers: [GraphqlService],
+  bootstrap: [AppComponent]
+})
+export class AppModule { }
+```
+#### Grid Definition & call of `onBackendEventApi`
 **Note:** 
 - Pagination is optional and if not defined, it will use what is set in the  [Angular-Slickgrid - Global Options](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/global-grid-options.ts)
 - `onInit` is optional and is there to initialize the grid with data on first page load (typically the same call as `process`)
   - you could load the grid yourself outside of the `gridOptions` which is why it's optional
 ```javascript
-this.gridOptions = {
-  enableFiltering: true,
-  enablePagination: true,
-  pagination: {
-    pageSizes: [10, 15, 20, 25, 30, 40, 50, 75, 100],
-    pageSize: defaultPageSize,
-    totalItems: 0
-  },
-  onBackendEventApi: {
-    onInit: (query) => this.getCustomerApiCall(query),
-    preProcess: () => this.displaySpinner(true),
-    process: (query) => this.getCustomerApiCall(query),
-    postProcess: (response) => {
-      this.displaySpinner(false);
-      this.getCustomerCallback(response);
-    },
-    filterTypingDebounce: 700,
-    service: this.graphqlService
-  }
-};
+import { Component, Injectable, OnInit } from '@angular/core';
+import { GraphqlService } from 'angular-slickgrid';
 
-// Web API call
-getCustomerApiCall(graphqlQuery) {
-  return this.http.post(`/graphql`, { query: graphqlQuery }).toPromise();
-}
+@Injectable()
+
+export class MyComponent implements OnInit {
+  columnDefinitions: Column[];
+  gridOptions: GridOption;
+  dataset = [];
+
+  constructor(private http: HttpClient, private graphqlService: GraphqlService) {
+  }
+  ngOnInit(): void {
+    this.columnDefinitions = [
+      // your column definitions
+    ];
+
+    this.gridOptions = {
+      enableFiltering: true,
+      enablePagination: true,
+      pagination: {
+        pageSizes: [10, 15, 20, 25, 30, 40, 50, 75, 100],
+        pageSize: defaultPageSize,
+        totalItems: 0
+      },
+      onBackendEventApi: {
+        preProcess: () => this.displaySpinner(true),
+        process: (query) => this.getCustomerApiCall(query),
+        postProcess: (response) => {
+          this.displaySpinner(false);
+          this.getCustomerCallback(response);
+        },
+        filterTypingDebounce: 700,
+        service: this.graphqlService
+      }
+    };
+  }
+
+  // Web API call
+  getCustomerApiCall(graphqlQuery) {
+    return this.http.get(`/api/getCustomers?${graphqlQuery}`).toPromise();
+  }
 ```
 
 ## GraphQL Server Definition
