@@ -19,17 +19,19 @@ You can see some screenshots below and the instructions down below.
 This is a work in progress, but so far here are some of the features that `angular-slickgrid` brings (on top of Slickgrid itself):
 - Easier use of SlickGrid within `Angular` as it is just a component (simply pass a column definitions and a dataset and you're good to go)
 - Bootstrap Theme with SASS variables for extra customization (if you create a theme, then please make a PR)
-- Auto-resize, a boolean flag, will resize the datagrid viewport with available space even on browser resize (basically takes available space by the given div container)
-- Server side filtering/sorting
-- Server side pagination (which is another Angular component used internally)
-- Server side functionalities are expandables and ships with a simple OData service
-  - customizable with your own services by using `onFilterChanged()` `onPaginationChanged()` and `onSortChanged()`.
-  - extra services might come in the future
+- Auto-resize (boolean flag), will resize the datagrid viewport with available space even on browser resize (basically takes available space of it's container)
+- Integrated Plugins.
+    - Column Picker (show/hide any column by doing `right+click` in the header, click [here to see print screen](/screenshots/columnPicker.png)).
+    - ... more to come
+- Server side (backend) Services (filtering, sorting, pagination)
+    - [GraphQL](https://github.com/ghiscoding/Angular-Slikgrid/wiki/GraphQL)
+    - [OData](https://github.com/ghiscoding/Angular-Slickgrid/wiki/OData)
 - Some Features of SlickGrid itself which are working out of the gate
   - Sort/Multi-Sort (client/server side)
-  - Header Row with Filters (currently support Input and Select dropdown, multi-select is planned)
+  - Header Row with Filters (currently support `Input` and `Select` dropdown, multi-select is planned)
   - Formatters (a few default ones were added, and you can easily create custom ones too)
-  - Optimized DataView (even server side data is saved into the SlickGrid DataView)
+  - Optimized DataView which brings a lot of functionalities (sort, grouping, and more)
+    - even server side data is saved into the SlickGrid DataView
 - ... more to come
 
 <a name="missing-features"></a>
