@@ -44,9 +44,8 @@ getCustomerApiCall(graphqlQuery) {
 }
 ```
 
-## Beta version
-
-The documentation will is separated into 3 sections
+## GraphQL Server Definition
+For the implementation of all 3 actions (filtering, sorting, pagination) with your GraphQL Server, please refer to the sections below to configure your GraphQL Schema accordingly.
 - [Pagination](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Pagination)
 - [Sorting](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Sorting)
 - [Filtering](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Filtering)
