@@ -9,7 +9,7 @@ onBackendEventChanged: {
   preProcess?: () => void;
   process: (query: string) => Promise<any> | Observable<any>;
   postProcess: (response: any) => void;
-  service: any;
+  service: BackendService;
   filterTypingDebounce?: number;
 }
 ```
