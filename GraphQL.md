@@ -5,7 +5,8 @@ To connect a backend service into `Angular-Slickgrid`, you simply need to modify
 
 ### TypeScript Signature
 ```javascript
-onBackendEventChanged: {
+onBackendEventApi: {
+  onInit?: (query: string) => Promise<any> | Observable<any>;
   preProcess?: () => void;
   process: (query: string) => Promise<any> | Observable<any>;
   postProcess: (response: any) => void;
@@ -26,7 +27,8 @@ this.gridOptions = {
     pageSize: defaultPageSize,
     totalItems: 0
   },
-  onBackendEventChanged: {
+  onBackendEventApi: {
+    onInit: (query) => this.getCustomerApiCall(query),
     preProcess: () => this.displaySpinner(true),
     process: (query) => this.getCustomerApiCall(query),
     postProcess: (response) => {
