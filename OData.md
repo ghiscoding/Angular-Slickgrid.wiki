@@ -39,7 +39,7 @@ export class AppModule { }
 ```
 
 #### Grid Definition & call of `onBackendEventApi`
-**Note:** 
+##### Notes
 - Pagination is optional and if not defined, it will use what is set in the  [Angular-Slickgrid - Global Options](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/global-grid-options.ts)
 - `onInit` is optional and is there to initialize the grid with data on first page load (typically the same call as `process`)
   - you could load the grid yourself outside of the `gridOptions` which is why it's optional
@@ -47,6 +47,7 @@ export class AppModule { }
   - this is meant to throttle the amount of requests sent to the backend (we don't really want to query every keystroke)
   - 700ms is the default when not provided
 
+##### Code
 ```javascript
 import { Component, Injectable, OnInit } from '@angular/core';
 import { GridOdataService } from 'angular-slickgrid';
