@@ -12,6 +12,6 @@
 * Backend Services
     * [OData](/ghiscoding/Angular-Slickgrid/wiki/OData)
     * [GraphQL](/ghiscoding/Angular-Slickgrid/wiki/GraphQL)
+      * [Filtering](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Filtering)
       * [Pagination](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Pagination)
       * [Sorting](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Sorting)
-      * [Filtering](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Filtering)
