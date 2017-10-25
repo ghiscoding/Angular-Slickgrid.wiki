@@ -16,7 +16,48 @@ onBackendEventApi: {
 ```
 As you can see, you mainly need to define which service to use (GridODataService or GraphQLService) and finally add the `process` and `postProcess` callback. 
 
-### Grid Options example
+#### App Module
+Modify your `app.module.ts` to include the `GridOdataService`
+```javascript
+import { AdminUserComponent } from './admin/users/admin-user.component';
+import { GridOdataService, GraphqlService } from 'angular-slickgrid';
+import { HttpModule } from '@angular/http';
+import { HttpClientModule } from '@angular/common/http';
+import { GridBasicComponent } from './examples/grid-basic.component';
+import { GridFormatterComponent } from './examples/grid-formatter.component';
+import { GridClientSideComponent } from './examples/grid-clientside.component';
+import { GridGraphqlComponent } from './examples/grid-graphql.component';
+import { GridOdataComponent } from './examples/grid-odata.component';
+import { AppRoutingRoutingModule } from './app-routing.module';
+import { BrowserModule } from '@angular/platform-browser';
+import { NgModule } from '@angular/core';
+
+import { AppComponent } from './app.component';
+import { AngularSlickgridModule } from 'angular-slickgrid';
+
+@NgModule({
+  declarations: [
+    AppComponent,
+    AdminUserComponent,
+    GridBasicComponent,
+    GridClientSideComponent,
+    GridFormatterComponent,
+    GridGraphqlComponent,
+    GridOdataComponent
+  ],
+  imports: [
+    AppRoutingRoutingModule,
+    BrowserModule,
+    HttpClientModule,
+    HttpModule,
+    AngularSlickgridModule
+  ],
+  providers: [GraphqlService, GridOdataService],
+  bootstrap: [AppComponent]
+})
+export class AppModule { }
+```
+#### Grid Definition & call of `onBackendEventApi`
 **Note:** 
 - Pagination is optional and if not defined, it will use what is set in the  [Angular-Slickgrid - Global Options](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/global-grid-options.ts)
 - `onInit` is optional and is there to initialize the grid with data on first page load (typically the same call as `process`)
