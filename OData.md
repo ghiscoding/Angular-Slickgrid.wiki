@@ -22,31 +22,52 @@ As you can see, you mainly need to define which service to use (GridODataService
 - `onInit` is optional and is there to initialize the grid with data on first page load (typically the same call as `process`)
   - you could load the grid yourself outside of the `gridOptions` which is why it's optional
 ```javascript
-this.gridOptions = {
-  enableFiltering: true,
-  enablePagination: true,
-  pagination: {
-    pageSizes: [10, 15, 20, 25, 30, 40, 50, 75, 100],
-    pageSize: defaultPageSize,
-    totalItems: 0
-  },
-  onBackendEventApi: {
-    onInit: (query) => this.getCustomerApiCall(query),
-    preProcess: () => this.displaySpinner(true),
-    process: (query) => this.getCustomerApiCall(query),
-    postProcess: (response) => {
-      this.displaySpinner(false);
-      this.getCustomerCallback(response);
-    },
-    filterTypingDebounce: 700,
-    service: this.odataService
-  }
-};
+import { Component, Injectable, OnInit } from '@angular/core';
+import { GridOdataService } from 'angular-slickgrid';
 
-// Web API call
-getCustomerApiCall(odataQuery) {
-  return this.http.get(`/api/getCustomers?${odataQuery}`).toPromise();
-}
+@Injectable()
+
+export class MyComponent implements OnInit {
+  columnDefinitions: Column[];
+  gridOptions: GridOption;
+  dataset = [];
+
+  constructor(private http: HttpClient, private odataService: GridOdataService) {
+    this.odataService.initOptions({
+      caseType: CaseType.pascalCase,
+      top: defaultPageSize
+    });
+  }
+  ngOnInit(): void {
+    this.columnDefinitions = [
+      // your column definitions
+    ];
+
+    this.gridOptions = {
+      enableFiltering: true,
+      enablePagination: true,
+      pagination: {
+        pageSizes: [10, 15, 20, 25, 30, 40, 50, 75, 100],
+        pageSize: defaultPageSize,
+        totalItems: 0
+      },
+      onBackendEventApi: {
+        preProcess: () => this.displaySpinner(true),
+        process: (query) => this.getCustomerApiCall(query),
+        postProcess: (response) => {
+          this.displaySpinner(false);
+          this.getCustomerCallback(response);
+        },
+        filterTypingDebounce: 700,
+        service: this.odataService
+      }
+    };
+  }
+
+  // Web API call
+  getCustomerApiCall(odataQuery) {
+    return this.http.get(`/api/getCustomers?${odataQuery}`).toPromise();
+  }
 ```
 
 ### UI Sample of the OData demo
