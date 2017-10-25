@@ -17,7 +17,10 @@ onBackendEventApi: {
 As you can see, you mainly need to define which service to use (GridODataService or GraphQLService) and finally add the `process` and `postProcess` callback. 
 
 ### Grid Options example
-**Note:** Pagination is optional and if not defined, it will use what is set in the  [Angular-Slickgrid - Global Options](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/global-grid-options.ts)
+**Note:** 
+- Pagination is optional and if not defined, it will use what is set in the  [Angular-Slickgrid - Global Options](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/global-grid-options.ts)
+- `onInit` is optional and is there to initialize the grid with data on first page load (typically the same call as `process`)
+  - you could load the grid yourself outside of the `gridOptions` which is why it's optional
 ```javascript
 this.gridOptions = {
   enableFiltering: true,
