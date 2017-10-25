@@ -1,10 +1,51 @@
 GraphQL Backend Service to get data from a backend server with the help of GraphQL.
 
-This service is in the work... it's coming, stay tuned... 
+## Implementation
+To connect a backend service into `Angular-Slickgrid`, you simply need to modify your `gridOptions` and add a declaration of `onBackendEventChanged`. See below for the signature and an example further down below.
+
+#### TypeScript Signature
+```javascript
+onBackendEventChanged: {
+  preProcess?: () => void;
+  process: (query: string) => Promise<any> | Observable<any>;
+  postProcess: (response: any) => void;
+  service: any;
+  filterTypingDebounce?: number;
+}
+```
+As you can see, you mainly need to define which service to use (GridODataService or GraphQLService) and finally add the `process` and `postProcess` callback. 
+
+#### Grid Options example
+*Note:* Pagination is optional and if not defined, it will use what is set in the  [Angular-Slickgrid - Global Options](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/global-grid-options.ts)
+```javascript
+this.gridOptions = {
+  enableFiltering: true,
+  enablePagination: true,
+  pagination: {
+    pageSizes: [10, 15, 20, 25, 30, 40, 50, 75, 100],
+    pageSize: defaultPageSize,
+    totalItems: 0
+  },
+  onBackendEventChanged: {
+    preProcess: () => this.displaySpinner(true),
+    process: (query) => this.getCustomerApiCall(query),
+    postProcess: (response) => {
+      this.displaySpinner(false);
+      this.getCustomerCallback(response);
+    },
+    filterTypingDebounce: 700,
+    service: this.graphqlService
+  }
+};
+
+getUserApiCall(graphqlQuery) {
+  return this.http.post(`/graphql`, { query: graphqlQuery }).toPromise();
+}
+```
 
 ## Beta version
 
-The documentation will be separated into 3 sections, which will not be implemented at the same time
+The documentation will is separated into 3 sections
 - [Pagination](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Pagination)
 - [Sorting](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Sorting)
 - [Filtering](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Filtering)
