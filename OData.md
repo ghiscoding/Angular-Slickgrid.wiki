@@ -32,7 +32,7 @@ import { AngularSlickgridModule, GridOdataService } from 'angular-slickgrid';
     // ...
     AngularSlickgridModule
   ],
-  providers: [GraphqlService],
+  providers: [GridOdataService],
   bootstrap: [AppComponent]
 })
 export class AppModule { }
