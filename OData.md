@@ -19,43 +19,24 @@ As you can see, you mainly need to define which service to use (GridODataService
 #### App Module
 Modify your `app.module.ts` to include the `GridOdataService`
 ```javascript
-import { AdminUserComponent } from './admin/users/admin-user.component';
-import { GridOdataService, GraphqlService } from 'angular-slickgrid';
-import { HttpModule } from '@angular/http';
-import { HttpClientModule } from '@angular/common/http';
-import { GridBasicComponent } from './examples/grid-basic.component';
-import { GridFormatterComponent } from './examples/grid-formatter.component';
-import { GridClientSideComponent } from './examples/grid-clientside.component';
-import { GridGraphqlComponent } from './examples/grid-graphql.component';
-import { GridOdataComponent } from './examples/grid-odata.component';
-import { AppRoutingRoutingModule } from './app-routing.module';
-import { BrowserModule } from '@angular/platform-browser';
-import { NgModule } from '@angular/core';
-
-import { AppComponent } from './app.component';
-import { AngularSlickgridModule } from 'angular-slickgrid';
+import { AngularSlickgridModule, GridOdataService } from 'angular-slickgrid';
+// ...
 
 @NgModule({
   declarations: [
     AppComponent,
-    AdminUserComponent,
-    GridBasicComponent,
-    GridClientSideComponent,
-    GridFormatterComponent,
-    GridGraphqlComponent,
-    GridOdataComponent
+    // ...
   ],
   imports: [
     AppRoutingRoutingModule,
-    BrowserModule,
-    HttpClientModule,
-    HttpModule,
+    // ...
     AngularSlickgridModule
   ],
-  providers: [GraphqlService, GridOdataService],
+  providers: [GraphqlService],
   bootstrap: [AppComponent]
 })
 export class AppModule { }
+```
 ```
 #### Grid Definition & call of `onBackendEventApi`
 **Note:** 
