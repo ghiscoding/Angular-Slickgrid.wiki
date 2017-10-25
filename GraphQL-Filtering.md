@@ -1,5 +1,8 @@
 The implementation of a GraphQL Service requires a certain structure to follow for `Angular-Slickgrid` to work correctly (it will fail if your GraphQL Schema is any different than what is shown below).
 
+### Implementation
+For the implementation in your code, refer to the [GraphQL Service](https://github.com/ghiscoding/Angular-Slickgrid/wiki/GraphQL) section.
+
 ### filterBy
 The filtering uses `filterBy` with a structure which we think is flexible enough. The query will have a `filterBy` argument with an array of filter properties:
 - `filterBy`: array of filter object(s) (see below)
