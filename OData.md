@@ -1,6 +1,53 @@
-OData Backend Service to get data from a backend server with OData.
+OData Backend Service to get data from a backend server with the help of OData.
 
-The documentation will come later, for now I will only link it to the [demo](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/demo/src/app/examples/grid-odata.component.ts) which you can see how to use it.
+## Implementation
+To connect a backend service into `Angular-Slickgrid`, you simply need to modify your `gridOptions` and add a declaration of `onBackendEventApi` and pass it the `service`. See below for the signature and an example further down below.
+
+### TypeScript Signature
+```javascript
+onBackendEventApi: {
+  onInit?: (query: string) => Promise<any> | Observable<any>;
+  preProcess?: () => void;
+  process: (query: string) => Promise<any> | Observable<any>;
+  postProcess: (response: any) => void;
+  service: BackendService;
+  filterTypingDebounce?: number;
+}
+```
+As you can see, you mainly need to define which service to use (GridODataService or GraphQLService) and finally add the `process` and `postProcess` callback. 
+
+### Grid Options example
+**Note:** 
+- Pagination is optional and if not defined, it will use what is set in the  [Angular-Slickgrid - Global Options](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/global-grid-options.ts)
+- `onInit` is optional and is there to initialize the grid with data on first page load (typically the same call as `process`)
+  - you could load the grid yourself outside of the `gridOptions` which is why it's optional
+```javascript
+this.gridOptions = {
+  enableFiltering: true,
+  enablePagination: true,
+  pagination: {
+    pageSizes: [10, 15, 20, 25, 30, 40, 50, 75, 100],
+    pageSize: defaultPageSize,
+    totalItems: 0
+  },
+  onBackendEventApi: {
+    onInit: (query) => this.getCustomerApiCall(query),
+    preProcess: () => this.displaySpinner(true),
+    process: (query) => this.getCustomerApiCall(query),
+    postProcess: (response) => {
+      this.displaySpinner(false);
+      this.getCustomerCallback(response);
+    },
+    filterTypingDebounce: 700,
+    service: this.odataService
+  }
+};
+
+// Web API call
+getCustomerApiCall(graphqlQuery) {
+  return this.http.get(`/api/getCustomers`).toPromise();
+}
+```
 
 ### UI Sample of the OData demo
 
