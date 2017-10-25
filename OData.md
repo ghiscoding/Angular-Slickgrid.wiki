@@ -44,8 +44,8 @@ this.gridOptions = {
 };
 
 // Web API call
-getCustomerApiCall(graphqlQuery) {
-  return this.http.get(`/api/getCustomers`).toPromise();
+getCustomerApiCall(odataQuery) {
+  return this.http.get(`/api/getCustomers?${odataQuery}`).toPromise();
 }
 ```
 
