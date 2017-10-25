@@ -20,9 +20,7 @@ As you can see, you mainly need to define which service to use (GridODataService
 #### App Module
 Modify your `app.module.ts` to include the `GraphqlService`
 ```javascript
-import { NgModule } from '@angular/core';
-import { AppComponent } from './app.component';
-import { AngularSlickgridModule, GraphqlService  } from 'angular-slickgrid';
+import { AngularSlickgridModule, GraphqlService } from 'angular-slickgrid';
 // ...
 
 @NgModule({
