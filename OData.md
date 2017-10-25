@@ -37,7 +37,7 @@ import { AngularSlickgridModule, GridOdataService } from 'angular-slickgrid';
 })
 export class AppModule { }
 ```
-```
+
 #### Grid Definition & call of `onBackendEventApi`
 **Note:** 
 - Pagination is optional and if not defined, it will use what is set in the  [Angular-Slickgrid - Global Options](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/global-grid-options.ts)
