@@ -3,7 +3,7 @@ GraphQL Backend Service to get data from a backend server with the help of Graph
 ## Implementation
 To connect a backend service into `Angular-Slickgrid`, you simply need to modify your `gridOptions` and add a declaration of `onBackendEventChanged`. See below for the signature and an example further down below.
 
-#### TypeScript Signature
+### TypeScript Signature
 ```javascript
 onBackendEventChanged: {
   preProcess?: () => void;
@@ -15,8 +15,8 @@ onBackendEventChanged: {
 ```
 As you can see, you mainly need to define which service to use (GridODataService or GraphQLService) and finally add the `process` and `postProcess` callback. 
 
-#### Grid Options example
-*Note:* Pagination is optional and if not defined, it will use what is set in the  [Angular-Slickgrid - Global Options](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/global-grid-options.ts)
+### Grid Options example
+**Note:** Pagination is optional and if not defined, it will use what is set in the  [Angular-Slickgrid - Global Options](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/global-grid-options.ts)
 ```javascript
 this.gridOptions = {
   enableFiltering: true,
@@ -38,7 +38,8 @@ this.gridOptions = {
   }
 };
 
-getUserApiCall(graphqlQuery) {
+// Web API call
+getCustomerApiCall(graphqlQuery) {
   return this.http.post(`/graphql`, { query: graphqlQuery }).toPromise();
 }
 ```
