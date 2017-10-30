@@ -15,6 +15,7 @@ Then modify your `.angular-cli.json` file with the following Styles and Scripts:
 "styles": [
     "../node_modules/bootstrap/dist/css/bootstrap.css",
     "../node_modules/font-awesome/css/font-awesome.css",
+    "../node_modules/flatpickr/dist/flatpickr.min.css",
     "styles.css"
 ],
 "scripts": [
