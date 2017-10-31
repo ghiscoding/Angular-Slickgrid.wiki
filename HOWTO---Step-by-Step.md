@@ -11,7 +11,7 @@ Then modify your `.angular-cli.json` file with the following Styles and Scripts:
 
 **Note:** The `Scripts` section includes every single controls/plugins, however if you wish to exclude some of them since you might never use some functionalities then just don't include them (for example if you never want to use the column picker, then just delete the `slick.columnpicker.js` file from the `Scripts` list).
 
-** Note2:** If you use `Bootstrap-SASS`, then there is no need to include the `bootstrap.css` from the `styles: []` section.
+**Note2:** If you use `Bootstrap-SASS`, then there is no need to include the `bootstrap.css` from the `styles: []` section.
 
 ```json
 "styles": [
