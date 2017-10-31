@@ -11,8 +11,6 @@ Then modify your `.angular-cli.json` file with the following Styles and Scripts:
 
 **Note:** The `Scripts` section includes every single controls/plugins, however if you wish to exclude some of them since you might never use some functionalities then just don't include them (for example if you never want to use the column picker, then just delete the `slick.columnpicker.js` file from the `Scripts` list).
 
-**Note2:** If you use `Bootstrap-SASS`, then there is no need to include the `bootstrap.css` from the `styles: []` section.
-
 ```json
 "styles": [
     "../node_modules/bootstrap/dist/css/bootstrap.css",
@@ -33,7 +31,10 @@ Then modify your `.angular-cli.json` file with the following Styles and Scripts:
 Load the default Bootstrap theme style and/or customize it to your taste (customization requires SASS)
 
 #### CSS
-Default compiled `css` (if you use the plain Bootstrap Theme CSS, you could simply add it to your `.angular-cli.json` file and be done with it)
+Default compiled `css` (if you use the plain Bootstrap Theme CSS, you could simply add it to your `.angular-cli.json` file and be done with it).
+
+**Note:** If you are also using `Bootstrap-SASS`, then there is no need to include the `bootstrap.css` in the `styles: []` section.
+
 ```json
 "styles": [
     "../node_modules/bootstrap/dist/css/bootstrap.css",
