@@ -24,4 +24,11 @@ this.gridOptions = {
 ```
 
 #### Event
-You can `subscribe` to a SlickGrid Event (not an `Observable`) named `onSelectedRowsChanged` 
+You can `subscribe` to a SlickGrid Event (not an `Observable`) named `onSelectedRowsChanged` and hook a callback function to it. 
+```javascript
+// args is an object returning: { rows: number[] }
+grid.onSelectedRowsChanged.subscribe((e, args) => {
+  console.log('onSelectedRowsChanged', args);
+});
+```
+Refer to the [Wiki - Grid On Events](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events) to know how to connect an Event.
