@@ -1,5 +1,5 @@
 ## Inline Editors
-`Angular-Slickgrid` ships with a few default inline editors (checkbox, float, integer, text, longText, ...). You can see the full list [here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors), however the `dateEditor` is causing some issues at library build and is not yet available for that reason. 
+`Angular-Slickgrid` ships with a few default inline editors (checkbox, float, integer, text, longText). You can see the full list [here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors), however the `dateEditor` is causing some issues at library build and is not yet available for that reason. 
 
 ### How to use Inline Editors
 Simply call the `editor` in your column definition with the `Editors` you want, as for example (`editor: Editors.text`). Here is an example with a full column definition: 
