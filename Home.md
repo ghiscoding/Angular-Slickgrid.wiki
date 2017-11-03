@@ -20,6 +20,7 @@ This is a work in progress, but so far here are some of the features that `angul
 - Easier use of SlickGrid within `Angular` as it is just a component (simply pass a column definitions and a dataset and you're good to go)
 - Bootstrap Theme with SASS variables for extra customization (if you create a theme, then please make a PR)
 - Auto-resize (boolean flag), will resize the datagrid viewport with available space even on browser resize (basically takes available space of it's container)
+- Inline Editors
 - Integrated Plugins.
     - Column Picker (show/hide any column by doing `right+click` in the header, click [here to see print screen](/screenshots/columnPicker.png)).
     - ... more to come
@@ -32,14 +33,14 @@ This is a work in progress, but so far here are some of the features that `angul
   - Formatters (a few default ones were added, and you can easily create custom ones too)
   - Optimized DataView which brings a lot of functionalities (sort, grouping, and more)
     - even server side data is saved into the SlickGrid DataView
+  - All the [SlickGrid Events](https://github.com/6pac/SlickGrid/wiki/Grid-Events) are supported, see the [Wiki](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
 - ... more to come
 
 <a name="missing-features"></a>
 ## Missing features (planned items)
 The following are SlickGrid features which are not yet included in this library
-- Inline Editors
 - Filters to support multi-select dropdown and eventually custom filters
 - Plugins (Header Menu, Grid Menu, Column Header Buttons)
 - Row selection, will probably provide a `onRowsChanged()` in the `gridOptions` object
-- Cell click, will probably provide a `onCellClicked()` in the `gridOptions` object
+
 
