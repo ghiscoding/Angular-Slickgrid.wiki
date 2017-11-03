@@ -14,12 +14,11 @@ this.columnDefinitions = [
 
 ### Perform an action after inline edit
 `version 0.5.1+`
+#### Not the recommended way
+To perform an action after the item changed, you can call the `onCellChange`. This is not the recommended way since it would require to add a `onCellChange` to every every single column definition. 
 
-To perform an action after the item changed, you can call the `onCellChange`
-
-**Note:** 
-
-This is not the recommended way since it would require to add a `onCellChange` to every every single column definition. What is ideal is to bind to a SlickGrid Event, for that you can take a look at this [Wiki - On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
+#### Recommended way
+What is ideal is to bind to a SlickGrid Event, for that you can take a look at this [Wiki - On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
 
 ## On Icon Click Editor
 Instead of inline editor, you might want to click on an edit icon that will call a modal window. For that you can use the inline `onCellClick` event and define a callback function for the action. 
