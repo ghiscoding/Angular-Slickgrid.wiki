@@ -14,3 +14,5 @@ this.columnDefinitions = [
 
 ### Perform an action (not yet in place)
 To perform an action after the item changed, you can call the `onCellChange`
+
+**Note:** This is not the recommended way since you will have to add a `onCellChange` on every single column definition. What is ideal is 
