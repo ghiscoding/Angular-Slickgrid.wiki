@@ -20,7 +20,7 @@ To perform an action after the item changed, you can call the `onCellChange`. Th
 #### Recommended way
 What is ideal is to bind to a SlickGrid Event, for that you can take a look at this [Wiki - On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
 
-## On Icon Click Editor
+## Inline OnClick Editor (with an Icon)
 Instead of inline editor, you might want to click on an edit icon that will call a modal window. For that you can use the inline `onCellClick` event and define a callback function for the action. 
 - The `Formatters.editIcon` will give you a pen icon
 ```javascript
