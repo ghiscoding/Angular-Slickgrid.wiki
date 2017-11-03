@@ -12,7 +12,7 @@ this.columnDefinitions = [
     ];
 ```
 
-### Perform an action after edit (not yet in place)
+### Perform an action after edit (version `0.5.1+`)
 To perform an action after the item changed, you can call the `onCellChange`
 
 **Note:** 
