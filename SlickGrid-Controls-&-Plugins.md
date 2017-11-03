@@ -13,6 +13,8 @@ this.gridOptions = {
   enableColumnPicker: true
 }
 ```
+#### Sample
+![Column Picker](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/screenshots/column-picker.png)
 
 ## Row Selection
 Provide a way to do row selection and do actions with an Event callback function.
