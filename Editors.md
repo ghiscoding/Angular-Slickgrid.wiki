@@ -15,4 +15,6 @@ this.columnDefinitions = [
 ### Perform an action after edit (not yet in place)
 To perform an action after the item changed, you can call the `onCellChange`
 
-**Note:** This is not the recommended way since it would require to add a `onCellChange` to every every single column definition. What is ideal is to bind to a SlickGrid Event, for that you can take a look at this [Wiki - On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
+**Note:** 
+
+This is not the recommended way since it would require to add a `onCellChange` to every every single column definition. What is ideal is to bind to a SlickGrid Event, for that you can take a look at this [Wiki - On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
