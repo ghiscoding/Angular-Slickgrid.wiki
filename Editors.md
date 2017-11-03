@@ -23,6 +23,7 @@ This is not the recommended way since it would require to add a `onCellChange` t
 
 ## On Icon Click Editor
 Instead of inline editor, you might want to click on an edit icon that will call a modal window. For that you can use the inline `onCellClick` event and define a callback function for the action. 
+- The `Formatters.editIcon` will give you a pen icon
 ```javascript
 this.columnDefinitions = [
    {
