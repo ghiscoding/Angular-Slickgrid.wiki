@@ -11,7 +11,7 @@
     * [Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors)
     * [Formatters](/ghiscoding/Angular-Slickgrid/wiki/Formatters)
 * Grid Functionalities
-    * On Events 
+    * [On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
 * Backend Services
     * [OData](/ghiscoding/Angular-Slickgrid/wiki/OData)
     * [GraphQL](/ghiscoding/Angular-Slickgrid/wiki/GraphQL)
