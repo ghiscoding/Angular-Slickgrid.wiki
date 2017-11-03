@@ -6,7 +6,7 @@ A good example of a `Formatter` could be a column name `isActive` which is a `bo
 For a [UI sample](/ghiscoding/Angular-Slickgrid/wiki/Formatters#ui-sample), scroll down below.
 
 ### Provided Formatters
-`Angular-Slickgrid` ships with a few `Formatters` by default which helps with common fields, you can see the list [here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/formatters). 
+`Angular-Slickgrid` ships with a few `Formatters` by default which helps with common fields, you can see the [entire list here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/formatters). 
 
 #### List of provided `Formatters`
 - `checkbox` : a simple HTML checkbox (it's preferable to use `checkmark` for a better UI)
