@@ -1,3 +1,16 @@
-Editors page placeholder. 
+## Inline Editors
+`Angular-Slickgrid` ships with a few default inline editors (checkbox, float, integer, text, longText, ...). You can see the full list [here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors), however the `dateEditor` is causing some issues at library build and is not yet available for that reason. 
 
-coming soon...
+### How to use Inline Editors
+Simply call the `editor` in your column definition with the `Editors` you want, as for example (`editor: Editors.text`). See below with a full column definition example: 
+```javascript 
+this.columnDefinitions = [      
+      { id: 'title', name: 'Title', field: 'title', type: FieldType.string, editor: Editors.longText },
+      { id: 'duration', name: 'Duration (days)', field: 'duration', type: FieldType.number, editor: Editors.text },
+      { id: 'complete', name: '% Complete', field: 'percentComplete', type: FieldType.number, editor: Editors.integer },
+      { id: 'effort-driven', name: 'Effort Driven', field: 'effortDriven', formatter: Formatters.checkmark, type: FieldType.number, editor: Editors.checkbox }
+    ];
+```
+
+### Perform an action (not yet in place)
+To perform an action after the item changed, you can call the `onCellChange`
