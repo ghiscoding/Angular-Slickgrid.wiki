@@ -35,7 +35,7 @@ this.columnDefinitions = [
    },
    // ...
 ```
-The `args` returned is of type `OnEventArgs` and is includes the following:
+The `args` returned to the `onCellClick` callback is of type `OnEventArgs` which is the following:
 ```javascript
 {
   columnDef: Column;
