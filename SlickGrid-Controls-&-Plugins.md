@@ -1,7 +1,9 @@
+- Register a Plugin
+
 ### Column Picker
 Enable by default and provides the list of field by doing a `right+click`, you can then hide/show the column you want. 
 
-#### Grid Option
+#### Grid Options
 To enable/disable the Column Picker, simply call the `enableColumnPicker` flag in the Grid Options
 ```javascript
 this.gridOptions = {
@@ -12,7 +14,7 @@ this.gridOptions = {
 ### Row Selection
 Provide a way to do row selection and do actions with an Event callback function.
 
-#### Grid Option
+#### Grid Options
 To enable/disable Row(s) Selection, you can call the `enableRowSelection` flag in the Grid Options. You could also choose to select the active row (`false` by default) by calling `rowSelection: { selectActiveRow: true; }`
 ```javascript
 this.gridOptions = {
@@ -32,3 +34,20 @@ grid.onSelectedRowsChanged.subscribe((e, args) => {
 });
 ```
 Refer to the [Wiki - Grid On Events](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events) to know how to connect an Event.
+
+### Register a Plugin
+You can register a Plugin or multiple Plugins by calling `registerPlugins` from the Grid Options. The property accept a single Plugin or an array of Plugins.
+
+#### Grid Option
+To enable/disable Row(s) Selection, you can call the `enableRowSelection` flag in the Grid Options. You could also choose to select the active row (`false` by default) by calling `rowSelection: { selectActiveRow: true; }`
+```javascript
+this.gridOptions = {
+  registerPlugins: myPlugin
+}
+```
+OR multiple Plugins
+```javascript
+this.gridOptions = {
+  registerPlugins: [myPlugin1, myPlugin2]
+}
+```
