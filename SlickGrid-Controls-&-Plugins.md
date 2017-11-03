@@ -1,6 +1,9 @@
-- Register a Plugin
+#### Index
+- [Column Picker](ghiscoding/Angular-Slickgrid/wiki/SlickGrid-Controls-%26-Plugins/_edit#column-picker)
+- [Row Selection](ghiscoding/Angular-Slickgrid/wiki/SlickGrid-Controls-%26-Plugins/_edit#row-selection)
+- [Register a Plugin](ghiscoding/Angular-Slickgrid/wiki/SlickGrid-Controls-&-Plugins#register-a-plugin)
 
-### Column Picker
+## Column Picker
 Enable by default and provides the list of field by doing a `right+click`, you can then hide/show the column you want. 
 
 #### Grid Options
@@ -11,7 +14,7 @@ this.gridOptions = {
 }
 ```
 
-### Row Selection
+## Row Selection
 Provide a way to do row selection and do actions with an Event callback function.
 
 #### Grid Options
@@ -35,7 +38,7 @@ grid.onSelectedRowsChanged.subscribe((e, args) => {
 ```
 Refer to the [Wiki - Grid On Events](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events) to know how to connect an Event.
 
-### Register a Plugin
+## Register a Plugin
 You can register a Plugin or multiple Plugins by calling `registerPlugins` from the Grid Options. The property accept a single Plugin or an array of Plugins.
 
 #### Grid Option
