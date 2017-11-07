@@ -11,6 +11,7 @@
     * [Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors)
     * [Formatters](/ghiscoding/Angular-Slickgrid/wiki/Formatters)
 * Grid Functionalities
+    * [Grid Menu aka Hamburger Menu](/ghiscoding/Angular-Slickgrid/wiki/Grid-Menu)
     * [On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
     * [SlickGrid Controls & Plugins](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-Controls-&-Plugins)
 * Backend Services
