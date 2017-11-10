@@ -53,3 +53,7 @@ For more info on all the available properties of the custom commands, you can re
 
 ### How to Disable the Grid Menu?
 You can disable the Grid Menu, by calling `enableGridMenu: false` from the Grid Options.
+```javascript
+this.gridOptions = {
+   enableGridMenu: false,
+```
