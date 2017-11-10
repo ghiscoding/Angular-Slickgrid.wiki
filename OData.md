@@ -3,6 +3,9 @@ OData Backend Service to get data from a backend server with the help of OData.
 ## Implementation
 To connect a backend service into `Angular-Slickgrid`, you simply need to modify your `gridOptions` and add a declaration of `onBackendEventApi` and pass it the `service`. See below for the signature and an example further down below.
 
+### Demo
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/odata) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-odata.component.ts)
+
 ### TypeScript Signature
 ```javascript
 onBackendEventApi: {
