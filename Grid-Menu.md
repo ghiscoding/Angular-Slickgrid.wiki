@@ -1,1 +1,52 @@
-... just a placeholder until I write the doc
+The `Grid Menu` (also known as the `Hamburger Menu`) is now part of `Angular-Slickgrid` (it requires `Slickgrid` version `2.3.10+`) and is enabled by default. 
+
+### Column Picker
+The Grid Menu comes, by default, with a `Column Picker` (same as the plugin of the same name). This brings an easy way to show/hide certain column(s) from the grid. 
+
+### Custom Commands
+The Grid Menu also comes, by default, with a list of custom commands
+- Clear all Filters 
+- Toggle the Filter Row
+- _Export to CSV_ (**not yet but soon**)
+
+This section is called Custom Commands because you can also customize this section with your own commands. To do that, you need to fill in 2 properties (an array of `customItems` and define `onGridMenuCommand` callback) in your Grid Options. For example, `Angular-Slickgrid` is configured by default with these settings (you can overwrite any one of them): 
+```javascript
+this.gridOptions = {
+   enableAutoResize: true,
+   enableGridMenu: true,
+   enableFiltering: true,
+   gridMenu: {
+     customTitle: 'Custom Commands',
+     columnTitle: 'Columns',
+     iconCssClass: 'fa fa-ellipsis-v',
+     menuWidth: 17,
+     resizeOnShowHeaderRow: true,
+     customItems: [
+       {
+         iconCssClass: 'fa fa-filter text-danger',
+         title: 'Clear All Filters',
+         disabled: false,
+         command: 'clear-filter'
+       },
+       {
+         iconCssClass: 'fa fa-random',
+         title: 'Toggle Filter Row',
+         disabled: false,
+         command: 'toggle-filter'
+       }
+     ]
+   },
+   onGridMenuCommand: (e, args) => {
+     if (args.command === 'toggle-filter') {
+       this.gridObj.setHeaderRowVisibility(!this.gridObj.getOptions().showHeaderRow);
+     } else if (args.command === 'clear-filter') {
+       this.filterService.clearFilters();
+       this.dataviewObj.refresh();
+     }
+   }
+};
+```
+For more info on all the available properties of the custom commands, you can read refer to the doc written in the Grid Menu [implementation](https://github.com/6pac/SlickGrid/blob/master/controls/slick.gridmenu.js) itself.
+
+### How to Disable the Grid Menu?
+You can disable the Grid Menu, by calling `enableGridMenu: false` from the Grid Options.
