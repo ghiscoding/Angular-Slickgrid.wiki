@@ -16,7 +16,7 @@ This section is called Custom Commands because you can also customize this secti
 ```javascript
 this.gridOptions = {
    enableAutoResize: true,
-   enableGridMenu: true,
+   enableGridMenu: true,   // <<-- this will automatically add extra custom commands
    enableFiltering: true,
    gridMenu: {
      customTitle: 'Custom Commands',
