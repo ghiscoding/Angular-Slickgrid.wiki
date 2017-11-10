@@ -37,14 +37,14 @@ this.gridOptions = {
          disabled: false,
          command: 'toggle-filter'
        }
-     ]
-   },
-   onGridMenuCommand: (e, args) => {
-     if (args.command === 'toggle-filter') {
-       this.gridObj.setHeaderRowVisibility(!this.gridObj.getOptions().showHeaderRow);
-     } else if (args.command === 'clear-filter') {
-       this.filterService.clearFilters();
-       this.dataviewObj.refresh();
+     ],
+     onCommand: (e, args) => {
+       if (args.command === 'toggle-filter') {
+         this.gridObj.setHeaderRowVisibility(!this.gridObj.getOptions().showHeaderRow);
+       } else if (args.command === 'clear-filter') {
+         this.filterService.clearFilters();
+         this.dataviewObj.refresh();
+       }
      }
    }
 };
