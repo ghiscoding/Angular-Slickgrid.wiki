@@ -10,6 +10,7 @@
 * Column Functionalities
     * [Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors)
     * [Formatters](/ghiscoding/Angular-Slickgrid/wiki/Formatters)
+    * [Sorting](/ghiscoding/Angular-Slickgrid/wiki/Sorting)
 * Grid Functionalities
     * [Grid Menu (hamburger)](/ghiscoding/Angular-Slickgrid/wiki/Grid-Menu)
     * [On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
