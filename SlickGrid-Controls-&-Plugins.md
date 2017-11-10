@@ -4,7 +4,7 @@
 - [Register a Plugin](ghiscoding/Angular-Slickgrid/wiki/SlickGrid-Controls-&-Plugins#register-a-plugin)
 
 ## Column Picker
-Enable by default and provides the list of field by doing a `right+click`, you can then hide/show the column you want. 
+Enable by default and provides the list of available fields by simply doing a `right+click` over any column header, you can then hide/show the column(s) you want. 
 
 #### Grid Options
 To enable/disable the Column Picker, simply call the `enableColumnPicker` flag in the Grid Options (enable by default).
