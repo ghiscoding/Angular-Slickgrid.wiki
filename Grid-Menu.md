@@ -1,7 +1,7 @@
 The `Grid Menu` (also known as the `Hamburger Menu`) is now part of `Angular-Slickgrid` (it requires `Slickgrid` version `2.3.10+`) and is enabled by default. 
 
 ### Demo
-[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/gridmenu)
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/gridmenu) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-menu.component.ts)
 
 ### Column Picker
 The Grid Menu comes, by default, with a `Column Picker` (same as the plugin of the same name). This brings an easy way to show/hide certain column(s) from the grid. 
