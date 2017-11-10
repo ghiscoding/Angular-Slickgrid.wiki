@@ -7,7 +7,7 @@
 Enable by default and provides the list of field by doing a `right+click`, you can then hide/show the column you want. 
 
 #### Grid Options
-To enable/disable the Column Picker, simply call the `enableColumnPicker` flag in the Grid Options
+To enable/disable the Column Picker, simply call the `enableColumnPicker` flag in the Grid Options (enable by default).
 ```javascript
 this.gridOptions = {
   enableColumnPicker: true
