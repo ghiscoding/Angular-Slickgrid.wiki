@@ -12,6 +12,7 @@ For a [UI sample](/ghiscoding/Angular-Slickgrid/wiki/Formatters#ui-sample), scro
 `Angular-Slickgrid` ships with a few `Formatters` by default which helps with common fields, you can see the [entire list here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/formatters). 
 
 #### List of provided `Formatters`
+- `arrayToCsv` : takes an array of text and returns it as CSV string
 - `checkbox` : a simple HTML checkbox (it's preferable to use `checkmark` for a better UI)
 - `checkmark` : uses Font-Awesome [(fa-check)](http://fontawesome.io/icon/check/)
 - `dateIso` : represents a Date in ISO format (YYYY-MM-DD)
@@ -20,10 +21,13 @@ For a [UI sample](/ghiscoding/Angular-Slickgrid/wiki/Formatters#ui-sample), scro
 - `dateUs` : represents a Date in US format (MM/DD/YYYY)
 - `dateTimeUs` : represents a Date in ISO format & time in 24hrs (MM/DD/YYYY h:mm:ss) 
 - `dateTimeUsAmPm` : represents a Date in ISO format & time am/pm (MM/DD/YYYY h:mm:ss a) 
+- `hyperlink`: format a link into a clickable hyperlink url
 - `percentComplete` : takes a percentage value (0-100%), displays a bar following this logic:
    - `red`: < 30%, `grey`: < 70%, `green`: >= 70%
 - `percentCompleteBar` : same as `percentComplete` but uses [Bootstrap - Progress Bar with label](https://getbootstrap.com/docs/3.3/components/#progress-label).
 - `yesNo` : from a `boolean` value, it will display `Yes` or `No` as text
+
+**Note:** The list might not always be up to date, you can refer to the [Formatters export](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/formatters/index.ts) to know exactly which ones are available.
 
 #### Usage
 To use any of them, you need to import `Formatters` from `Angular-Slickgrid` and add a `formatter: ...` in your column definitions as shown below:
