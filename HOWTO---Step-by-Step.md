@@ -50,7 +50,7 @@ You could also compile the SASS files with your own customization, for that simp
 ```scss
 /* for example, let's change the mouse hover color */
 $cell-odd-background-color: lightyellow;
-$selected-hover-color: lightgreen;
+$row-mouse-hover-color: lightgreen;
 
 /* make sure to add the @import the SlickGrid Bootstrap Theme AFTER the variables changes */
 @import '../node_modules/angular-slickgrid/styles/sass/slickgrid-theme-bootstrap.scss';
