@@ -17,8 +17,6 @@ For a single row selection, you need to `enableCellNavigation` and `enableRowSel
 ```
 
 #### Component
-gridObj: any;
-
 ```javascript
 this.gridOptions = {
   enableAutoResize: true,
@@ -27,8 +25,6 @@ this.gridOptions = {
 }
 
 gridReady(grid) {
-  this.gridObj = grid;
-
   grid.onSelectedRowsChanged.subscribe((e, args) => {
     if (Array.isArray(args.rows)) {
       this.selectedObjects = args.rows.map(idx => {
@@ -54,8 +50,6 @@ As for multiple row selections, you need to disable `enableCellNavigation` and e
 ```
 
 #### Component
-gridObj: any;
-
 ```javascript
 this.gridOptions = {
   enableAutoResize: true,
@@ -65,8 +59,6 @@ this.gridOptions = {
 }
 
 gridReady(grid) {
-  this.gridObj = grid;
-
   grid.onSelectedRowsChanged.subscribe((e, args) => {
     if (Array.isArray(args.rows)) {
       this.selectedObjects = args.rows.map(idx => {
