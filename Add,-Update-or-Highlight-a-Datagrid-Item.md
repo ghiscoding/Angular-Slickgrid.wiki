@@ -1,6 +1,6 @@
 When working with the grid, you might want to Add / Update or Hightlight an item row from the Datagrid.
 
-**Note:** This is strictly a client side change, you still have to implement any backend change yourself.
+**Note:** This is strictly a client side event, you still have to implement any backend change yourself.
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/additem) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-additem.component.ts)
