@@ -16,7 +16,7 @@
     * SlickGrid Controls
       * [Column Picker](/ghiscoding/Angular-Slickgrid/wiki/Column-Picker)
       * [Grid Menu](/ghiscoding/Angular-Slickgrid/wiki/Grid-Menu)
-    * [SlickGrid Plugins](/ghiscoding/aurelia-slickgrid/wiki/SlickGrid-Plugins)
+    * [SlickGrid Plugins](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-Plugins)
       * [Row Selection](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection)
 * Backend Services
     * [OData](/ghiscoding/Angular-Slickgrid/wiki/OData)
