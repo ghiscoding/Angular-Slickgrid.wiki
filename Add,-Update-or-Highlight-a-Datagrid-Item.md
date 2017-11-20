@@ -6,6 +6,7 @@ When working with the grid, you might want to Add / Update or Hightlight a row f
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/additem) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-additem.component.ts)
 
 ## Add an Item (row)
+Please note that you need to provide the `id` by yourself and remember that it has to be **unique**, else the `Slickgrid DataView` will throw you an error in the console.
 ### Component
 ```javascript
 import { Component, OnInit, Injectable } from '@angular/core';
