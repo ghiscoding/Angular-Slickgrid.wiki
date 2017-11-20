@@ -12,10 +12,12 @@
     * [Formatters](/ghiscoding/Angular-Slickgrid/wiki/Formatters)
     * [Sorting](/ghiscoding/Angular-Slickgrid/wiki/Sorting)
 * Grid Functionalities
-    * [Grid Menu (hamburger)](/ghiscoding/Angular-Slickgrid/wiki/Grid-Menu)
     * [On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
-    * [SlickGrid Controls & Plugins](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-Controls-&-Plugins)
-    * [Row Selection](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection)
+    * SlickGrid Controls
+      * [Column Picker](/ghiscoding/Angular-Slickgrid/wiki/Column-Picker)
+      * [Grid Menu](/ghiscoding/Angular-Slickgrid/wiki/Grid-Menu)
+    * [SlickGrid Plugins](/ghiscoding/aurelia-slickgrid/wiki/SlickGrid-Plugins)
+      * [Row Selection](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection)
 * Backend Services
     * [OData](/ghiscoding/Angular-Slickgrid/wiki/OData)
     * [GraphQL](/ghiscoding/Angular-Slickgrid/wiki/GraphQL)
