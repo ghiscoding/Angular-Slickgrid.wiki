@@ -1,4 +1,4 @@
-When working with the grid, you might want to Add / Update or Hightlight a row from the Datagrid.
+When working with the grid, you might want to Add / Update or Hightlight an item row from the Datagrid.
 
 **Note:** This is strictly a client side change, you still have to implement any backend change yourself.
 
