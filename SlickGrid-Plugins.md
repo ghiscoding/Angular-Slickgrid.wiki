@@ -1,34 +1,6 @@
 #### Index
-- [Column Picker](ghiscoding/Angular-Slickgrid/wiki/SlickGrid-Controls-%26-Plugins/_edit#column-picker)
 - [Row Selection](ghiscoding/Angular-Slickgrid/wiki/SlickGrid-Controls-%26-Plugins/_edit#row-selection)
 - [Register a Plugin](ghiscoding/Angular-Slickgrid/wiki/SlickGrid-Controls-&-Plugins#register-a-plugin)
-
-## Column Picker
-Enable by default and provides the list of available fields by simply doing a `right+click` over any column header, you can then hide/show the column(s) you want. 
-
-#### Grid Options
-To enable/disable the Column Picker, simply call the `enableColumnPicker` flag in the Grid Options (enable by default).
-```javascript
-this.gridOptions = {
-  enableColumnPicker: true
-}
-```
-#### Sample
-![Column Picker](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/screenshots/column-picker.png)
-
-## Row Selection
-Provide a way to do row selection and do actions with an Event callback function.
-
-#### Grid Options
-To enable/disable Row(s) Selection, you can call the `enableRowSelection` flag in the Grid Options. You could also choose to select the active row (`false` by default) by calling `rowSelection: { selectActiveRow: true; }`
-```javascript
-this.gridOptions = {
-  enableRowSelection: true,
-  rowSelection: {
-    selectActiveRow: true;
-  }
-}
-```
 
 #### Event
 You can `subscribe` to a SlickGrid Event (not an `Observable`) named `onSelectedRowsChanged` and hook a callback function to it. 
