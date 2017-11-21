@@ -12,7 +12,6 @@ The goal is of course to be able to run SlickGrid within Angular 4+ but also to 
 ### NPM Package
 [Aurelia-Slickgrid on NPM](https://www.npmjs.com/package/angular-slickgrid)
 
-<a name="main-features"></a>
 ## Main features
 You can see some screenshots below and the instructions down below.
 
