@@ -12,7 +12,7 @@ Then modify your `.angular-cli.json` file with the following Styles and Scripts:
 
 **Note:** The `Scripts` section includes every single controls/plugins, however if you wish to exclude some of them since you might never use some functionalities then just don't include them (for example if you never want to use the column picker, then just delete the `slick.columnpicker.js` file from the `Scripts` list).
 
-**Note 2:** [Flatpickr](https://github.com/chmln/flatpickr) is used by the date inline editor. If you are not planning to use it, then no need to add the `flatpickr.css` for it.
+**Note 2:** [Flatpickr](https://github.com/chmln/flatpickr) is used by the date inline editor. If you are not planning to use it, just don't include `flatpickr.css` from your `styles`.
 
 ```json
 "styles": [
