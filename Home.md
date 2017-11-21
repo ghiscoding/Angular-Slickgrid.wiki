@@ -9,6 +9,9 @@ We will be using [6pac - SlickGrid fork](https://github.com/6pac/SlickGrid/) (th
 ### Goal
 The goal is of course to be able to run SlickGrid within Angular 4+ but also to incorporate as much as possible the entire list of functionalities that SlickGrid offers (you can see a vast list of samples on the [6pac SlickGrid examples](https://github.com/6pac/SlickGrid/wiki/Examples) website) and more extras... 
 
+### Demo page
+[Demo page](https://ghiscoding.github.io/Angular-Slickgrid) includes sample for most of the features and it keeps growing (so you might want to consult it whenever a new version comes out).
+
 ### NPM Package
 [Aurelia-Slickgrid on NPM](https://www.npmjs.com/package/angular-slickgrid)
 
