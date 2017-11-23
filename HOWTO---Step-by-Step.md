@@ -2,7 +2,7 @@
 ### 1. Install NPM Package
 Install the `Angular-Slickgrid`, `Slickgrid`, `Bootstrap 3.x`, `Font-Awesome` and `jQuery 3.x` NPM packages with
 ```bash
-npm install --save angular-slickgrid rxjs jquery bootstrap font-awesome
+npm install --save angular-slickgrid jquery bootstrap font-awesome
 # or with yarn add
 ```
 
