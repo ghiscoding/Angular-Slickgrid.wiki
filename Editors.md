@@ -17,7 +17,7 @@ this.columnDefinitions = [
     ];
 ```
 
-### Editor Output Type
+#### Editor Output Type
 You could also define an `outputType` to an inline editor. The only built-in Editor with this functionality for now is the `dateEditor`. For example, on a date field, we can call this `outputType: fieldType.dateIso` (by default it uses `dateUtc` as the output):
 ```javascript
 this.columnDefinitions = [  
