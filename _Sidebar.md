@@ -19,7 +19,7 @@
       * [Grid Menu](/ghiscoding/Angular-Slickgrid/wiki/Grid-Menu)
     * [SlickGrid Plugins](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-Plugins)
       * [Row Selection](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection)
-* Backend Services
+* Pagination Backend Services
     * [OData](/ghiscoding/Angular-Slickgrid/wiki/OData)
     * [GraphQL](/ghiscoding/Angular-Slickgrid/wiki/GraphQL)
       * [Filtering Schema](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Filtering)
