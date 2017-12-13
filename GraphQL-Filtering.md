@@ -38,9 +38,8 @@ Dealing with complex objects are a little bit more involving. Because of some li
 ##### Grid Definition example
 ```javascript
 this.columnDefinitions = [
-      { id: 'name', name: 'Name', field: 'name', filterable: true, sortable: true, type: FieldType.string, minWidth: 100 },
-      { id: 'gender', name: 'Gender', field: 'gender', filterable: true, sortable: true, minWidth: 100 }
-      },
+      { id: 'name', name: 'Name', field: 'name', filterable: true, sortable: true },
+      { id: 'gender', name: 'Gender', field: 'gender', filterable: true, sortable: true },
       { id: 'company', name: 'Company', field: 'company', filterable: true },
       { id: 'billingStreet', name: 'Billing Address Street', field: 'billing.address.street', filterable: true, sortable: true },
       { id: 'billingZip', name: 'Billing Address Zip', field: 'billing.address.zip', filterable: true, sortable: true },
