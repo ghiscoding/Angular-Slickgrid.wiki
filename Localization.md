@@ -1,7 +1,33 @@
-### Why use ngx-translate?
+### Why use ngx-translate and not i18n?
 We use `ngx-translate` because the `i18n` from Angular core is yet to support dynamic translation (without reloading the page) which is a must for our project. However it is suppose to land in Angular `6.x` (~March 2018) as the `ngx-translate` author wrote [here](https://github.com/ngx-translate/core/issues/495#issuecomment-325570932), he is also 1 of the guy working on implementing it in the Angular core. When the `i18n` Service supports dynamic translation, I will revisit this implementation but in the mean time we will stick with `ngx-translate`.
 
-### Installation
+### Minimal installation (when only using 1 locale like English)
+#### If you are only using 1 locale, you still need to import/configure `ngx-translate` to use `Angular-Slickgrid`
+Since `ngx-translate` is now a dependency of `Angular-Slickgrid`, you will need to add `ngx-translate` to your bundle and import/configure it in your App Module. The minimum is the following setup
+
+##### Install NPM package
+```javascript
+npm install @ngx-translate/core
+```
+##### App Module
+import { NgModule } from '@angular/core';
+import { TranslateModule } from '@ngx-translate/core';
+import { AngularSlickgridModule } from 'angular-slickgrid';
+
+@NgModule({
+  declarations: [
+    AppComponent
+  ],
+  imports: [
+    BrowserModule,
+    TranslateModule.forRoot()
+  ],
+  providers: [],
+  bootstrap: [AppComponent]
+})
+export class AppModule { }
+
+### Regular Installation
 ##### NPM
 You need to make sure that you have `@ngx-translate/core` installed. Then optionally, you will need a loader, the most recommended one is `@ngx-translate/http-loader`. For more installation and usage information, you can visit the official [ngx-translate site](https://github.com/ngx-translate/core#installation)
 ```bash
