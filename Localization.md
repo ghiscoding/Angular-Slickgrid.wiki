@@ -100,6 +100,5 @@ export function appInitializerFactory(translate: TranslateService, injector: Inj
 export class AppModule { }
 ```
 
-### ngx-Translate configuration
 
 
