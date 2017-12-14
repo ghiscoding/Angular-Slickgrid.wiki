@@ -84,8 +84,13 @@ And finally use it your code, for example let's create a `grid-basic.component.h
 </div>
 ```
 
-<a name="step5"></a>
-### 5. Create a basic grid
+### 5. Install/Setup `ngx-translate` for Localization
+As of version `0.7.x`, `ngx-translate` is now a dependency and is required to be installed and setup. Please read the [Wiki - Localization](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Localization).
+
+But I'm now using any locales, what then?
+You still need to do the minimal setup, which is described in the [Wiki - minimal setup](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Localization#minimal-installation-when-only-using-1-locale-like-english)
+
+### 6. Create a basic grid
 and then configure the Column Definitions, Grid Options and pass a Dataset to the grid:
 ```javascript
 import { Component, OnInit } from '@angular/core';
@@ -138,8 +143,7 @@ export class GridBasicComponent implements OnInit {
 }
 ```
 
-<a name="step6"></a>
-### 6. Explore the Wiki page content
+### 7. Explore the Wiki page content
 The last step is really to explore all the pages that are available in this Wiki, all the documentation will be place in here and so you should visit it often. For example a good starter is to look at the following
 - all the `Grid Options` you can take a look at, [Wiki - Grid Options](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/gridOption.interface.ts)
 - [Formatters](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Formatters)
