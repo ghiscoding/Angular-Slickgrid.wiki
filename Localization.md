@@ -10,6 +10,7 @@ Since `ngx-translate` is now a dependency of `Angular-Slickgrid`, you will need 
 npm install @ngx-translate/core
 ```
 ##### App Module
+```javascript
 import { NgModule } from '@angular/core';
 import { TranslateModule } from '@ngx-translate/core';
 import { AngularSlickgridModule } from 'angular-slickgrid';
@@ -26,7 +27,7 @@ import { AngularSlickgridModule } from 'angular-slickgrid';
   bootstrap: [AppComponent]
 })
 export class AppModule { }
-
+```
 ### Regular Installation
 ##### NPM
 You need to make sure that you have `@ngx-translate/core` installed. Then optionally, you will need a loader, the most recommended one is `@ngx-translate/http-loader`. For more installation and usage information, you can visit the official [ngx-translate site](https://github.com/ngx-translate/core#installation)
