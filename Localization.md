@@ -3,7 +3,7 @@ We use `ngx-translate` because the `i18n` from Angular core is yet to support dy
 
 ### Minimal installation (when only using 1 locale like English)
 #### If you are only using 1 locale, you still need to import/configure `ngx-translate` to use `Angular-Slickgrid`
-Since `ngx-translate` is now a dependency of `Angular-Slickgrid`, you will need to add `ngx-translate` to your bundle and import/configure it in your App Module. The minimum is the following setup
+Since `ngx-translate` is now a dependency of `Angular-Slickgrid`, you will need to add `ngx-translate` to your bundle and import/configure it in your App Module. The minimum setup is the following:
 
 ##### Install NPM package
 ```javascript
