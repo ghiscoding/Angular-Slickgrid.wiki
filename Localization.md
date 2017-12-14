@@ -36,7 +36,7 @@ import { AngularSlickgridModule } from 'angular-slickgrid';
 export class AppModule { }
 ```
 ### Regular Installation
-##### NPM
+#### NPM
 You need to make sure that you have `@ngx-translate/core` installed. Then optionally, you will need a loader, the most recommended one is `@ngx-translate/http-loader`. For more installation and usage information, you can visit the official [ngx-translate site](https://github.com/ngx-translate/core#installation)
 ```bash
 npm install @ngx-translate/core @ngx-translate/http-loader 
@@ -45,10 +45,10 @@ npm install @ngx-translate/core @ngx-translate/http-loader
 yarn add @ngx-translate/core @ngx-translate/http-loader 
 ```
 
-##### App initializer (optional)
+#### App initializer (optional)
 If you use the recommended `http-loader`, you might encounter some async problem with `Angular-Slickgrid`. The reason is simple, `SlickGrid` is a `jQuery` lib and it's Formatters and everything else needs to return data instantly (not asynchronously) and `Angular-Slickgrid` uses the `.instant(key)` function and the data must be loaded prior to performing the `.instant()`. So to avoid such async problem, it is recommended to use an App Initializer as documented [here](https://github.com/ngx-translate/core/issues/517#issuecomment-299637956), this will make sure that you will start loading the page once all the translation data is ready.
  
-##### App Module
+#### App Module
 As mentioned in previous paragraph, you can choose multiple type of loader. However, if you choose the recommended `http-loader` and the `App Initializer` describe earlier, then your App module should have something along these lines
 ```javascript
 import { HttpClient, HttpClientModule } from '@angular/common/http';
