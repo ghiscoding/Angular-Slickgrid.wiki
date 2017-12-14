@@ -116,9 +116,10 @@ The final step is that you need the actual translations. Note that `ngx-translat
 3. Modify your `package.json` and add a script to copy the JSON files to your `src/assets` folder
    - install NPM packages `cross-env` and `copyfiles`
    - add a new script in your `package.json` 
+   - run the below script **once** with `npm run copy:i18n` and you should now have the JSON files in your `src/assets` folder
 ```javascript
 "copy:i18n": "cross-env copyfiles -f node_modules/angular-slickgrid/i18n/*.json src/assets/i18n"
 ```
-    - run the script **once** with `npm run copy:i18n` and you should now have the JSON files
+
 
 
