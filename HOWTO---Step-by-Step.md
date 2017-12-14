@@ -1,4 +1,3 @@
-<a name="step1"></a>
 ### 1. Install NPM Package
 Install the `Angular-Slickgrid`, `Slickgrid`, `Bootstrap 3.x`, `Font-Awesome` and `jQuery 3.x` NPM packages with
 ```bash
@@ -6,7 +5,6 @@ npm install --save angular-slickgrid jquery bootstrap font-awesome
 # or with yarn add
 ```
 
-<a name="step2"></a>
 ### 2. Modify the `.angular-cli.json` file
 Then modify your `.angular-cli.json` file with the following Styles and Scripts:
 
@@ -59,7 +57,6 @@ $row-mouse-hover-color: lightgreen;
 @import '../node_modules/angular-slickgrid/styles/sass/slickgrid-theme-bootstrap.scss';
 ```
 
-<a name="step4"></a>
 ### 4. Include it in your App Module
 
 Include `AngularSlickgridModule` in your App Module (app.module.ts)
