@@ -107,6 +107,18 @@ export function appInitializerFactory(translate: TranslateService, injector: Inj
 })
 export class AppModule { }
 ```
-
+#### Locales 
+The final step is that you need the actual translations. Note that `ngx-translate` does not support multiple files, with that in mind see below for the following options that you have.
+1. Manually copy the translation keys/values
+2. Manually copy the JSON files to your `src/assets` folder
+2. Modify `angular-cli.json` to copy the JSON files to your `src/assets` folder.
+  - I tried following these [instructions](https://github.com/angular/angular-cli/issues/3555#issuecomment-351772402) but that didn't work 
+3. Modify your `package.json` and add a script to copy the JSON files to your `src/assets` folder
+  1. install NPM packages `cross-env` and `copyfiles`
+  2. add a new script in your `package.json` 
+```javascript
+"copy:i18n": "cross-env copyfiles -f node_modules/angular-slickgrid/i18n/*.json src/assets/i18n"
+```
+  3. run the script **once** with `npm run copy:i18n` and you should now have the JSON files
 
 
