@@ -8,7 +8,7 @@ If you are still on Angular `4.x`, you will need to use an older version of `ngx
     "@ngx-translate/http-loader": "^0.1.0",
 ```
 
-### Minimal installation (when only using 1 locale like English)
+### Minimal installation (even if you are not using any other locales)
 #### If you are only using 1 locale, you still need to import/configure `ngx-translate` to use `Angular-Slickgrid`
 Since `ngx-translate` is now a dependency of `Angular-Slickgrid`, you will need to add `ngx-translate` to your bundle and import/configure it in your App Module. The minimum setup is the following:
 
