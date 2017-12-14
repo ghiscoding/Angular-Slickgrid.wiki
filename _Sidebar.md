@@ -11,6 +11,7 @@
     * [Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors)
     * [Formatters](/ghiscoding/Angular-Slickgrid/wiki/Formatters)
     * [Sorting](/ghiscoding/Angular-Slickgrid/wiki/Sorting)
+* [Localization (i18n)](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Localization)
 * Grid Functionalities
     * [On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
     * [Add/Update/Highlight item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item)
