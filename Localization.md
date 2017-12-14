@@ -1,6 +1,13 @@
 ### Why use ngx-translate and not i18n?
 We use `ngx-translate` because the `i18n` from Angular core is yet to support dynamic translation (without reloading the page) which is a must for our project. However it is suppose to land in Angular `6.x` (~March 2018) as the `ngx-translate` author wrote [here](https://github.com/ngx-translate/core/issues/495#issuecomment-325570932), he is also 1 of the guy working on implementing it in the Angular core. When the `i18n` Service supports dynamic translation, I will revisit this implementation but in the mean time we will stick with `ngx-translate`.
 
+### Angular 4 note
+If you are still on Angular `4.x`, you will need to use an older version of `ngx-translate`, the following is what will work with `4.x`
+```javascript
+    "@ngx-translate/core": "^8.0.0",
+    "@ngx-translate/http-loader": "^0.1.0",
+```
+
 ### Minimal installation (when only using 1 locale like English)
 #### If you are only using 1 locale, you still need to import/configure `ngx-translate` to use `Angular-Slickgrid`
 Since `ngx-translate` is now a dependency of `Angular-Slickgrid`, you will need to add `ngx-translate` to your bundle and import/configure it in your App Module. The minimum setup is the following:
