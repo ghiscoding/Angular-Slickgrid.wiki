@@ -1,6 +1,10 @@
 ### Why use ngx-translate and not i18n?
 We use `ngx-translate` because the `i18n` from Angular core is yet to support dynamic translation (without reloading the page) which is a must for our project. However it is suppose to land in Angular `6.x` (~March 2018) as the `ngx-translate` author wrote [here](https://github.com/ngx-translate/core/issues/495#issuecomment-325570932), he is also 1 of the guy working on implementing it in the Angular core. When the `i18n` Service supports dynamic translation, I will revisit this implementation but in the mean time we will stick with `ngx-translate`.
 
+
+### Demo
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/localization) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
+
 ### Minimal installation (even if you are not using any other locales)
 #### If you are only using 1 locale, you still need to import/configure `ngx-translate` to use `Angular-Slickgrid`
 Since `ngx-translate` is now a dependency of `Angular-Slickgrid`, you will need to add `ngx-translate` to your bundle and import/configure it in your App Module. The minimum setup is the following:
