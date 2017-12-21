@@ -125,6 +125,3 @@ The final step is that you need the actual translations. Note that `ngx-translat
 ```javascript
 "copy:i18n": "cross-env copyfiles -f node_modules/angular-slickgrid/i18n/*.json src/assets/i18n"
 ```
-
-
-
