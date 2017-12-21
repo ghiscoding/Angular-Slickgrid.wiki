@@ -1,17 +1,20 @@
 #### Class sample
 You need to add a translation key via the property `headerKey` to each column definition, for example: `headerKey: 'TITLE'`
 ```javascript
-import { autoinject } from 'aurelia-framework';
-import { I18N } from 'aurelia-i18n';
-import { Formatters } from 'aurelia-slickgrid';
+import { Component, OnInit, Injectable } from '@angular/core';
+import { Column, Editors, FieldType, Formatter, Formatters, GridExtraService, GridExtraUtils, GridOption, OnEventArgs, ResizerService } from './../modules/angular-slickgrid';
+import { TranslateService } from '@ngx-translate/core';
 
-@autoinject()
-export class Example {
+@Component({
+  templateUrl: './grid-localization.component.html'
+})
+@Injectable()
+export class Example implements OnInit {
   gridOptions: GridOption;
   columnDefinitions: Column[];
   dataset: any[];
 
-  constructor(private i18n: I18N) {
+  constructor(private translate: TranslateService) {
     // define the grid options & columns and then create the grid itself
     this.defineGrid();
   }
