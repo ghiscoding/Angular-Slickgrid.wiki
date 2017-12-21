@@ -56,8 +56,8 @@ taskTranslateFormatter: Formatter = (row, cell, value, columnDef, dataContext) =
 }
 ```
 
-#### Using Aurelia-Slickgrid Formatters.Translate
-Instead of defining a custom formatter over and over, you could also use the built-in Aurelia-Slickgrid `Formatters.translate`. However for the formatter to work, you need to provide the `i18n` Service instance, you can do so using the `params` properties which is made to pass any type of data, however you need to pass it with this structure: `params: { i18n: this.i18n } `. 
+#### Using Angular-Slickgrid Formatters.Translate
+Instead of defining a custom formatter over and over, you could also use the built-in Angular-Slickgrid `Formatters.translate`. However for the formatter to work, you need to provide the `i18n` Service instance, you can do so using the `params` properties which is made to pass any type of data, however you need to pass it with this structure: `params: { i18n: this.i18n } `. 
 ```javascript
 this.columnDefinitions = [
       { 
