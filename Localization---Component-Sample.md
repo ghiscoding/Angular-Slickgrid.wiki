@@ -27,7 +27,7 @@ export class Example implements OnInit {
       { id: 'duration', name: 'Duration (days)', field: 'duration', headerKey: 'DURATION', sortable: true, minWidth: 100 },
       { id: 'start', name: 'Start', field: 'start', headerKey: 'START', formatter: Formatters.dateIso, minWidth: 100 },
       { id: 'finish', name: 'Finish', field: 'finish', headerKey: 'FINISH', formatter: Formatters.dateIso, minWidth: 100 },
-      { id: 'completed', name: 'Completed', field: 'completed', headerKey: 'COMPLETED', formatter: Formatters.translate, params: { i18n: this.i18n }, sortable: true, minWidth: 100 }
+      { id: 'completed', name: 'Completed', field: 'completed', headerKey: 'COMPLETED', formatter: Formatters.translate, params: { i18n: this.translate }, sortable: true, minWidth: 100 }
       // OR via your own custom translate formatter
       // { id: 'completed', name: 'Completed', field: 'completed', headerKey: 'COMPLETED', formatter: translateFormatter, sortable: true, minWidth: 100 }
     ];
@@ -44,7 +44,7 @@ export class Example implements OnInit {
 
   // create a custom translate Formatter
   taskTranslateFormatter: Formatter = (row, cell, value, columnDef, dataContext) => {
-    return this.i18n.tr('TASK_X', { x: value });
+    return this.translate('TASK_X', { x: value });
   }
 ```
 
@@ -52,12 +52,12 @@ export class Example implements OnInit {
 You can define your own custom Formatter by providing the `i18n` Service into the Formatter and using the `.tr()` function to translate the cell value.
 ```javascript
 taskTranslateFormatter: Formatter = (row, cell, value, columnDef, dataContext) => {
-    return this.i18n.tr('TASK_X', { x: value });
+    return this.translate.instant('TASK_X', { x: value });
 }
 ```
 
 #### Using Angular-Slickgrid Formatters.Translate
-Instead of defining a custom formatter over and over, you could also use the built-in Angular-Slickgrid `Formatters.translate`. However for the formatter to work, you need to provide the `i18n` Service instance, you can do so using the `params` properties which is made to pass any type of data, however you need to pass it with this structure: `params: { i18n: this.i18n } `. 
+Instead of defining a custom formatter over and over, you could also use the built-in Angular-Slickgrid `Formatters.translate`. However for the formatter to work, you need to provide the `ngx-translate` Service instance, you can do so using the `params` properties which is made to pass any type of data, however you need to pass it with this structure: `params: { i18n: this.translate } `. 
 ```javascript
 this.columnDefinitions = [
       { 
@@ -66,7 +66,7 @@ this.columnDefinitions = [
         field: 'title', 
         headerKey: 'TITLE', 
         formatter: Formatters.translate, 
-        params: { i18n: this.i18n } // provide the `i18n instance through the params.i18n property
+        params: { i18n: this.translate } // provide the `ngx-translate instance through the params.i18n property
       }
     ];
 ```
