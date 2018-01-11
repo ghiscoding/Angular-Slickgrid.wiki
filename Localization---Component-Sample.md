@@ -1,5 +1,8 @@
 #### Class sample
 You need to add a translation key via the property `headerKey` to each column definition, for example: `headerKey: 'TITLE'`
+
+##### Note
+For the `Select` Filter, you will use `labelKey` instead of `label`. Anytime a translation key will come in play, we will add the word `key` to the end (hence `headerKey`, `labelKey`, more to come...)
 ```javascript
 import { Component, OnInit, Injectable } from '@angular/core';
 import { Column, Editors, FieldType, Formatter, Formatters, GridExtraService, GridExtraUtils, GridOption, OnEventArgs, ResizerService } from './../modules/angular-slickgrid';
