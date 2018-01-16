@@ -34,13 +34,16 @@ This is a work in progress, but so far here are some of the features that `angul
   - Formatters (a few default ones were added, and you can easily create custom ones too)
   - Optimized DataView which brings a lot of functionalities (sort, grouping, and more)
     - even server side data is saved into the SlickGrid DataView
-  - All the [SlickGrid Events](https://github.com/6pac/SlickGrid/wiki/Grid-Events) are supported, see the [Wiki](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
+  - All the [SlickGrid Events](https://github.com/6pac/SlickGrid/wiki/Grid-Events) are supported, see the [Wiki]
+(https://github.com/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
+- Localization support with `ngx-translate`, please read the [Wiki - Localization](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Localization)
 - ... more to come
 
 ## Missing features (planned items)
 The following are SlickGrid features which are not yet included in this library
 - Export to CSV
-- Support of Locale with `ngx-translate`
 - Filters to support multi-select dropdown and eventually custom filters
+- Reload a grid with certain preset (could be filters or sorts that we want to reload)
+- Grouping
 
 
