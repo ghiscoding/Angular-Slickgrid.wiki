@@ -1,6 +1,9 @@
 #### Class sample
 You need to add a translation key via the property `headerKey` to each column definition, for example: `headerKey: 'TITLE'`
 
+##### Translation Files
+If you want to manually re-create the translation in your own files, the list of translations that you will need are displayed in the [asset i18n](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/assets/i18n)  translation folder. If you need more information on how to import translations, please review the other [Wiki](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Localization#locales) page.
+
 ##### Note
 For the `Select` Filter, you will use `labelKey` instead of `label`. Anytime a translation key will come in play, we will add the word `key` to the end (hence `headerKey`, `labelKey`, more to come...)
 ```javascript
