@@ -17,7 +17,7 @@ onBackendEventApi: {
   process: (query: string) => Promise<any> | Observable<any>;
   postProcess: (response: any) => void;
   service: BackendService;
-  filterTypingDebounce?: number;
+  filterTypingDebounce?: number; // optional, default set to 750ms
 }
 ```
 As you can see, you mainly need to define which service to use (GridODataService or GraphQLService) and finally add the `process` and `postProcess` callback. 
