@@ -27,7 +27,7 @@ onBackendEventApi: {
   // Backend Service instance (could be OData or GraphQL Service)
   service: BackendService;
 
-  // How long to wait until we start querying backend to avoid sending too many requests to backend server. Default to 750ms
+  // Throttle the amount of requests sent to the backend. Default to 750ms
   filterTypingDebounce?: number;
 }
 ```
@@ -62,7 +62,7 @@ export class AppModule { }
   - you could load the grid yourself outside of the `gridOptions` which is why it's optional
 - `filterTypingDebounce` is a timer (in milliseconds) that waits for user input pause before querying the backend server
   - this is meant to throttle the amount of requests sent to the backend (we don't really want to query every keystroke)
-  - 700ms is the default when not provided
+  - 750ms is the default when not provided
 
 ##### Code
 ```javascript
