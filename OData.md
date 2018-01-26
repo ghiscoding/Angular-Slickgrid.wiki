@@ -15,7 +15,7 @@ backendServiceApi: {
   // Backend Service instance (could be OData or GraphQL Service)
   service: BackendService;
 
-  // add any options you might want
+  // add any options you might want to provide to the backend service
   options: {
       caseType: CaseType.pascalCase,
       top: 25
