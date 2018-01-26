@@ -1,0 +1,46 @@
+The GraphQL JSON result will always follow a certain structure where only the dataset name and the `nodes` array will change. As so if we look at the `GraphqlResult` TypeScript interface, the JSON result will always follow this structure:
+
+#### `GraphqlResult` TypeScript interface
+```javascript
+export interface GraphqlResult {
+  data: {
+    [datasetName: string]: {
+      nodes: any[],
+      pageInfo: {
+        hasNextPage: boolean;
+      },
+      totalCount: number
+    }
+  }
+}
+```
+
+#### Users demo
+If we consider that we defined a grid of Users and you provided the `datasetName: 'users'` with 3 defined columns (firstName, lastName, email). The JSON result could look like the following:
+
+```javascript
+{
+  "data": {
+    "users": {
+      "totalCount": 2,
+      "pageInfo": {
+        "hasNextPage": false
+      },
+      "nodes": [
+        {
+          "id": "0",
+          "firstName": "John",
+          "lastName": "Doe",
+          "email": "john@doe.com"
+        },
+        {
+          "id": "1",
+          "firstName": "Jane",
+          "lastName": "Doe",
+          "email": "john@doe.com"
+        }
+      ]
+    }
+  }
+}
+```
