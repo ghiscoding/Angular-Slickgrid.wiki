@@ -29,13 +29,13 @@ If we consider that we defined a grid of Users and we provided the `datasetName:
       },
       "nodes": [
         {
-          "id": "0",
+          "id": 0,
           "firstName": "John",
           "lastName": "Doe",
           "email": "john@doe.com"
         },
         {
-          "id": "1",
+          "id": 1,
           "firstName": "Jane",
           "lastName": "Doe",
           "email": "john@doe.com"
