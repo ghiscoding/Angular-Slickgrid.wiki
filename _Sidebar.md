@@ -24,6 +24,7 @@
 * Pagination Backend Services
     * [OData](/ghiscoding/Angular-Slickgrid/wiki/OData)
     * [GraphQL](/ghiscoding/Angular-Slickgrid/wiki/GraphQL)
+      * [JSON Result Structure](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-JSON-Result)
       * [Filtering Schema](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Filtering)
       * [Pagination Schema](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Pagination)
       * [Sorting Schema](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Sorting)
