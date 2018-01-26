@@ -17,7 +17,7 @@ export interface GraphqlResult {
 ```
 
 #### Users demo
-If we consider that we defined a grid of Users and you provided the `datasetName: 'users'` with 3 defined columns (firstName, lastName, email). The JSON result could look like the following:
+If we consider that we defined a grid of Users and we provided the `datasetName: 'users'` with 3 defined columns (firstName, lastName, email). The JSON result could look like the following:
 
 ```javascript
 {
