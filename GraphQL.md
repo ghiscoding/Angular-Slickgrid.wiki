@@ -111,7 +111,7 @@ export class MyComponent implements OnInit {
         // define all the on Event callbacks
         preProcess: () => this.displaySpinner(true),
         process: (query) => this.getCustomerApiCall(query),
-        postProcess: (response: GraphqlResult) => this.displaySpinner(false)
+        postProcess: (response) => this.displaySpinner(false)
       }
     };
   }
