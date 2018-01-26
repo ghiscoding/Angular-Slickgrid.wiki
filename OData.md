@@ -16,10 +16,7 @@ backendServiceApi: {
   service: BackendService;
 
   // add any options you might want to provide to the backend service
-  options: {
-      caseType: CaseType.pascalCase,
-      top: 25
-  },
+  options: OdataOption | GraphqlServiceOption;
 
   // On init (or on page load), what action to perform?
   onInit?: (query: string) => Promise<any> | Observable<any>;
