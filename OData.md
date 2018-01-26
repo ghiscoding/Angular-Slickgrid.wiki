@@ -106,8 +106,7 @@ export class MyComponent implements OnInit {
       postProcess: (response) => {
         this.displaySpinner(false);
         this.getCustomerCallback(response);
-      },
-      filterTypingDebounce: 700 // optional, DEFAULT to 750
+      }
     };
   }
 
