@@ -1,6 +1,7 @@
 The GraphQL JSON result will always follow a certain structure where only the dataset name and the `nodes` array will change. As so if we look at the `GraphqlResult` TypeScript interface, the JSON result will always follow this structure:
 
 #### `GraphqlResult` TypeScript interface
+The `datasetName` is the only dynamic portion of the structure and in our demo will be `users`.
 ```javascript
 export interface GraphqlResult {
   data: {
