@@ -9,10 +9,10 @@
     * [Grid Options](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/gridOption.interface.ts)
 * Column Functionalities
     * [Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors)
-    * Filters
-      * [Select Filter (dropdown)](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter)
     * [Formatters](/ghiscoding/Angular-Slickgrid/wiki/Formatters)
     * [Sorting](/ghiscoding/Angular-Slickgrid/wiki/Sorting)
+* Filters
+    * [Select Filter (dropdown)](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter)
 * [Localization (i18n)](/ghiscoding/Angular-Slickgrid/wiki/Localization)
     * [Component Sample](/ghiscoding/Angular-Slickgrid/wiki/Localization---Component-Sample)
 * Grid Functionalities
