@@ -2,7 +2,7 @@
 Select (dropdown) filter is useful when we want to filter the grid with 1 defined selection.
 
 ### How to use Select Filter
-Simply call the `editor` in your column definition with the `Editors` you want, as for example (`editor: Editors.text`). Here is an example with a full column definition: 
+Simply set the flag `filterable` to True and and enable the filters in the Grid Options. Here is an example with a full column definition: 
 ```javascript 
 // define you columns, in this demo Effort Driven will use a Select Filter
 this.columnDefinitions = [      
