@@ -61,14 +61,54 @@ this.columnDefinitions = [
 ];
 ```
 
-What if your select options have totally different value/label pair? In this case, you can use the customStructure: { label: 'customLabel', value: 'customValue'} to change the property name(s) to use.'
-What if you want to use "customStructure" and translation? Simply pass this flag enableTranslateLabel: true
-
-#### Editor Output Type
-You could also define an `outputType` to an inline editor. The only built-in Editor with this functionality for now is the `dateEditor`. For example, on a date field, we can call this `outputType: fieldType.dateIso` (by default it uses `dateUtc` as the output):
-```javascript
-this.columnDefinitions = [  
- { id: 'start', name: 'Start', field: 'start', type: FieldType.date, editor: Editors.date, outputType: fieldType.dateIso }
+### Custom Structure (key/label pair)
+What if your select options (collection) have totally different value/label pair? In this case, you can use the `customStructure` to change the property name(s) to use. You can change the label and/or the value, they can be passed independently. 
+```javascript 
+// define you columns, in this demo Effort Driven will use a Select Filter
+this.columnDefinitions = [      
+  { id: 'effort-driven', name: 'Effort Driven', field: 'effortDriven', 
+    formatter: Formatters.checkmark, 
+    type: FieldType.boolean,
+    filterable: true,
+    filter: {
+       customStructure: {
+         label: 'customLabel',
+         value: 'customValue'
+       },
+       searchTerm: '', // default selection
+       type: FormElementType.select,
+       selectOptions: [
+         { customValue: '', customLabel: '' }, 
+         { customValue: true, customLabel: 'true' }, 
+         { customValue: false, customLabel: 'false' } 
+      ]
+   }
 ];
 ```
 
+### Custom Structure with Translation
+What if you want to use `customStructure` and translate the labels? Simply pass the flag `enableTranslateLabel: true`
+
+```javascript 
+// define you columns, in this demo Effort Driven will use a Select Filter
+this.columnDefinitions = [      
+  { id: 'effort-driven', name: 'Effort Driven', field: 'effortDriven', 
+    formatter: Formatters.checkmark, 
+    type: FieldType.boolean,
+    filterable: true,
+    filter: {
+       customStructure: {
+         label: 'customLabel',
+         value: 'customValue'
+       },
+       enableTranslateLabel: true,
+       searchTerm: '', // default selection
+       type: FormElementType.select,
+       selectOptions: [
+         { customValue: '', customLabel: '' }, 
+         { customValue: true, customLabel: 'TRUE' }, 
+         { customValue: false, customLabel: 'FALSE' } 
+      ]
+   }
+];
+```
