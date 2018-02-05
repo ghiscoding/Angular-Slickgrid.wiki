@@ -12,6 +12,7 @@
     * [Formatters](/ghiscoding/Angular-Slickgrid/wiki/Formatters)
     * [Sorting](/ghiscoding/Angular-Slickgrid/wiki/Sorting)
 * Filters
+    * [Input Filter (dropdown)](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter)
     * [Select Filter (dropdown)](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter)
 * [Localization (i18n)](/ghiscoding/Angular-Slickgrid/wiki/Localization)
     * [Component Sample](/ghiscoding/Angular-Slickgrid/wiki/Localization---Component-Sample)
