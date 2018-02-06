@@ -1,6 +1,9 @@
 ### Description
 Select (dropdown) filter is useful when we want to filter the grid with 1 defined selection.
 
+### Demo
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
+
 ### How to use Select Filter
 Simply set the flag `filterable` to True and and enable the filters in the Grid Options. Here is an example with a full column definition: 
 ```javascript 
