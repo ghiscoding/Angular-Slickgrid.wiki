@@ -1,6 +1,8 @@
 You might find yourself re-using the same configurations over and over, in that case we got you covered. You can change any of the global options directly in your App Module through `forRoot` which accept an optional object of Grid Options.
 
 ```javascript
+import { AngularSlickgridModule } from 'angular-slickgrid';
+
 @NgModule({
   declarations: [ ... ],
   imports: [
@@ -18,5 +20,9 @@ You might find yourself re-using the same configurations over and over, in that 
       ...
     }),
     ...
-  ];
+  ],
+  providers: [ ... ]
+});
+
+export class AppModule { }
 ```
