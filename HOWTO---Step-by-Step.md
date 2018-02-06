@@ -60,12 +60,15 @@ $row-mouse-hover-color: lightgreen;
 ### 4. Include it in your App Module
 
 Include `AngularSlickgridModule` in your App Module (app.module.ts)
+**Note**
+Make sure to add the `forRoot` since it will throw an error in the console when not provided. 
+
 ```javascript
 import { AngularSlickgridModule } from 'angular-slickgrid';
 
 @NgModule({
   declarations: [AppComponent],
-  imports: [AngularSlickgridModule],
+  imports: [ AngularSlickgridModule.forRoot() ],
   bootstrap: [AppComponent]
 })
 export class AppModule { }
