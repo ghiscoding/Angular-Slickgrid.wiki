@@ -14,6 +14,7 @@
 * Filters
     * [Input Filter (dropdown)](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter)
     * [Select Filter (dropdown)](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter)
+* [Global Grid Options](/ghiscoding/Angular-Slickgrid/wiki/Global-Options)
 * [Localization (i18n)](/ghiscoding/Angular-Slickgrid/wiki/Localization)
     * [Component Sample](/ghiscoding/Angular-Slickgrid/wiki/Localization---Component-Sample)
 * Grid Functionalities
