@@ -62,7 +62,7 @@ taskTranslateFormatter: Formatter = (row, cell, value, columnDef, dataContext) =
 }
 ```
 
-#### Filtering with cell value and TranslateFormatter
+#### Filtering with Translated cell value (`translateFormatter`)
 Since the cell value is to be translated, the regular filtering might behave differently than excepted (it will filter against a translation key instead of filtering against the formatted output which is what we want). If you want to filter against the formatted output (`translateFormatter` or even a custom formatter), you need to enable the extra `params` flag `useFormatterOuputToFilter` to True, for more info please see [Wiki - input filter with localization](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filtering-with-localization-i18n)
 
 #### Using Angular-Slickgrid Formatters.Translate
