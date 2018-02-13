@@ -7,9 +7,6 @@ Multiple Select (dropdown) filter is useful when we want to filter the grid 1 or
 ##### Demo with Localization 
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/localization) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
 
-#### UI Sample
-![Multiple-Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/multipleSelect.png)
-
 ### How to use Select Filter
 Simply set the flag `filterable` to True and and enable the filters in the Grid Options. Here is an example with a full column definition: 
 ```javascript 
@@ -126,3 +123,14 @@ this.columnDefinitions = [
    }
 ];
 ```
+
+#### UI Sample
+##### FilterType.multipleSelect
+![Multiple-Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/multipleSelect.png)
+
+##### FilterType.singleSelect
+![Single-Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/singleSelect.png)
+
+##### FilterType.select (regular dropdown select)
+This one is less recommended and was the first implementation. This is a simple and plain select dropdown, there is no styling applied and is different in every browser. If you want a more consistent styling, then use the other 2 filters (`multipleSelect` or `singleSelect`)
+![Multiple-Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/multipleSelect.png)
