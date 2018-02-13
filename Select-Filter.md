@@ -13,6 +13,9 @@ For this filter to work you will need to add [Multiple-Select.js](http://wenzhix
 ##### Demo with Localization 
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/localization) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
 
+##### UI Sample
+Scroll down below
+
 ### Types
 There are 3 types of select filter
 1. `FilterType.singleSelect` which will filter the dataset with 1 value (uses `EQ` internally) with checkbox icons.
