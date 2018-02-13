@@ -1,5 +1,5 @@
 ### Index
-- [Regular Formatter](/ghiscoding/Angular-Slickgrid/wiki/Editors#inline-editors)
+- [Built-in Formatter](/ghiscoding/Angular-Slickgrid/wiki/Formatters#provided-formatters)
 - [Custom Formatter](/ghiscoding/Angular-Slickgrid/wiki/Editors#onclick-editor-icon-click)
 
 ### Definition
