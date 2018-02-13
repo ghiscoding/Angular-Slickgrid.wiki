@@ -14,7 +14,7 @@ For this filter to work you will need to add [Multiple-Select.js](http://wenzhix
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/localization) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
 
 ##### UI Sample
-Scroll down below to see the [UI Print Screens](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#ui-sample-1_)
+Scroll down below to see the [UI Print Screens](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#ui-sample-1)
 
 ### Types
 There are 3 types of select filter
