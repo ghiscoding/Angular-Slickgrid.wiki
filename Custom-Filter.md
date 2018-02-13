@@ -33,15 +33,39 @@ this.gridOptions = {
 };
 ```
 
-### Collection 
-If you want to pass a `collection` to your filter (for example, a multiple-select needs a select list of options), you can then use it in your custom filter through `columnDef.filter.collection`
-
 ### Default Search Term(s)
 If you want to load the grid with certain default filter(s), you can use the following optional properties:
 - `searchTerm` (single value) with `singleSelect` or `select`
 - `searchTerms` (array of values) with `multipleSelect`
 
 For example, setting a default value into an `input` element, you can simply get the search term with `columnDef.filter.searchTerm` and set the default value in jquery with `$(filterElm).val(this.searchTerm);`
+
+### Collection 
+If you want to pass a `collection` to your filter (for example, a multiple-select needs a select list of options), you can then use it in your custom filter through `columnDef.filter.collection`
+
+#### `key/label` pair
+By default a `collection` uses the `label/value` pair. You can loop through your `collection` and use the `label/value` properties. For example:
+```javascript
+// loop through collection to create select option
+this.columnDef.filter.collection.forEach((option: SelectOption) => {
+  // use the option value & label
+  options += `<option value="${option.value}">${option.label}</option>`;
+});
+```
+
+#### Custom Structure (key/label pair)
+What if your `collection` have totally different value/label pair? In this case, you can use the `customStructure` to change the property name(s) to use. You can change the label and/or the value, they can be passed independently. 
+For example:
+```javascript
+// use custom structure value/label pair
+const labelName = (this.columnDef.filter.customStructure) ? this.columnDef.filter.customStructure.label : 'label';
+const valueName = (this.columnDef.filter.customStructure) ? this.columnDef.filter.customStructure.value : 'value';
+
+this.columnDef.filter.collection.forEach((option: SelectOption) => {
+  // use the option value & translated label
+  options += `<option value="${option[valueName]}">${option[labelName]}</option>`;
+});
+```
 
 ### How to add Translation?
 
@@ -54,20 +78,6 @@ this.columnDef.filter.collection.forEach((option: SelectOption) => {
 
   // use the option value & translated label
   options += `<option value="${option.value}">${textLabel}</option>`;
-});
-```
-
-### Custom Structure (key/label pair)
-What if your `collection` have totally different value/label pair? In this case, you can use the `customStructure` to change the property name(s) to use. You can change the label and/or the value, they can be passed independently. 
-For example:
-```javascript
-// use custom structure value/label pair
-const labelName = (this.columnDef.filter.customStructure) ? this.columnDef.filter.customStructure.label : 'label';
-const valueName = (this.columnDef.filter.customStructure) ? this.columnDef.filter.customStructure.value : 'value';
-
-this.columnDef.filter.collection.forEach((option: SelectOption) => {
-  // use the option value & translated label
-  options += `<option value="${option[valueName]}">${option[labelName]}</option>`;
 });
 ```
 
