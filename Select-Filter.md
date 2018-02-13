@@ -25,6 +25,9 @@ There are 3 types of select filter
 3. `FilterType.select` which will filter the dataset with 1 value (uses `EQ` internally), same as `singleSelect` but uses styling from the browser setup.
   - this one is less recommended, it is a simple and plain select dropdown. There are no styling applied and will be different in every browser. If you want a more consistent visual UI, please use the other 2 filters (`multipleSelect` or `singleSelect`)
 
+### Multiple-Select (Single-Select) SASS Styling
+You can change the `multipleSelect` and `singleSelect` styling with SASS [variables](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/_variables.scss#L124) for styling. For more info on how to use SASS in your project, read the [Wiki - Styling](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Styling)
+
 ### How to use Select Filter
 Simply set the flag `filterable` to True and and enable the filters in the Grid Options. Here is an example with a full column definition: 
 ```javascript 
