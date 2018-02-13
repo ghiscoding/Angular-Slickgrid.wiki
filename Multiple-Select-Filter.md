@@ -8,7 +8,7 @@ Multiple Select (dropdown) filter is useful when we want to filter the grid 1 or
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/localization) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
 
 #### UI Sample
-![Default Slickgrid Example](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/MultipleSelect.png)
+![Multiple-Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/multipleSelect.png)
 
 ### How to use Select Filter
 Simply set the flag `filterable` to True and and enable the filters in the Grid Options. Here is an example with a full column definition: 
@@ -22,9 +22,15 @@ this.columnDefinitions = [
     type: FieldType.boolean,
     filterable: true,
     filter: {
+       collection: [ { value: '', label: '' }, { value: true, label: 'true' }, { value: false, label: 'false' } ],
+       type: FormElementType.multipleSelect,
        searchTerm: '', // default selection
-       type: FormElementType.select,
-       selectOptions: [ { value: '', label: '' }, { value: true, label: 'true' }, { value: false, label: 'false' } ]
+
+       // you can add "multiple-select" plugin options like styling the first row
+       filterOptions: {
+          offsetLeft: 14,
+          width: 100
+       },
    }
 ];
 
@@ -45,9 +51,9 @@ this.columnDefinitions = [
     type: FieldType.boolean,
     filterable: true,
     filter: {
-       searchTerm: '', // default selection
+       collection: [ { value: '', label: '' }, { value: true, labelKey: 'TRUE' }, { value: false, label: 'FALSE' } ],
        type: FormElementType.select,
-       selectOptions: [ { value: '', label: '' }, { value: true, labelKey: 'TRUE' }, { value: false, label: 'FALSE' } ]
+       searchTerm: '', // default selection
    }
 ];
 ```
@@ -62,10 +68,10 @@ this.columnDefinitions = [
     type: FieldType.boolean,
     filterable: true,
     filter: {
+       collection: [ { value: '', label: '' }, { value: true, label: 'true' }, { value: false, label: 'false' } ],
+       type: FormElementType.multipleSelect,
        enableTranslateLabel: true,
        searchTerm: '', // default selection
-       type: FormElementType.select,
-       selectOptions: [ { value: '', label: '' }, { value: true, label: 'true' }, { value: false, label: 'false' } ]
    }
 ];
 ```
@@ -80,17 +86,17 @@ this.columnDefinitions = [
     type: FieldType.boolean,
     filterable: true,
     filter: {
+       collection: [
+         { customValue: '', customLabel: '' }, 
+         { customValue: true, customLabel: 'true' }, 
+         { customValue: false, customLabel: 'false' } 
+       ],
        customStructure: {
          label: 'customLabel',
          value: 'customValue'
        },
+       type: FormElementType.multipleSelect,
        searchTerm: '', // default selection
-       type: FormElementType.select,
-       selectOptions: [
-         { customValue: '', customLabel: '' }, 
-         { customValue: true, customLabel: 'true' }, 
-         { customValue: false, customLabel: 'false' } 
-      ]
    }
 ];
 ```
@@ -106,18 +112,18 @@ this.columnDefinitions = [
     type: FieldType.boolean,
     filterable: true,
     filter: {
+       collection: [
+         { customValue: '', customLabel: '' }, 
+         { customValue: true, customLabel: 'TRUE' }, 
+         { customValue: false, customLabel: 'FALSE' } 
+       ],
        customStructure: {
          label: 'customLabel',
          value: 'customValue'
        },
        enableTranslateLabel: true,
        searchTerm: '', // default selection
-       type: FormElementType.select,
-       selectOptions: [
-         { customValue: '', customLabel: '' }, 
-         { customValue: true, customLabel: 'TRUE' }, 
-         { customValue: false, customLabel: 'FALSE' } 
-      ]
+       type: FormElementType.multipleSelect,
    }
 ];
 ```
