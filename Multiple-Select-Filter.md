@@ -1,6 +1,13 @@
 ### Description
 Multiple Select (dropdown) filter is useful when we want to filter the grid 1 or more search term value.
 
+### Types
+There are 3 types of select filter
+- `singleSelect` which will filter the dataset with 1 value (uses `EQ` internally)
+- `multipleSelect` which will do a search with 1 or more values (uses `IN` internally)
+- `select` which will filter the dataset with 1 value (uses `EQ` internally)
+  - This one is less recommended and was the first implementation. This is a simple and plain select dropdown, there are no styling applied and is different in every browser. If you want a more consistent styling, then use the other 2 filters (`multipleSelect` or `singleSelect`)
+
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
 
@@ -132,5 +139,5 @@ this.columnDefinitions = [
 ![Single-Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/singleFilter.png)
 
 ##### FilterType.select (regular dropdown select)
-This one is less recommended and was the first implementation. This is a simple and plain select dropdown, there is no styling applied and is different in every browser. If you want a more consistent styling, then use the other 2 filters (`multipleSelect` or `singleSelect`)
+This one is less recommended and was the first implementation. This is a simple and plain select dropdown, there are no styling applied and is different in every browser. If you want a more consistent styling, then use the other 2 filters (`multipleSelect` or `singleSelect`)
 ![Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/selectFilter.png)
