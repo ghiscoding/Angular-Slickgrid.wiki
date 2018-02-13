@@ -30,15 +30,15 @@ this.columnDefinitions = [
 ];
 ```
 
-### Custom Inline Editor
-To create a custom editor, you simply need to create a `class` implementing the [`Editors` interface](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/editor.interface.ts) and then use it in your grid with `editor: myCustomEditor` and that should be it. For a `class` example, you can take a look at any of the [inline editors](/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors) or take a look at the [floatEditor](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/editors/floatEditor.ts) for a very simple example. 
-
 ### Perform an action after inline edit
 #### Recommended way
 What is ideal is to bind to a SlickGrid Event, for that you can take a look at this [Wiki - On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
 
 #### Not the recommended way
 You could also, perform an action after the item changed event with `onCellChange`. However, this is not the recommended way, since it would require to add a `onCellChange` on every every single column definition. 
+
+### Custom Inline Editor
+To create a custom editor, you simply need to create a `class` implementing the [`Editors` interface](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/editor.interface.ts) and then use it in your grid with `editor: myCustomEditor` and that should be it. For a `class` example, you can take a look at any of the [inline editors](/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors) or take a look at the [floatEditor](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/editors/floatEditor.ts) for a very simple example. 
 
 ## OnClick Editor (icon click)
 Instead of an inline editor, you might want to simply click on an edit icon that could call a modal window, or a redirect URL, or whatever you wish to do. For that you can use the inline `onCellClick` event and define a callback function for the action (you could also create your [Custom Formatter](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Formatters)). 
