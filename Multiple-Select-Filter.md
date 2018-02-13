@@ -29,7 +29,7 @@ this.columnDefinitions = [
     filter: {
        collection: [ { value: '', label: '' }, { value: true, label: 'true' }, { value: false, label: 'false' } ],
        type: FilterType.multipleSelect,
-       searchTerm: '', // default selection
+       searchTerms: [], // default selection
 
        // you can add "multiple-select" plugin options like styling the first row
        filterOptions: {
@@ -46,9 +46,11 @@ this.gridOptions = {
 ```
 
 ### Default Search Term(s)
-If you want to load the grid with certain default filter(s), you can use:
+If you want to load the grid with certain default filter(s), you can use the following optional properties:
 - `searchTerm` (single value) with `singleSelect` or `select`
 - `searchTerms` (array of values) with `multipleSelect`
+
+There is no need to add/fill this property is you are not planning on setting defaults. 
 
 ### How to add Translation?
 #### LabelKey
@@ -62,7 +64,7 @@ this.columnDefinitions = [
     filterable: true,
     filter: {
        collection: [ { value: '', label: '' }, { value: true, labelKey: 'TRUE' }, { value: false, label: 'FALSE' } ],
-       type: FilterType.multipleSelect,
+       type: FilterType.singleSelect,
        searchTerm: '', // default selection
    }
 ];
@@ -79,9 +81,8 @@ this.columnDefinitions = [
     filterable: true,
     filter: {
        collection: [ { value: '', label: '' }, { value: true, label: 'true' }, { value: false, label: 'false' } ],
-       type: FilterType.multipleSelect,
-       enableTranslateLabel: true,
-       searchTerm: '', // default selection
+       type: FilterType.singleSelect,
+       enableTranslateLabel: true
    }
 ];
 ```
