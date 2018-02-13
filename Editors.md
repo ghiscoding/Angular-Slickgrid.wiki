@@ -22,9 +22,6 @@ this.columnDefinitions = [
     ];
 ```
 
-### Custom Inline Editor
-To create a custom editor, you simply need to create a `class` implementing the [`Editors` interface](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/editor.interface.ts) and then use it in your grid with `editor: myCustomEditor` and that should be it. For a `class` example, you can take a look at any of the [inline editors](/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors) or take a look at the [floatEditor](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/editors/floatEditor.ts) for a very simple example. 
-
 #### Editor Output Type
 You could also define an `outputType` to an inline editor. The only built-in Editor with this functionality for now is the `dateEditor`. For example, on a date field, we can call this `outputType: fieldType.dateIso` (by default it uses `dateUtc` as the output):
 ```javascript
@@ -32,6 +29,9 @@ this.columnDefinitions = [
  { id: 'start', name: 'Start', field: 'start', type: FieldType.date, editor: Editors.date, outputType: fieldType.dateIso }
 ];
 ```
+
+### Custom Inline Editor
+To create a custom editor, you simply need to create a `class` implementing the [`Editors` interface](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/editor.interface.ts) and then use it in your grid with `editor: myCustomEditor` and that should be it. For a `class` example, you can take a look at any of the [inline editors](/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors) or take a look at the [floatEditor](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/editors/floatEditor.ts) for a very simple example. 
 
 ### Perform an action after inline edit
 #### Recommended way
