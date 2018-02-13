@@ -9,11 +9,11 @@ Multiple Select (dropdown) filter is useful when we want to filter the grid 1 or
 
 ### Types
 There are 3 types of select filter
-- `singleSelect` which will filter the dataset with 1 value (uses `EQ` internally) with checkbox icons.
-- `multipleSelect` which will do a search with 1 or more values (uses `IN` internally) with radio icons.
+1. `FilterType.singleSelect` which will filter the dataset with 1 value (uses `EQ` internally) with checkbox icons.
+2. `FilterType.multipleSelect` which will do a search with 1 or more values (uses `IN` internally) with radio icons.
 
 ##### Less recommended
-- `select` which will filter the dataset with 1 value (uses `EQ` internally), same as `singleSelect` but uses styling from the browser setup.
+3. `FilterType.select` which will filter the dataset with 1 value (uses `EQ` internally), same as `singleSelect` but uses styling from the browser setup.
   - this one is less recommended, it is a simple and plain select dropdown. There are no styling applied and will be different in every browser. If you want a more consistent visual UI, please use the other 2 filters (`multipleSelect` or `singleSelect`)
 
 ### How to use Select Filter
