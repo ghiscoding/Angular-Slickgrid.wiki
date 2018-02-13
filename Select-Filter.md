@@ -154,4 +154,5 @@ this.columnDefinitions = [
 
 ##### FilterType.select (regular dropdown select)
 This one is less recommended, it is a simple and plain select dropdown. There are no styling applied and will be different in every browser. If you want a more consistent visual UI, please use the other 2 filters (`multipleSelect` or `singleSelect`)
+
 ![Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/selectFilter.png)
