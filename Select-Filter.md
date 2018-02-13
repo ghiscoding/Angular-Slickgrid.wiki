@@ -23,7 +23,7 @@ There are 3 types of select filter
 
 ##### Less recommended
 3. `FilterType.select` which will filter the dataset with 1 value (uses `EQ` internally), same as `singleSelect` but uses styling from the browser setup.
-  - this one is less recommended, it is a simple and plain select dropdown. There are no styling applied and will be different in every browser. If you want a more consistent visual UI, please use the other 2 filters (`multipleSelect` or `singleSelect`)
+  - this one is less recommended, it is a simple and plain select dropdown. There are no styling applied and will be different in every browser. If you want a more consistent visual UI, it's suggested to use the other 2 filters (`multipleSelect` or `singleSelect`)
 
 ### SASS Styling
 You can change the `multipleSelect` and `singleSelect` styling with SASS [variables](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/_variables.scss#L124) for styling. For more info on how to use SASS in your project, read the [Wiki - Styling](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Styling)
@@ -159,6 +159,6 @@ this.columnDefinitions = [
 ![Single-Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/singleFilter.png)
 
 ##### FilterType.select (regular dropdown select)
-This one is less recommended, it is a plain and simple select dropdown. Depending on your browser, the styling is expected to be different. If you want a more consistent styling, then please use the other 2 filters (`multipleSelect` or `singleSelect`)
+This one is less recommended, it is a plain and simple select dropdown. Depending on your browser, the styling is expected to be different. If you want a more consistent styling, then it's suggested to use the other 2 filters (`multipleSelect` or `singleSelect`)
 
 ![Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/selectFilter.png)
