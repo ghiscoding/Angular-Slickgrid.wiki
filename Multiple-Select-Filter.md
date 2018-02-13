@@ -51,7 +51,7 @@ this.columnDefinitions = [
     filterable: true,
     filter: {
        collection: [ { value: '', label: '' }, { value: true, labelKey: 'TRUE' }, { value: false, label: 'FALSE' } ],
-       type: FilterType.select,
+       type: FilterType.multipleSelect,
        searchTerm: '', // default selection
    }
 ];
