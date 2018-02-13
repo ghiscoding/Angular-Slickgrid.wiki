@@ -45,6 +45,11 @@ this.gridOptions = {
 };
 ```
 
+### Default Search Term(s)
+If you want to load the grid with certain default filter(s), you can use:
+- `searchTerm` (single value) with `singleSelect` or `select`
+- `searchTerms` (array of values) with `multipleSelect`
+
 ### How to add Translation?
 #### LabelKey
 For the Select (dropdown) filter, you can fill in the "labelKey" property, if found it will translate it right away. If no `labelKey` is provided nothing will be translated (unless you have `enableTranslateLabel` set to true), else it will use "label"
