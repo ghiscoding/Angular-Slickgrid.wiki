@@ -1,6 +1,6 @@
 ### Index
 - [Built-in Formatter](/ghiscoding/Angular-Slickgrid/wiki/Formatters#provided-formatters)
-- [Custom Formatter](/ghiscoding/Angular-Slickgrid/wiki/Editors#onclick-editor-icon-click)
+- [Custom Formatter](/ghiscoding/Angular-Slickgrid/wiki/Formatters#custom-formatter)
 
 ### Definition
 `Formatters` are functions that can be used to change and format certain column(s) in the grid. Please note that it does not alter the input data, it simply changes the styling of the column data (what the user visually see). 
