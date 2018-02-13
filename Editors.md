@@ -1,5 +1,5 @@
 ### Index
-- [Inline Editors](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Editors#onclick-editor-icon-click)
+- [Inline Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors#inline-editors)
 - [Icon Click Editor](/ghiscoding/Angular-Slickgrid/wiki/Editors#onclick-editor-icon-click)
 
 ## Inline Editors
