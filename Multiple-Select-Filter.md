@@ -18,7 +18,6 @@ this.columnDefinitions = [
   { id: 'title', name: 'Title', field: 'title' },
   { id: 'description', name: 'Description', field: 'description', filterable: true },
   { id: 'effort-driven', name: 'Effort Driven', field: 'effortDriven', 
-    formatter: Formatters.checkmark, 
     type: FieldType.boolean,
     filterable: true,
     filter: {
