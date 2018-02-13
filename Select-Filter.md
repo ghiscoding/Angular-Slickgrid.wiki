@@ -59,7 +59,7 @@ If you want to load the grid with certain default filter(s), you can use the fol
 - `searchTerm` (single value) with `singleSelect` or `select`
 - `searchTerms` (array of values) with `multipleSelect`
 
-There is no need to add/fill this property is you are not planning on setting defaults. 
+It is preferable to use this property only when intending to have default search term(s) when loading the grid.
 
 ### How to add Translation?
 #### LabelKey
