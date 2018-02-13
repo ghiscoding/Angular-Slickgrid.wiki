@@ -7,9 +7,17 @@ Input filter is the default filter when enabling filters.
 ### UI Usage
 All column types support the following operators: (`>`, `>=`, `<`, `<=`, `<>`, `!=`, `=`, `==`, `*`)
 Example: 
-- `>100`
-- `>=2001-01-01` 
-- `>02/28/17`
+- Number type
+  - `>100` => bigger than 100
+  - `<>100` => not include number 100
+- Date types
+  - `>=2001-01-01` => bigger or equal than date `2001-01-01`
+  - `<02/28/17` => smaller than date `02/28/17`
+- String type
+  - `<>John` (not include the sub-string `John`)
+  - `John*` => starts with the sub-string `John`
+  - `*Doe` => ends with the sub-string `Doe`
+
 
 #### Note
 For filters to work properly (default is `string`), make sure to provide a `FieldType` (type is against the dataset, not the Formatter), for example on a Date Filters, we can set the `FieldType` of dateUtc/date (from dataset) can use an extra option of `filterSearchType` to let user filter more easily. For example, with a column having a "UTC Date" coming from the dataset but has a `formatter: Formatters.dateUs`, you can type a date in US format `>02/28/2017`, also when dealing with UTC you have to take the time difference in consideration.
