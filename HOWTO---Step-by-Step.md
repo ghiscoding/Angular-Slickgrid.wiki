@@ -12,7 +12,7 @@ Then modify your `.angular-cli.json` file with the following Styles and Scripts:
 
 **Note 2:** [Flatpickr](https://github.com/chmln/flatpickr) is used by the date inline editor. If you are not planning to use it, you can skip including `flatpickr.css` in your `styles`.
 
-**Note 3:** [Multiple-Select.js](http://wenzhixin.net.cn/p/multiple-select) is a customized version of the original. Couple of small options were added to suit Angular-SlickGrid needs, which is why it points to `angular-slickgrid/lib` folder. This lib is required if you plan to use `multipleSelect` or `singleSelect` Filters (see [Wiki - Filter](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Select-Filter).
+**Note 3:** [Multiple-Select.js](http://wenzhixin.net.cn/p/multiple-select) is a customized version of the original. Couple of small options were added to suit Angular-SlickGrid needs, which is why it points to `angular-slickgrid/lib` folder. This lib is required if you plan to use `multipleSelect` or `singleSelect` Filters (see [Wiki - Filter](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Select-Filter)).
 
 ```json
 "styles": [
