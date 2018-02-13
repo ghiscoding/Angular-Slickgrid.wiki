@@ -1,3 +1,7 @@
+### Index
+- [Inline Editors](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Editors#onclick-editor-icon-click)
+- [Icon Click Editor](/ghiscoding/Angular-Slickgrid/wiki/Editors#onclick-editor-icon-click)
+
 ## Inline Editors
 `Angular-Slickgrid` ships with a few default inline editors (checkbox, dateEditor, float, integer, text, longText). You can see the full list [here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors).
 
