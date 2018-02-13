@@ -23,7 +23,7 @@ this.columnDefinitions = [
     filterable: true,
     filter: {
        collection: [ { value: '', label: '' }, { value: true, label: 'true' }, { value: false, label: 'false' } ],
-       type: FormElementType.multipleSelect,
+       type: FilterType.multipleSelect,
        searchTerm: '', // default selection
 
        // you can add "multiple-select" plugin options like styling the first row
@@ -52,7 +52,7 @@ this.columnDefinitions = [
     filterable: true,
     filter: {
        collection: [ { value: '', label: '' }, { value: true, labelKey: 'TRUE' }, { value: false, label: 'FALSE' } ],
-       type: FormElementType.select,
+       type: FilterType.select,
        searchTerm: '', // default selection
    }
 ];
@@ -69,7 +69,7 @@ this.columnDefinitions = [
     filterable: true,
     filter: {
        collection: [ { value: '', label: '' }, { value: true, label: 'true' }, { value: false, label: 'false' } ],
-       type: FormElementType.multipleSelect,
+       type: FilterType.multipleSelect,
        enableTranslateLabel: true,
        searchTerm: '', // default selection
    }
@@ -95,7 +95,7 @@ this.columnDefinitions = [
          label: 'customLabel',
          value: 'customValue'
        },
-       type: FormElementType.multipleSelect,
+       type: FilterType.multipleSelect,
        searchTerm: '', // default selection
    }
 ];
@@ -123,7 +123,7 @@ this.columnDefinitions = [
        },
        enableTranslateLabel: true,
        searchTerm: '', // default selection
-       type: FormElementType.multipleSelect,
+       type: FilterType.multipleSelect,
    }
 ];
 ```
