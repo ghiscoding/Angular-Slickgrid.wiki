@@ -126,11 +126,11 @@ this.columnDefinitions = [
 
 #### UI Sample
 ##### FilterType.multipleSelect
-![Multiple-Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/multipleSelect.png)
+![Multiple-Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/multipleSelectFilter.png)
 
 ##### FilterType.singleSelect
-![Single-Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/singleSelect.png)
+![Single-Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/singleFilter.png)
 
 ##### FilterType.select (regular dropdown select)
 This one is less recommended and was the first implementation. This is a simple and plain select dropdown, there is no styling applied and is different in every browser. If you want a more consistent styling, then use the other 2 filters (`multipleSelect` or `singleSelect`)
-![Multiple-Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/multipleSelect.png)
+![Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/selectFilter.png)
