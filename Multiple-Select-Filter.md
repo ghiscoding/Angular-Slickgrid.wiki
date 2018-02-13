@@ -1,11 +1,14 @@
 ### Description
-Select (dropdown) filter is useful when we want to filter the grid with 1 defined selection.
+Multiple Select (dropdown) filter is useful when we want to filter the grid 1 or more search term value.
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
 
 ##### Demo with Localization 
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/localization) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
+
+#### UI Sample
+![Default Slickgrid Example](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/formatters.png)
 
 ### How to use Select Filter
 Simply set the flag `filterable` to True and and enable the filters in the Grid Options. Here is an example with a full column definition: 
