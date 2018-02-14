@@ -151,7 +151,7 @@ export class GridBasicComponent implements OnInit {
 The last step is really to explore all the pages that are available in this Wiki, all the documentation will be place in here and so you should visit it often. For example a good starter is to look at the following
 - all the `Grid Options` you can take a look at, [Wiki - Grid Options](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/gridOption.interface.ts)
 - [Formatters](/ghiscoding/Angular-Slickgrid/wiki/Formatters)
-- [Inline Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors)
+- [Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors)
 - [Filters](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter)
 - [Grid Menu](/ghiscoding/Angular-Slickgrid/wiki/Grid-Menu)
 ... and much more, just explorer the Wikis through the sidebar index (on your right)
