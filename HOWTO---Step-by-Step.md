@@ -152,4 +152,5 @@ The last step is really to explore all the pages that are available in this Wiki
 - all the `Grid Options` you can take a look at, [Wiki - Grid Options](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/gridOption.interface.ts)
 - [Formatters](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Formatters)
 
-... and more to come
+### 8. Missing Features? (fear not)
+What if `Angular-Slickgrid` is missing feature(s) versus the original `SlickGrid`, fear not and directly use the `SlickGrid` and `DataView` objects that are expose from the start through Event Emitters. For more info continue reading on [Wiki - SlickGrid & DataView objects](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-&-DataView-Objects)
