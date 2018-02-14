@@ -26,6 +26,7 @@
       * [Grid Menu](/ghiscoding/Angular-Slickgrid/wiki/Grid-Menu)
     * [SlickGrid Plugins](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-Plugins)
       * [Row Selection](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection)
+* [SlickGrid & DataView objects](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-&-DataView-Objects)
 * Pagination Backend Services
     * [OData](/ghiscoding/Angular-Slickgrid/wiki/OData)
     * [GraphQL](/ghiscoding/Angular-Slickgrid/wiki/GraphQL)
