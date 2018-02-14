@@ -50,6 +50,7 @@ The following are SlickGrid features which are not yet included in this library
 - Reload a grid with certain preset (could be filters or sorts that we want to reload)
 - Grouping
 
-**NOTE** even though the missing feature are not built-in Angular-Slickgrid yet doesn't mean you can't do use them today. Angular-Slickgrid exposes the Slickgrid object and so you can do all functionality that SlickGrid offers (for example grouping).
+**NOTE** 
+What if `Angular-Slickgrid` is missing feature(s) versus the original `SlickGrid`, fear not and directly use the `SlickGrid` and `DataView` objects that are expose from the start through Event Emitters. For more info continue reading on [Wiki - SlickGrid & DataView objects](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-&-DataView-Objects)
 
 
