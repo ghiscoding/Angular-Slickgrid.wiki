@@ -153,4 +153,4 @@ The last step is really to explore all the pages that are available in this Wiki
 - [Formatters](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Formatters)
 
 ### 8. Missing Features? (fear not)
-What if `Angular-Slickgrid` is missing feature(s) versus the original `SlickGrid`, fear not and directly use the `SlickGrid` and `DataView` objects that are expose from the start through Event Emitters. For more info continue reading on [Wiki - SlickGrid & DataView objects](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-&-DataView-Objects)
+What if `Angular-Slickgrid` is missing feature(s) versus the original `SlickGrid`? Fear not and directly use the `SlickGrid` and `DataView` objects that are expose from the start through Event Emitters. For more info continue reading on [Wiki - SlickGrid & DataView objects](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-&-DataView-Objects) and [Wiki - Grid & DataView Events](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
