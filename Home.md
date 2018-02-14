@@ -23,6 +23,11 @@ This is a work in progress, but so far here are some of the features that `angul
 - Bootstrap Theme with SASS variables for extra customization (if you create a theme, then please make a PR)
 - Auto-resize (boolean flag), will resize the datagrid viewport with available space even on browser resize (basically takes available space of it's container)
 - Inline Editors (number, float, text, longText, date, ... you can also create your own custom ones)
+- Formatters to display something different in UI, for example a boolean flag can be shown as a Font-Awesome checkmark icon
+- Filters (input text, select, multi-select, single-select & even custom filter)
+  - input text also support operators at the beginning of the input text:
+    - `<`, `<=`, `>`, `>=`, `<>`, `!=`, `==`, `*`
+    - `*` can be used for startsWith and endsWith
 - Support all the SlickGrid [Controls](https://github.com/6pac/SlickGrid/tree/master/controls) and [Plugins](https://github.com/6pac/SlickGrid/tree/master/plugins)
 - Row(s) Selection
 - Server side (backend) Services (filtering, sorting, pagination)
@@ -42,8 +47,9 @@ This is a work in progress, but so far here are some of the features that `angul
 ## Missing features (planned items)
 The following are SlickGrid features which are not yet included in this library
 - Export to CSV
-- Filters to support multi-select dropdown and eventually custom filters
 - Reload a grid with certain preset (could be filters or sorts that we want to reload)
 - Grouping
+
+**NOTE** even though the missing feature are not built-in Angular-Slickgrid yet doesn't mean you can't do use them today. Angular-Slickgrid exposes the Slickgrid object and so you can do all functionality that SlickGrid offers (for example grouping).
 
 
