@@ -3,10 +3,10 @@ Multiple Select (dropdown) filter is useful when we want to filter the grid 1 or
 
 #### Note
 For this filter to work you will need to add [Multiple-Select.js](http://wenzhixin.net.cn/p/multiple-select) to your `angular-cli.json` file, however this is a customized version of the original (thought all the original lib options are available so you can still consult the original site for all options). Couple of small options were added to suit Angular-SlickGrid needs, which is why it points to `angular-slickgrid/lib` folder. This lib is required if you plan to use `multipleSelect` or `singleSelect` Filters. What was customized to (compare to the original)
-- added an option `okButton` to add an OK button for simpler closing of the dropdown
+- `okButton` option was added to add an OK button for simpler closing of the dropdown after selecting multiple options.
   - For locale, a `okButtonText` was also added
-- added option `offsetLeft` to make it possible to offset the dropdown. By default it is set to 0 and is aligned to the left of the select element. This option is particularly helpful when used as the last right column, not to fall off the screen.
-- added option `autoWidth` which will automatically resize the dropdown with the same width as the select filter element.
+- `offsetLeft` option was added to make it possible to offset the dropdown. By default it is set to 0 and is aligned to the left of the select element. This option is particularly helpful when used as the last right column, not to fall off the screen.
+- `autoWidth` option was added to automatically resize the dropdown with the same width as the select filter element.
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
