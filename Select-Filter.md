@@ -6,7 +6,7 @@ For this filter to work you will need to add [Multiple-Select.js](http://wenzhix
 - `okButton` option was added to add an OK button for simpler closing of the dropdown after selecting multiple options.
   - For locale, a `okButtonText` was also added
 - `offsetLeft` option was added to make it possible to offset the dropdown. By default it is set to 0 and is aligned to the left of the select element. This option is particularly helpful when used as the last right column, not to fall off the screen.
-- `autoWidth` option was added to automatically resize the dropdown with the same width as the select filter element.
+- `autoDropWidth` option was added to automatically resize the dropdown with the same width as the select filter element.
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
