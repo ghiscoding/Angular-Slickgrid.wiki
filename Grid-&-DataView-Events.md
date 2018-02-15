@@ -8,8 +8,8 @@ Angular-Slickgrid (starting with version `0.7.10`) have the following Event Emit
 - `onBeforeGridDestroy`
 - `onAfterGridDestroyed`
 
-##### OBSOLETE in future version
-These 2 Event Emitters got renamed to be consistent in the naming
+##### DEPRECATED (please don't use)
+These 2 Event Emitters got renamed to be consistent in the naming. 
 - `dataviewChanged` renamed to `onDataviewCreated`
 - `gridChanged` renamed to `onGridCreated` 
 
