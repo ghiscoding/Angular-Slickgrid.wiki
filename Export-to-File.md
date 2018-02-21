@@ -43,7 +43,7 @@ Inside the column definition there are couple of flags you can set and also some
 
 #### Behaviors
 - If you have a `headerKey` defined (for Translate (i18n)), it will use the translated value as the Header Title
-- The file will automatically have the UTF-8 BOM encoding so that it works with Latin and even Unicode characters.
+- The file will automatically have the UTF-8 BOM encoding so that it works with Latin and even Unicode characters (see [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Export-to-File#ui-sample).
 > The UTF-8 BOM is a sequence of bytes (EF BB BF) that allows the reader to identify a file as being encoded in UTF-8.
 
 ```javascript
