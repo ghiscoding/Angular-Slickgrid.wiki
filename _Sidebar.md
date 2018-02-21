@@ -21,6 +21,7 @@
 * Grid Functionalities
     * [On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
     * [Add/Update/Highlight item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item)
+    * [Export to File](/ghiscoding/Angular-Slickgrid/wiki/Export-to-File)
     * SlickGrid Controls
       * [Column Picker](/ghiscoding/Angular-Slickgrid/wiki/Column-Picker)
       * [Grid Menu](/ghiscoding/Angular-Slickgrid/wiki/Grid-Menu)
