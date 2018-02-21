@@ -1,5 +1,6 @@
 ### index
-- [UI Sample](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Export-to-File#ui-sample)
+- [Grid Options](/ghiscoding/Angular-Slickgrid/wiki/Export-to-File#grid-options)
+- [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Export-to-File#ui-sample)
 
 You can Export to File in multiple formats, the following are supported
 - Export to CSV format
