@@ -1,3 +1,5 @@
+### index
+
 You can Export to File in multiple formats, the following are supported
 - Export to CSV format
 - Export to Text file with a delimiter of your choice (Tab delimited is a good one to use)
@@ -63,3 +65,7 @@ this.gridOptions = {
 };
 ```
 What we can see from the example, is that it will use all Formatters (when exist) on this grid, except for the last column "Completed" since that column has explicitly defined `exportWithFormatter: false`
+
+### UI Sample
+The Export to File handles all characters well, from Latin, to Unicode, to even Unicorn emoji, it all works with all browsers (Chrome, Firefox, even IE11, I don't have access to other versions that that). Here's a demo 
+![export-to-file](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/screenshots/export-to-file.png)
