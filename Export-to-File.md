@@ -1,8 +1,9 @@
-### index
+#### index
 - [Grid Options](/ghiscoding/Angular-Slickgrid/wiki/Export-to-File#grid-options)
 - [Column Definition & Options](/ghiscoding/Angular-Slickgrid/wiki/Export-to-File#column-definition-and-options)
 - [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Export-to-File#ui-sample)
 
+### Description
 You can Export to File in multiple formats, the following are supported
 - Export to CSV format
 - Export to Text file with a delimiter of your choice (Tab delimited is a good one to use)
