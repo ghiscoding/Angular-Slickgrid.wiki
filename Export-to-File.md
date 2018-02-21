@@ -32,7 +32,7 @@ this.gridOptions = {
 ```
 
 ### Column Definition and Options
-#### Flags
+#### Options
 Inside the column definition there are couple of flags you can set and also some behavior that should be aware of:
 - `excludeFromExport` flag, which as it's name suggest will skip that column from the export
 - `exportWithFormatter` flag (same as Grid Options but this flag defined in the Column Definition has higher priority). 
