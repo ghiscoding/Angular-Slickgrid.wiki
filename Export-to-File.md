@@ -51,7 +51,10 @@ this.columnDefinitions = [
   { id: 'id', name: 'ID', field: 'id', 
     excludeFromExport: true // skip the "id" column from the export
   },
-  { id: 'title', name: 'Title', field: 'id', headerKey: 'TITLE' },
+  { id: 'title', name: 'Title', field: 'id', headerKey: 'TITLE',
+    formatter: myCustomTitleFormatter,
+    exportWithFormatter: false // this Formatter will not be evaluated 
+  },
   { id: 'start', name: 'Start', field: 'start', 
     headerKey: 'START', 
     formatter: Formatters.dateIso // this formatter will be used for the export
@@ -61,8 +64,8 @@ this.columnDefinitions = [
     formatter: Formatters.dateIso // this formatter will be used for the export
   },
   { id: 'completed', name: 'Completed', field: 'completed', headerKey: 'COMPLETED', 
-    formatter: Formatters.checkmark,
-    exportWithFormatter: false // this Formatter will not be evaluated
+    formatter: Formatters.checkmark,              // will display a checkmark icon in the UI
+    customFormatter: Formatters.translateBoolean, // will export a translated value, e.g. in French, True would show as 'Vrai'
   }
 ];
 
