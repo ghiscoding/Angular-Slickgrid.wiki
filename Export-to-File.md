@@ -70,6 +70,30 @@ this.gridOptions = {
 ```
 What we can see from the example, is that it will use all Formatters (when exist) on this grid, except for the last column "Completed" since that column has explicitly defined `exportWithFormatter: false`
 
+### Export from a Button Click Event
+You can use the export from the Grid Menu and/or you can simply create your own buttons to export. 
+#### View
+```html
+<button class="btn btn-default btn-sm" (click)="exportToFile('csv')">
+   Download to CSV
+</button>
+<button class="btn btn-default btn-sm" (click)="exportToFile('txt')">
+    Download to Text
+</button>
+```
+
+##### Component
+The code below is just an example and it can be configured in many ways, the delimiter used can also be anything you want. 
+```javascript
+exportToFile(type = 'csv') {
+  this.exportService.exportToFile({
+    delimiter: (type === 'csv') ? DelimiterType.comma : DelimiterType.tab,
+    filename: 'myExport',
+    format: (type === 'csv') ? FileType.csv : FileType.txt
+  });
+}
+```
+
 ### UI Sample
 The Export to File handles all characters well, from Latin, to Unicode, to even Unicorn emoji, it all works with all browsers (Chrome, Firefox, even IE11, I don't have access to other versions that that). Here's a demo 
 ![export-to-file](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/screenshots/export-to-file.png)
