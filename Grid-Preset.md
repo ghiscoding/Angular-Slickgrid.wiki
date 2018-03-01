@@ -1,1 +1,0 @@
-Preload a grid with certain presets like Filters / Sorters / Pagination
