@@ -40,6 +40,7 @@ import { GridState, GridStateService } from 'angular-slickgrid';
 export class GridDemoComponent {
   constructor(private gridStateService: GridStateService) { }
 
+  // you can save it to Local Storage of DB in this call
   saveCurrentGridState(grid) {
     const gridState: GridState = this.gridStateService.getCurrentGridState();
     console.log('Leaving page with current grid state', gridState);
