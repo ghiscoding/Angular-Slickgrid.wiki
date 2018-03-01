@@ -1,8 +1,13 @@
-### Description
-Preload a grid with certain presets like `Filters` / `Sorters` / `Pagination`
+### Descriptions
+#### Grid State
+The `Grid State` are what we defined as the currently used `Filters` / `Sorters` / `Pagination` of the actual grid. 
+#### Presets
+Presets can be used to preset a grid with certain `Filters` / `Sorters` / `Pagination`. 
+#### Combining the two together
+So basically, the idea is to save the `Grid State` in Local Storage (or DB) before the grid gets destroyed and once we come back to that same page we can preset the grid with the exact same state as it was before leaving the page (just like if we were doing a forward/back button with browser history).
 
 **Note**
-
+It currently does not hold the `columns` (order position with show/hide flag), but there are a plan to also add them in the future. If you wish to help and contribute, please reach out by opening a new issue. 
 
 ### Demo
 #### Regular grid
@@ -12,3 +17,32 @@ Preload a grid with certain presets like `Filters` / `Sorters` / `Pagination`
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/gridgraphql) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-graphql.component.ts)
 
 ### How to use it?
+You can get the `Grid State` at any point in time. However if you wish to save the grid state before leaving the page and store that in Local Storage, then the best way is to use the `onBeforeGridDestroy` Event Emitter.
+
+**Template**
+```html
+<angular-slickgrid gridId="grid1"
+            [columnDefinitions]="columnDefinitions"
+            [gridOptions]="gridOptions"
+            [dataset]="dataset"
+            (onBeforeGridDestroy)="saveCurrentGridState($event)">
+  </angular-slickgrid>
+```
+
+**Component**
+```javascript
+import { GridState, GridStateService } from 'angular-slickgrid';
+
+@Component({
+  templateUrl: './grid-demo.component.html'
+})
+@Injectable()
+export class GridDemoComponent {
+  constructor(private gridStateService: GridStateService) { }
+
+  saveCurrentGridState(grid) {
+    const gridState: GridState = this.gridStateService.getCurrentGridState();
+    console.log('Leaving page with current grid state', gridState);
+  }
+}
+```
