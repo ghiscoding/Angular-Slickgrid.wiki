@@ -1,6 +1,6 @@
 ### Descriptions
 #### Grid State
-The `Grid State` are what we defined as the currently used `Filters` / `Sorters` / `Pagination` of the actual grid. 
+The `Grid State` are what we defined as the currently used `Filters` / `Sorters` / `Pagination` of the actual grid (pagination is only used with a backend service). 
 #### Presets
 Presets can be used to preset a grid with certain `Filters` / `Sorters` / `Pagination`. 
 #### Combining the two together
