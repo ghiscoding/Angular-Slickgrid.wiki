@@ -67,7 +67,6 @@ export interface CurrentFilter {
 export interface CurrentSorter {
   columnId: string;
   direction: SortDirection | SortDirectionString;
-  sortAsc?: boolean;
 }
 export interface GridState {
   filters?: CurrentFilter[];
