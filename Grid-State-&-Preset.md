@@ -16,7 +16,7 @@ It currently does not hold the `columns` (order position with show/hide flags), 
 #### with Backend Service
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/gridgraphql) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-graphql.component.ts)
 
-### How to get current Grid State?
+## Grid State
 You can get the `Grid State` at any point in time. However if you wish to save the grid state before leaving the page and store that in Local Storage, then the best way is to use the `onBeforeGridDestroy` Event Emitter.
 
 **Template**
@@ -53,3 +53,69 @@ What happens when we use the grid `presets` and a [Filter Default SearchTerm](/g
 1. Do we have any `presets`? Yes use them, else go to step 2
 2. Do we have any `Filter searchTerm(s)`? Yes use them, else go to step 3
 3. No `presets` and no `searchTerm(s)`, load grid with default grid & column definitions
+
+## Grid Presets
+### Structure
+The current structure of a Grid Presets is the following
+```javascript
+export interface CurrentFilter {
+  columnId: string;
+  operator?: OperatorType | OperatorString;
+  searchTerm?: SearchTerm;
+  searchTerms?: SearchTerm[];
+}
+export interface CurrentSorter {
+  columnId: string;
+  direction: SortDirection | SortDirectionString;
+  sortAsc?: boolean;
+}
+export interface GridState {
+  filters?: CurrentFilter[];
+  sorters?: CurrentSorter[];
+  pagination?: {
+    pageNumber: number;
+    pageSize: number;
+  };
+}
+```
+
+#### Example
+For example, we can set `presets` on a grid like so:
+**Component**
+```javascript
+import { GridState, GridStateService } from 'angular-slickgrid';
+
+@Component({
+  templateUrl: './grid-demo.component.html'
+})
+@Injectable()
+export class GridDemoComponent {
+  constructor(private gridStateService: GridStateService) { }
+
+  ngOnInit(): void {
+    this.columnDefinitions = [
+      { id: 'name', name: 'Name', field: 'name', filterable: true, sortable: true, sortable: true },
+      { id: 'duration', name: 'Duration', field: 'duration', filterable: true, sortable: true },
+      { id: 'complete', name: '% Complete', field: 'percentComplete', filterable: true, sortable: true },
+    ];
+
+    this.gridOptions = {
+      enableFiltering: true,
+
+      // use columnDef searchTerms OR use presets as shown below
+      presets: {
+        filters: [
+          { columnId: 'duration', searchTerms: [2, 22, 44] },
+          { columnId: 'complete', searchTerm: '>5' }
+        ],
+        sorters: [
+          { columnId: 'duration', direction: 'DESC' },
+          { columnId: 'complete', direction: 'ASC' }
+        ],
+
+        // with Backend Service ONLY, you can also add Pagination info
+        pagination: { pageNumber: 2, pageSize: 20 }
+      }
+    };
+}
+```
