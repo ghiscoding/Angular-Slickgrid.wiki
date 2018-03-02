@@ -65,6 +65,9 @@ If you want to load the grid with certain default filter(s), you can use the fol
 
 It is preferable to use this property only when intending to have default search term(s) when loading the grid.
 
+**NOTE**
+If you also have `presets` in the grid options, then your `searchTerm(s)` will be ignored since `presets` have higher priority over `searchTerm(s)`. See [Grid State & Grid Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset) from more info.
+
 ### How to add Translation?
 #### LabelKey
 For the Select (dropdown) filter, you can fill in the "labelKey" property, if found it will translate it right away. If no `labelKey` is provided nothing will be translated (unless you have `enableTranslateLabel` set to true), else it will use "label"
