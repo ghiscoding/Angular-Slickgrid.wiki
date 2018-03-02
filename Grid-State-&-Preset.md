@@ -47,3 +47,9 @@ export class GridDemoComponent {
   }
 }
 ```
+
+### Using Grid Presets & Filter SearchTerm(s)
+What happens when we use the grid `presets` and a [Filter Default SearchTerm](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#default-search-terms)? In this case, the `presets` will win over filter searchTerm(s). The cascading order of priorities is the following
+1. Do we have any `presets`? Yes use them, else go to step 2
+2. Do we have any `Filter searchTerm(s)`? Yes use them, else go to step 3
+3. No `presets` and no `searchTerm(s)`, load grid with default grid definition & column definitions
