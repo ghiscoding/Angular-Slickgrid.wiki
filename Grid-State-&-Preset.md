@@ -16,7 +16,7 @@ It currently does not hold the `columns` (order position with show/hide flags), 
 #### with Backend Service
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/gridgraphql) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-graphql.component.ts)
 
-### How to use it?
+### How to get current Grid State?
 You can get the `Grid State` at any point in time. However if you wish to save the grid state before leaving the page and store that in Local Storage, then the best way is to use the `onBeforeGridDestroy` Event Emitter.
 
 **Template**
