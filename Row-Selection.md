@@ -80,3 +80,44 @@ gridReady(grid) {
   });
 }
 ```
+
+## Mixing Multiple Row Selections & Single Row Selection
+SlickGrid is so powerful and customizable, you could if you wish mix the multiple row selections (cell column 1) and single row selection (any other cell click). For that though, you will need to use 2 SlickGrid Events (`onClick` and `onSelectedRowsChanged`). For example with a `delegate` we can do it this way:
+
+#### View
+```html
+<angular-slickgrid gridId="grid4"
+      (onGridCreated)="gridReady($event)"
+      [columnDefinitions]="columnDefinitions"
+      [gridOptions]="gridOptions"
+      [dataset]="dataset">
+</angular-slickgrid>
+```
+
+#### Component
+```javascript
+export class Example1 implements OnInit, OnDestroy {
+  ngOnDestroy(): void {
+    // unsubscrible any Slick.Event you might have used
+    // a reminder again, these are SlickGrid Event, not RxJS events
+    this.gridObj.onSelectedRowsChanged.unsubscribe();
+    this.gridObj.onClick.unsubscribe();
+  }
+
+  gridReady(grid) {
+    this.gridObj = grid;
+
+    grid.onSelectedRowsChanged.subscribe((e, args) => {
+      console.log('multiple row checkbox selected', event, args);
+    });
+
+    grid.onClick.subscribe((e, args) => {
+      // when clicking on any cell, we will make it the new selected row
+      // however, we don't want to interfere with multiple row selection checkbox which is on 1st column cell
+      if (args.cell !== 0) {
+        grid.setSelectedRows([args.row]);
+      }
+    });
+  }
+}
+```
