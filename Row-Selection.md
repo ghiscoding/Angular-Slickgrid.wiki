@@ -21,6 +21,7 @@ For a single row selection, you need to `enableCellNavigation` and `enableRowSel
 this.gridOptions = {
   enableAutoResize: true,
   enableCellNavigation: true,
+  enableCheckboxSelector: true,
   enableRowSelection: true
 }
 
