@@ -62,22 +62,30 @@ As for multiple row selections, you need to disable `enableCellNavigation` and e
 
 #### Component
 ```javascript
-this.gridOptions = {
-  enableAutoResize: true,
-  enableCellNavigation: false,
-  enableCheckboxSelector: true,
-  enableRowSelection: true
-}
+export class Example1 implements OnInit, OnDestroy {
+  ngOnDestroy(): void {
+    // unsubscrible any Slick.Event you might have used
+    // a reminder again, these are SlickGrid Event, not RxJS events
+    this.gridObj.onSelectedRowsChanged.unsubscribe();
+    this.gridObj.onClick.unsubscribe();
+  }
 
-gridReady(grid) {
-  grid.onSelectedRowsChanged.subscribe((e, args) => {
-    if (Array.isArray(args.rows)) {
-      this.selectedObjects = args.rows.map(idx => {
-        const item = grid.getDataItem(idx);
-        return item.title || '';
-      });
+  ngOnInit() {
+    this.gridOptions = {
+      enableAutoResize: true,
+      enableCellNavigation: false,
+      enableCheckboxSelector: true,
+      enableRowSelection: true
     }
-  });
+ }
+
+  gridReady(grid) {
+    this.gridObj = grid;
+
+    grid.onSelectedRowsChanged.subscribe((e, args) => {
+      // user clicked on the 1st column, multiple checkbox selection
+      console.log('multiple row checkbox selected', event, args);
+    });
 }
 ```
 
