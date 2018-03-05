@@ -108,6 +108,7 @@ export class Example1 implements OnInit, OnDestroy {
     this.gridObj = grid;
 
     grid.onSelectedRowsChanged.subscribe((e, args) => {
+      // user clicked on the 1st column, multiple checkbox selection
       console.log('multiple row checkbox selected', event, args);
     });
 
