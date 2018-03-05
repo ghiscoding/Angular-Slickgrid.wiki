@@ -1,7 +1,7 @@
 ##### index
 [Single Row Selection](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#single-row-selection)
 [Unsubscribe Events](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#unsubscribe)
-[Multiple Row Selections]()
+[Multiple Row Selections](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#multiple-row-selections)
 
 
 For row selection, you can simply play with couple of grid options (see below) and subscribe to `onSelectedRowsChanged` (a SlickGrid Event that is, it's not an Observable). However please note that `onSelectedRowsChanged` is a function available on the `Grid` object and you will need bind to `(gridChanged)` to get the object when grid is ready. There are 2 types of row selection(s) which you can do.
