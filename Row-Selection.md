@@ -9,7 +9,7 @@ For a single row selection, you need to `enableCellNavigation` and `enableRowSel
 #### View
 ```html
 <angular-slickgrid gridId="grid4"
-      (gridChanged)="gridReady($event)"
+      (onGridCreated)="gridReady($event)"
       [columnDefinitions]="columnDefinitions"
       [gridOptions]="gridOptions"
       [dataset]="dataset">
