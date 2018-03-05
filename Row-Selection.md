@@ -1,6 +1,6 @@
 ##### index
-[Single Row Selection](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#single-row-selection)
-[Unsubscribe Events]()
+[Single Row Selection](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#single-row-selection)
+[Unsubscribe Events](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#unsubscribe)
 [Multiple Row Selections]()
 
 
