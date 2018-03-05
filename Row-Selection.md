@@ -36,6 +36,16 @@ gridReady(grid) {
 }
 ```
 
+### Unsubscribe
+Don't forget to unsubscribe any Event including Slickgrid Events.
+```javascript
+ngOnDestroy(): void {
+    // unsubscrible any Slick.Event you might have used
+    // a reminder again, these are SlickGrid Event, not RxJS events
+    this.gridObj.onSelectedRowsChanged.unsubscribe();
+}
+```
+
 ## Multiple Row Selections
 As for multiple row selections, you need to disable `enableCellNavigation` and enable `enableCheckboxSelector` and `enableRowSelection`. Then as describe earlier, you will subscribe to `onSelectedRowsChanged` (for that you need to bind to `(gridChanged)`). 
 
