@@ -1,5 +1,6 @@
 #### index
 - [Grid State](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#grid-state-1)
+- [Grid Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#grid-presets)
 
 ### Demo
 #### Regular grid
