@@ -1,8 +1,8 @@
 ### Index
 - [Built-in Formatter](/ghiscoding/Angular-Slickgrid/wiki/Formatters#provided-formatters)
-- [Extra Params/Arguments](/ghiscoding/aurelia-slickgrid/wiki/Formatters#extra-argumentsparams)
-- [Custom Formatter](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Formatters#custom-formatter)
-- [UI Sample](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Formatters#ui-sample)
+- [Extra Params/Arguments](/ghiscoding/Angular-Slickgrid/wiki/Formatters#extra-argumentsparams)
+- [Custom Formatter](/ghiscoding/Angular-Slickgrid/wiki/Formatters#custom-formatter)
+- [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Formatters#ui-sample)
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/formatter) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-formatter.component.ts)
