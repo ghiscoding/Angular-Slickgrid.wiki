@@ -1,4 +1,5 @@
 #### index
+- [Description](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#descriptions)
 - [Grid State](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#grid-state-1)
 - [Grid Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#grid-presets)
 
@@ -9,7 +10,7 @@
 #### with Backend Service
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/gridgraphql) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-graphql.component.ts)
 
-### Descriptions
+## Descriptions
 #### Grid State
 The `Grid State` are what we defined as the currently used `Filters` / `Sorters` / `Pagination` of the actual grid (pagination is only returned when used with Backend Service API). 
 #### Presets
