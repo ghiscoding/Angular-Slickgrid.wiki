@@ -2,7 +2,7 @@
 - [Built-in Formatter](/ghiscoding/Angular-Slickgrid/wiki/Formatters#provided-formatters)
 - [Custom Formatter](/ghiscoding/Angular-Slickgrid/wiki/Formatters#custom-formatter)
 - [Extra Params/Arguments](/ghiscoding/aurelia-slickgrid/wiki/Formatters#extra-argumentsparams)
-- [UI Sample](/ghiscoding/aurelia-slickgrid/wiki/Formatters#ui-sample)
+- [UI Sample](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Formatters#ui-sample)
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/formatter) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-formatter.component.ts)
@@ -61,6 +61,19 @@ export class GridBasicComponent implements OnInit {
     ];
   }
 }
+```
+
+### Extra Arguments/Params
+What if you want to pass extra arguments that you want to use within the Formatter? You can use `params` for that. For example, let say you have a custom formatter to build a select list (dropdown), you could do it this way:
+```javascript
+let optionList = ['True', 'False'];
+
+this.columnDefinitions = [
+      { id: 'title', field: 'title',
+        headerTranslate: 'TITLE', 
+        formatter: myCustomSelectFormatter,
+        params: { options: optionList }
+      },
 ```
 
 ## Custom Formatter
