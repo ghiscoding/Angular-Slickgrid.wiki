@@ -19,6 +19,8 @@ For a [UI sample](/ghiscoding/Angular-Slickgrid/wiki/Formatters#ui-sample), scro
 - `arrayToCsv` : takes an array of text and returns it as CSV string
 - `checkbox` : a simple HTML checkbox (it's preferable to use `checkmark` for a better UI)
 - `checkmark` : uses Font-Awesome [(fa-check)](http://fontawesome.io/icon/check/)
+- `complexObject`: takes a complex object (with a `field` that has a `.` notation) and pull correct value
+  - e.g.: `field: 'user.firstName', formatter: Formatters.complexObject`, will display the user's first name
 - `dateIso` : represents a Date in ISO format (YYYY-MM-DD)
 - `dateTimeIso` : represents a Date in ISO format & time in 24hrs (YYYY-MM-DD h:mm:ss) 
 - `dateTimeIsoAmPm` : represents a Date in ISO format & time am/pm (YYYY-MM-DD h:mm:ss a) 
@@ -26,6 +28,9 @@ For a [UI sample](/ghiscoding/Angular-Slickgrid/wiki/Formatters#ui-sample), scro
 - `dateTimeUs` : represents a Date in ISO format & time in 24hrs (MM/DD/YYYY h:mm:ss) 
 - `dateTimeUsAmPm` : represents a Date in ISO format & time am/pm (MM/DD/YYYY h:mm:ss a) 
 - `hyperlink`: format a link into a clickable hyperlink url
+- `hyperlinkUriPrefix`: format a URI prefix into an hyperlink 
+- `multiple`: pipe multiple formatters (executed in sequence), use `params` to pass the list of formatters.
+   - e.g.: `{ field: 'title', formatter: Formatters.multiple, params: { formatters: [ Formatters.lowercase, `Formatters.uppercase ] }`
 - `percentComplete` : takes a percentage value (0-100%), displays a bar following this logic:
    - `red`: < 30%, `grey`: < 70%, `green`: >= 70%
 - `percentCompleteBar` : same as `percentComplete` but uses [Bootstrap - Progress Bar with label](https://getbootstrap.com/docs/3.3/components/#progress-label).
