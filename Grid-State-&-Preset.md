@@ -1,3 +1,12 @@
+#### index
+
+### Demo
+#### Regular grid
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
+
+#### with Backend Service
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/gridgraphql) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-graphql.component.ts)
+
 ### Descriptions
 #### Grid State
 The `Grid State` are what we defined as the currently used `Filters` / `Sorters` / `Pagination` of the actual grid (pagination is only returned when used with Backend Service API). 
@@ -8,13 +17,6 @@ So basically, the idea is to save the `Grid State` in Local Storage (or DB) befo
 
 **Note**
 It currently does not hold the `columns` (order position with show/hide flags), but there are a plan to also add them in the future. If you wish to help and/or contribute, please reach out by opening a new issue. 
-
-### Demo
-#### Regular grid
-[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
-
-#### with Backend Service
-[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/gridgraphql) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-graphql.component.ts)
 
 ## Grid State
 You can get the `Grid State` at any point in time. However if you wish to save the grid state before leaving the page and store that in Local Storage, then the best way is to use the `onBeforeGridDestroy` Event Emitter.
