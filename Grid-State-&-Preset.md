@@ -3,7 +3,7 @@
 - [Grid State](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#grid-state-1)
 - [Grid Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#grid-presets)
 
-### Demo
+## Demo
 #### Regular grid
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
 
