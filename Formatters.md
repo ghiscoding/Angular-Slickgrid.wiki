@@ -27,7 +27,7 @@ For a [UI sample](/ghiscoding/Angular-Slickgrid/wiki/Formatters#ui-sample), scro
 - `dateUs` : represents a Date in US format (MM/DD/YYYY)
 - `dateTimeUs` : represents a Date in ISO format & time in 24hrs (MM/DD/YYYY h:mm:ss) 
 - `dateTimeUsAmPm` : represents a Date in ISO format & time am/pm (MM/DD/YYYY h:mm:ss a) 
-- `hyperlink`: format a link into a clickable hyperlink url
+- `hyperlink`: takes a URL cell value and wraps it into a clickable hyperlink `<a href="value">value</a>`
 - `hyperlinkUriPrefix`: format a URI prefix into an hyperlink 
 - `multiple`: pipe multiple formatters (executed in sequence), use `params` to pass the list of formatters.
    - e.g.: `{ field: 'title', formatter: Formatters.multiple, params: { formatters: [ Formatters.lowercase, `Formatters.uppercase ] }`
