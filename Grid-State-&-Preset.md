@@ -2,6 +2,7 @@
 - [Description](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#descriptions)
 - [Grid State](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#grid-state-1)
 - [Grid Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#grid-presets)
+- [Grid State Event](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#events)
 
 ## Demo
 Look at your developer console before leaving the page
@@ -125,7 +126,7 @@ export class GridDemoComponent {
 }
 ```
 
-### Events
+### Grid State Event
 You can subscribe to `onGridStateChanged` Observable on the GridState Service.
 
 ```javascript
