@@ -124,3 +124,22 @@ export class GridDemoComponent {
     };
 }
 ```
+
+### Events
+You can subscribe to `onGridStateChanged` Observable on the GridState Service.
+
+```javascript
+import { GridStateChange, GridStateService } from 'angular-slickgrid';
+
+export class ExampleComponent implements OnInit, OnDestroy {
+  gridStateSub: Subscription;
+
+  constructor(private gridStateService: GridStateService) {
+    this.gridStateSub = this.gridStateService.onGridStateChanged.subscribe((data: GridStateChange) => console.log(data));
+  }
+
+  ngOnDestroy() {
+    this.gridStateSub.unsubscribe();
+  }
+}
+```
