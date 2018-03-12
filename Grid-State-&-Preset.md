@@ -127,8 +127,32 @@ export class GridDemoComponent {
 ```
 
 ### Grid State Event
-You can subscribe to `onGridStateChanged` Observable on the GridState Service.
+There are 2 ways of subscribing to GridState Service event changed.
+1. Through `(onGridStateServiceChanged)` Event Emitter (recommended)
+2. Through `onGridStateChanged` Observable on the GridState Service.
 
+Examples
+#### 1. `(onGridStateServiceChanged)` Event Emitter (recommended)
+##### View
+```html
+<angular-slickgrid gridId="grid1"
+         [columnDefinitions]="columnDefinitions"
+         [gridOptions]="gridOptions"
+         [dataset]="dataset"
+         (onGridStateServiceChanged)="gridStateChanged($event)">
+</angular-slickgrid>
+```
+##### Component
+```javascript
+export class ExampleComponent implements OnInit {
+  gridStateChanged(gridState: GridStateChange) {
+    console.log('Grid State changed:: ', gridState);
+  }
+}
+```
+
+#### 2. Through `onGridStateChanged` Observable on the GridState Service 
+##### Component
 ```javascript
 import { GridStateChange, GridStateService } from 'angular-slickgrid';
 
