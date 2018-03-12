@@ -144,6 +144,8 @@ Examples
 ```
 ##### Component
 ```javascript
+import { GridStateChange } from 'angular-slickgrid';
+
 export class ExampleComponent implements OnInit {
   gridStateChanged(gridState: GridStateChange) {
     console.log('Grid State changed:: ', gridState);
