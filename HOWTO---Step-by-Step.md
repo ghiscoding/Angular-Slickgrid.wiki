@@ -24,9 +24,9 @@ Then modify your `.angular-cli.json` file with the following Styles and Scripts:
 ],
 "scripts": [
     "../node_modules/jquery/dist/jquery.js",
-    "../node_modules/bootstrap/dist/js/bootstrap.js",
-    "../node_modules/slickgrid/lib/jquery-ui-1.11.3.js",
+    "../node_modules/jquery-ui-dist/jquery-ui.min.js",
     "../node_modules/slickgrid/lib/jquery.event.drag-2.3.0.js",
+    "../node_modules/bootstrap/dist/js/bootstrap.js",
     "../node_modules/angular-slickgrid/lib/multiple-select/multiple-select.js"
 ],
 ```
