@@ -1,6 +1,7 @@
 ### Index
 - [Inline Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors#inline-editors)
-  - [Custom Editor](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-inline-editor)
+  - [Select (single/multi) Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors#select-editors)
+  - [Custom Editor](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-inline-editor)
 - [onClick Editor (icon click)](/ghiscoding/Angular-Slickgrid/wiki/Editors#onclick-editor-icon-click)
 
 ## Inline Editors
