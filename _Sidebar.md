@@ -14,7 +14,7 @@
     * Filters
         * [Input Filter (default)](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter)
         * [Select Filter (dropdown)](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter)
-        * [Compound Filters](    type: FieldType.dateUtc, )
+        * [Compound Filters](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters)
         * [Custom Filter](/ghiscoding/Angular-Slickgrid/wiki/Custom-Filter)
 * [Global Grid Options](/ghiscoding/Angular-Slickgrid/wiki/Global-Options)
 * [Localization (i18n)](/ghiscoding/Angular-Slickgrid/wiki/Localization)
