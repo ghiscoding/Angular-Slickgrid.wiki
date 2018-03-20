@@ -28,6 +28,7 @@ This is a work in progress, but so far here are some of the features that `angul
   - input text also support operators at the beginning of the input text:
     - `<`, `<=`, `>`, `>=`, `<>`, `!=`, `==`, `*`
     - `*` can be used for startsWith and endsWith
+- Grouping & Aggregators
 - Support all the SlickGrid [Controls](https://github.com/6pac/SlickGrid/tree/master/controls) and [Plugins](https://github.com/6pac/SlickGrid/tree/master/plugins)
 - Row(s) Selection
 - Server side (backend) Services (filtering, sorting, pagination)
@@ -44,13 +45,9 @@ This is a work in progress, but so far here are some of the features that `angul
 - Localization support with `ngx-translate`, please read the [Wiki - Localization](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Localization)
 - ... more to come
 
-## Missing features (planned items)
-The following are SlickGrid features which are not yet included in this library
-- Export to CSV
-- Reload a grid with certain preset (could be filters or sorts that we want to reload)
-- Grouping
+## Missing features
+What if `Angular-Slickgrid` is missing feature(s) versus the original `SlickGrid`?
 
-**NOTE** 
-What if `Angular-Slickgrid` is missing feature(s) versus the original `SlickGrid`? Fear not and directly use the `SlickGrid` and `DataView` objects that are expose from the start through Event Emitters. For more info continue reading on [Wiki - SlickGrid & DataView objects](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-&-DataView-Objects) and [Wiki - Grid & DataView Events](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
+Fear not and directly use the `SlickGrid` and `DataView` objects that are expose from the start through Event Emitters. For more info continue reading on [Wiki - SlickGrid & DataView objects](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-&-DataView-Objects) and [Wiki - Grid & DataView Events](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
 
 
