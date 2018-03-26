@@ -24,6 +24,7 @@
     * [Add/Update/Highlight item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item)
     * [Export to File](/ghiscoding/Angular-Slickgrid/wiki/Export-to-File)
     * [Grid State & Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset)
+    * [Grouping & Aggregators](/ghiscoding/Angular-Slickgrid/wiki/Grouping-&-Aggregators)
     * SlickGrid Controls
       * [Column Picker](/ghiscoding/Angular-Slickgrid/wiki/Column-Picker)
       * [Grid Menu](/ghiscoding/Angular-Slickgrid/wiki/Grid-Menu)
