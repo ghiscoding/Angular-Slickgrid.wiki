@@ -81,7 +81,7 @@ You could also create your own custom `Formatter` by simply following the struct
 
 #### TypeScript function signature
 ```javascript
-export type Formatter = (row: number, cell: number, value: any, columnDef: Column, dataContext: any) => string;
+export type Formatter = (row: number, cell: number, value: any, columnDef: Column, dataContext: any, grid?: any) => string;
 ```
 
 #### Example of a Custom Formatter
