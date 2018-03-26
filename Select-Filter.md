@@ -1,5 +1,6 @@
 #### index
 - [Filter Types](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#types)
+- [SASS Styling](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#sass-styling)
 - [Collection filterBy/sortBy](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-filterbysortby)
 
 ### Description
