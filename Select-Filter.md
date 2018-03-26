@@ -1,3 +1,6 @@
+#### index
+- [Collection filterBy/sortBy](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-filterbysortby)
+
 ### Description
 Multiple Select (dropdown) filter is useful when we want to filter the grid 1 or more search term value.
 
