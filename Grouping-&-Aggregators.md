@@ -1,0 +1,1 @@
+ [demo](https://ghiscoding.github.io/Angular-Slickgrid/#/grouping) and [ts](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-grouping.component.ts) 
