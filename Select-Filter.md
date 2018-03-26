@@ -2,6 +2,7 @@
 - [Filter Types](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#types)
 - [SASS Styling](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#sass-styling)
 - [How to use Select Filters](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#how-to-use-select-filter)
+- [Default Search Terms](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#default-search-terms)
 - [Collection filterBy/sortBy](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-filterbysortby)
 
 ### Description
