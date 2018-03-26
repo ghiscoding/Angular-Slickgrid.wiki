@@ -4,9 +4,10 @@
 - [How to use Select Filters](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#how-to-use-select-filter)
 - [Default Search Terms](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#default-search-terms)
 - [How to add Translation](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#how-to-add-translation)
-- [Custom Structure](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#custom-structure-keylabel-pair)
-- [Custom Structure with Translation](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#custom-structure-with-translation)
+- [Custom Structure](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#custom-structure-keylabel-pair)
+- [Custom Structure with Translation](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#custom-structure-with-translation)
 - [Collection filterBy/sortBy](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-filterbysortby)
+- [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#ui-sample-1)
 
 ### Description
 Multiple Select (dropdown) filter is useful when we want to filter the grid 1 or more search term value.
