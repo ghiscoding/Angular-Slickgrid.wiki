@@ -4,6 +4,7 @@
 - [How to use Select Filters](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#how-to-use-select-filter)
 - [Default Search Terms](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#default-search-terms)
 - [How to add Translation](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#how-to-add-translation)
+- [Custom Structure](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#custom-structure-keylabel-pair)
 - [Collection filterBy/sortBy](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-filterbysortby)
 
 ### Description
