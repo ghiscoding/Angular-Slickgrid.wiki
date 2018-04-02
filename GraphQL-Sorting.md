@@ -16,9 +16,6 @@ For example
 ```javascript
   users (first: 20, offset: 10, orderBy: [{field: lastName, direction: ASC}, {field: firstName, direction: DESC}]) {
     totalCount
-    pageInfo {
-      hasNextPage
-    }
     nodes {
       name
       firstName
@@ -68,9 +65,6 @@ export class GridBasicComponent implements OnInit {
 {
   users(first: 20, offset: 0, orderBy: [{field: "billing.address.street", direction: ASC}]) {
     totalCount,
-    pageInfo {
-      hasNextPage
-    },
     nodes {
       name,
       company,
