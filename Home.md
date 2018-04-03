@@ -1,5 +1,3 @@
-Welcome to the Angular-Slickgrid wiki!
-
 # Angular-Slickgrid
 One of the best javascript datagrid [SlickGrid](https://github.com/mleibman/SlickGrid) which was originally developed by @mleibman is now available to Angular. I have used a few datagrids and slickgrid beats most of them in terms of functionalities and performance (it can easily deal with even a million row).
 
