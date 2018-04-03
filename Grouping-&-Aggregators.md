@@ -18,36 +18,40 @@ Fully dynamic and interactive multi-level grouping with filtering and aggregates
 How does it work in `SlickGrid`? 
 The important thing to understand while working with `SlickGrid` is that Grouping requires you to provide 2 things, if you omit 1 of them, it will simply not work. These 2 things are
 1. You will need to define which type of aggregate (accumulator) you want to use
-   - Aurelia-Slickgrid provides the following built-in `Aggregators`: `Avg`, `Min`, `Max`, `Sum`
+   - Angular-Slickgrid provides the following built-in `Aggregators`: `Avg`, `Min`, `Max`, `Sum`
 2. You need to add a `groupTotalsFormatter` on the column definition you want it to be calculated
    - this is very similar to a Formatter, except that they are designed to show aggregate results, e.g:: `Total: 142.50$`
 
 These 2 steps go hands in hands, a `groupTotalsFormatter` would have nothing to show if it does not have an `Aggregator`.
 
 ### Setup
-One of the very first thing that you need to do is to provide the `SlickGrid DataView` object to your `ViewModel`. The `DataView` is where we will define all of our Grouping. There are multiple ways to provide the `DataView` (for more info, see [Grid & DataView Events](https://github.com/ghiscoding/aurelia-slickgrid/wiki/Grid-&-DataView-Events)), we will go with the easiest way, which is to use the delegate binding of `sg-on-dataview-created`:
+One of the very first thing that you need to do is to provide the `SlickGrid DataView` object to your `ViewModel`. The `DataView` is where we will define all of our Grouping. You can get the `dataView` object through an Event Emitter `onDataviewCreated` like so:
 
 ##### View
 ```html
-<aurelia-slickgrid 
-   grid-id="grid1" 
-   column-definitions.bind="columnDefinitions" 
-   grid-options.bind="gridOptions" dataset.bind="dataset"
-   sg-on-dataview-created.delegate="onDataviewCreated($event.detail)">
-</aurelia-slickgrid>
+<angular-slickgrid 
+    gridId="grid2" 
+    (onDataviewCreated)="dataviewReady($event)" 
+    [columnDefinitions]="columnDefinitions"
+    [gridOptions]="gridOptions" [dataset]="dataset">
+</angular-slickgrid>
 ```
 ##### ViewModel
 
 ```javascript
 
-export class Example {
+@Component({
+  templateUrl: './grid-grouping.component.html'
+})
+export class GridGroupingComponent implements OnInit, OnDestroy {
   columnDefinitions: Column[];
   gridOptions: GridOption;
   dataviewObj: any;
 
-  onDataviewCreated(dataview) {
+  dataviewReady(dataview) {
     this.dataviewObj = dataview;
   }
+}
 ```
 
 ### Aggregators
@@ -66,7 +70,7 @@ When defining your column definitions, you will need to decide which of the colu
 
 ##### ViewModel
 ```javascript
-export class Example {
+export class GridGroupingComponent implements OnInit, OnDestroy {
   this.columnDefinitions = [
       {
         id: 'title', name: 'Title', field: 'title'
@@ -196,4 +200,4 @@ $group-totals-formatter-bgcolor:        white;
 $group-totals-formatter-font-size:      14px;
 ```
 
-For more info on SASS styling and variables, please read the [Wiki - SASS Styling](/ghiscoding/aurelia-slickgrid/wiki/Styling),
+For more info on SASS styling and variables, please read the [Wiki - SASS Styling](/ghiscoding/Angular-Slickgrid/wiki/Styling),
