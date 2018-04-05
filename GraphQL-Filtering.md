@@ -1,3 +1,7 @@
+##### index
+- [Extra Query Arguments](https://github.com/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Filtering#extra-query-arguments)
+
+### Introduction
 The implementation of a GraphQL Service requires a certain structure to follow for `Angular-Slickgrid` to work correctly (it will fail if your GraphQL Schema is any different than what is shown below).
 
 ### Implementation
