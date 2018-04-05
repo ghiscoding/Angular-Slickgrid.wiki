@@ -60,9 +60,8 @@ export class GridBasicComponent implements OnInit {
       { id: 'billingStreet', name: 'Billing Address Street', field: 'billing.address.street', filterable: true, sortable: true },
       { id: 'billingZip', name: 'Billing Address Zip', field: 'billing.address.zip', filterable: true, sortable: true },
     ];
-  }
 
-this.gridOptions = {
+  this.gridOptions = {
       backendServiceApi: {
         service: this.graphqlService,
         process: (query) => this.userService.getAll<User[]>(query),
@@ -76,6 +75,7 @@ this.gridOptions = {
         i18n: this.translate
       }
     };
+  }
 }
 ```
 
