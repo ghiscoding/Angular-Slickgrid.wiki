@@ -40,43 +40,17 @@ Dealing with complex objects are a little bit more involving. Because of some li
 
 ##### Grid Definition example
 ```javascript
-import { Component, OnInit } from '@angular/core';
-import { Column, GridOption } from 'angular-slickgrid';
-
-@Component({
-  templateUrl: './grid-basic.component.html'
-})
-export class GridBasicComponent implements OnInit {
-  columnDefinitions: Column[];
-  gridOptions: GridOption;
-  dataset: any[];
-
-  constructor(private graphqlService: GraphqlService ) {}
-
-  ngOnInit(): void {
-    this.columnDefinitions = [
-      { id: 'name', name: 'Name', field: 'name', filterable: true, sortable: true },
-      { id: 'company', name: 'Company', field: 'company', filterable: true },
-      { id: 'billingStreet', name: 'Billing Address Street', field: 'billing.address.street', filterable: true, sortable: true },
-      { id: 'billingZip', name: 'Billing Address Zip', field: 'billing.address.zip', filterable: true, sortable: true },
-    ];
-
-  this.gridOptions = {
-      backendServiceApi: {
-        service: this.graphqlService,
-        process: (query) => this.userService.getAll<User[]>(query),
-        options: {
-          columnDefinitions: this.columnDefinitions,
-          datasetName: 'users',
-          keepArgumentFieldDoubleQuotes: true // FALSE by default
-        }
-      },
-      params: {
-        i18n: this.translate
-      }
-    };
+this.gridOptions = {
+  backendServiceApi: {
+    service: this.graphqlService,
+    process: (query) => this.userService.getAll<User[]>(query),
+    options: {
+      columnDefinitions: this.columnDefinitions,
+      datasetName: 'users',
+      keepArgumentFieldDoubleQuotes: true // FALSE by default
+    }
   }
-}
+};
 ```
 
 ##### GraphQL Query
