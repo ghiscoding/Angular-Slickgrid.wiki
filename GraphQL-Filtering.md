@@ -92,9 +92,6 @@ this.gridOptions = {
           value: 123
         }]
       }
-    },
-    params: {
-      i18n: this.translate
     }
   };
 }
