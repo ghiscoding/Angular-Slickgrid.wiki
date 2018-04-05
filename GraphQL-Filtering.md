@@ -1,4 +1,5 @@
 ##### index
+- [filterBy](https://github.com/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Filtering#filterby)
 - [Extra Query Arguments](https://github.com/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Filtering#extra-query-arguments)
 
 ### Introduction
