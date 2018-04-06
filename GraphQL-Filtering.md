@@ -47,6 +47,7 @@ export class GridBasicComponent implements OnInit {
   gridOptions: GridOption;
   dataset: any[];
 
+
   ngOnInit(): void {
     this.columnDefinitions = [
       { id: 'name', name: 'Name', field: 'name', filterable: true, sortable: true },
