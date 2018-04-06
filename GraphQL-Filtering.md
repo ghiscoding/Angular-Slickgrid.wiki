@@ -40,13 +40,14 @@ Dealing with complex objects are a little bit more involving. Because of some li
 
 ##### Grid Definition example
 ```javascript
-import { Formatters } from 'angular-slickgrid';
+import { GraphqlService } from 'angular-slickgrid';
 
-export class GridBasicComponent implements OnInit {
+export class Example implements OnInit {
   columnDefinitions: Column[];
   gridOptions: GridOption;
   dataset: any[];
 
+  constructor(private graphqlService: GraphqlService ) {}
 
   ngOnInit(): void {
     this.columnDefinitions = [
