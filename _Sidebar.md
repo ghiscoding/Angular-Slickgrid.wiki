@@ -28,6 +28,7 @@
     * SlickGrid Controls
       * [Column Picker](/ghiscoding/Angular-Slickgrid/wiki/Column-Picker)
       * [Grid Menu](/ghiscoding/Angular-Slickgrid/wiki/Grid-Menu)
+      * [Header Menu & Header Buttons]()
     * [SlickGrid Plugins](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-Plugins)
       * [Row Selection](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection)
 * [SlickGrid & DataView objects](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-&-DataView-Objects)
