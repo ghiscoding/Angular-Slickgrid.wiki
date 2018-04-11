@@ -53,8 +53,8 @@ this.gridOptions = {
 ```
 #### Callback Hooks
 There are 3 callback hooks which are accessible in the Grid Options
-- onBeforeMenuShow
-- onCommand
+- `onBeforeMenuShow`
+- `onCommand`
 
 For more info on all the available properties of the custom commands, you can read refer to the doc written in the Header Menu [implementation](https://github.com/6pac/SlickGrid/blob/master/plugins/slick.headermenu.js) itself.
 
