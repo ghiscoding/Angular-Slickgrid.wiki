@@ -25,6 +25,7 @@
     * [Export to File](/ghiscoding/Angular-Slickgrid/wiki/Export-to-File)
     * [Grid State & Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset)
     * [Grouping & Aggregators](/ghiscoding/Angular-Slickgrid/wiki/Grouping-&-Aggregators)
+    * [Header Title Grouping](/ghiscoding/Angular-Slickgrid/wiki/Header-Title-Grouping)
     * SlickGrid Controls
       * [Column Picker](/ghiscoding/Angular-Slickgrid/wiki/Column-Picker)
       * [Grid Menu](/ghiscoding/Angular-Slickgrid/wiki/Grid-Menu)
