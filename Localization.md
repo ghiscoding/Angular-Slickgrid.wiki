@@ -5,6 +5,13 @@ We use `ngx-translate` because the `i18n` from Angular core is yet to support dy
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/localization) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
 
+#### Important note about `ngx-translate`
+Latest version `10.x.x` of `ngx-translate` is a breaking change and is not working with current implementation of `Angular-Slickgrid`, so you will have to manually fix the version of `ngx-translate` to be the earlier version.
+```
+npm install @ngx-translate/core@9.1.1
+npm install @ngx-translate/http-loader@2.0.0
+```
+
 ### Minimal installation (even if you are not using any other locales)
 #### If you are only using 1 locale, you still need to import/configure `ngx-translate` to use `Angular-Slickgrid`
 Since `ngx-translate` is now a dependency of `Angular-Slickgrid`, you will need to add `ngx-translate` to your bundle and import/configure it in your App Module. The minimum setup is the following:
