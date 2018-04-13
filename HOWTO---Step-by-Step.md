@@ -1,8 +1,14 @@
 ### 1. Install NPM Package
 Install the `Angular-Slickgrid`, `Slickgrid`, `Bootstrap 3.x`, `Font-Awesome` and `jQuery 3.x` NPM packages with
 ```bash
-npm install --save angular-slickgrid jquery bootstrap font-awesome @ngx-translate/core
+npm install --save angular-slickgrid jquery bootstrap font-awesome
 # or with yarn add
+```
+#### Important note about `ngx-translate`
+Latest version `10.x.x` of `ngx-translate` is a breaking change and is not working with current implementation of `Angular-Slickgrid`, so you will have to manually fix the version of `ngx-translate` to be the earlier version.
+```
+npm install @ngx-translate/core@9.1.1
+npm install @ngx-translate/http-loader@2.0.0
 ```
 
 ### 2. Modify the `.angular-cli.json` file
@@ -90,6 +96,13 @@ And finally use it your code, for example let's create a `grid-basic.component.h
 
 ### 5. Install/Setup `ngx-translate` for Localization
 As of version `0.7.x`, `ngx-translate` is now a dependency and is required to be installed and setup. Please read the [Wiki - Localization](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Localization).
+
+#### Important note about `ngx-translate`
+Latest version `10.x.x` of `ngx-translate` is a breaking change and is not working with current implementation of `Angular-Slickgrid`, so you will have to manually fix the version of `ngx-translate` to be the earlier version.
+```
+npm install @ngx-translate/core@9.1.1
+npm install @ngx-translate/http-loader@2.0.0
+```
 
 #### But I'm not using any locales, what then?
 You still need to do the minimal setup, which is described in the [Wiki - minimal setup](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Localization#minimal-installation-when-only-using-1-locale-like-english)
