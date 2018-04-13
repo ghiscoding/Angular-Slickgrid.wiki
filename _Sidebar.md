@@ -22,6 +22,7 @@
 * Grid Functionalities
     * [On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
     * [Add/Update/Highlight item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item)
+    * [Excel Copy Buffer](/ghiscoding/Angular-Slickgrid/wiki/Excel-Copy-Buffer-Plugin)
     * [Export to File](/ghiscoding/Angular-Slickgrid/wiki/Export-to-File)
     * [Grid State & Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset)
     * [Grouping & Aggregators](/ghiscoding/Angular-Slickgrid/wiki/Grouping-&-Aggregators)
