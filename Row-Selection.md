@@ -2,7 +2,7 @@
 - [Single Row Selection](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#single-row-selection)
 - [Unsubscribe Events](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#unsubscribe)
 - [Multiple Row Selections](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#multiple-row-selections)
-- [Change Dynamically Single/Multiple Selections](/Angular-Slickgrid/wiki/Row-Selection#changing-dynamically-from-single-to-multiple-selections-and-vice-versa)
+- [Change Dynamically Single/Multiple Selections](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#changing-dynamically-from-single-to-multiple-selections-and-vice-versa)
 - [Mixing Single & Multiple Row Selections](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#mixing-multiple-row-selections--single-row-selection)
 
 ### Description
