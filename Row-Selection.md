@@ -55,7 +55,7 @@ ngOnDestroy(): void {
 ```
 
 ## Multiple Row Selections
-As for multiple row selections, you need to disable `enableCellNavigation` and enable `enableCheckboxSelector` and `enableRowSelection`. Then as describe earlier, you will subscribe to `onSelectedRowsChanged` (for that you need to bind to `(gridChanged)`). 
+As for multiple row selections, you need to provide an extra grid option of `rowSelectionOptions` which is an object and within it, you need to disable the `selectActiveRow` flag. The other configurations are the same as a Single Selection, which is to enable `enableCheckboxSelector` and `enableRowSelection`. Then as describe earlier, you will subscribe to `onSelectedRowsChanged` (for that you need to bind to `(gridChanged)`). 
 
 #### View
 ```html
@@ -80,9 +80,14 @@ export class Example1 implements OnInit, OnDestroy {
   ngOnInit() {
     this.gridOptions = {
       enableAutoResize: true,
-      enableCellNavigation: false,
+      enableCellNavigation: true,
       enableCheckboxSelector: true,
-      enableRowSelection: true
+      enableRowSelection: true,
+      rowSelectionOptions: {
+        // True (Single Selection), False (Multiple Selections)
+        // Default to True when no "rowSelectionOptions" provided
+        selectActiveRow: false
+      },
     }
  }
 
