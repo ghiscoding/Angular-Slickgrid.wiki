@@ -105,6 +105,8 @@ export class Example1 implements OnInit, OnDestroy {
     });
 }
 ```
+## Changing Dynamically from Single to Multiple Selections (and vice-versa)
+If you want to change from Multiple Selections to Single Selection (and vice-versa), you could toggle the grid options `enableCellNavigation` flag (`False` when you want Single Selection), however this is not possible when using Inline Editors since this flag is required. Note that there is currently no other ways of toggling dynamically without re-creating the grid.
 
 ## Mixing Single & Multiple Row Selections
 SlickGrid is so powerful and customizable, you could if you wish mix the multiple row selections (cell column 1) and single row selection (any other cell click). For that though, you will need to use 2 SlickGrid Events (`onClick` and `onSelectedRowsChanged`). For example with a `delegate` we can do it this way:
