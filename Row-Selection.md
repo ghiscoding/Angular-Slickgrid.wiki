@@ -91,7 +91,6 @@ export class Example1 implements OnInit, OnDestroy {
       enableRowSelection: true,
       rowSelectionOptions: {
         // True (Single Selection), False (Multiple Selections)
-        // Default to True when no "rowSelectionOptions" provided
         selectActiveRow: false
       },
     }
