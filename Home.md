@@ -2,7 +2,7 @@
 One of the best javascript datagrid [SlickGrid](https://github.com/mleibman/SlickGrid) which was originally developed by @mleibman is now available to Angular. I have used a few datagrids and slickgrid beats most of them in terms of functionalities and performance (it can easily deal with even a million row).
 
 ### SlickGrid Source
-We will be using [6pac - SlickGrid fork](https://github.com/6pac/SlickGrid/) (the most active fork since the original repo of @mleibman closed for personal reasons).
+We will be using [6pac - SlickGrid fork](https://github.com/6pac/SlickGrid/) (the most active fork with over 800+ stars, since the original repo of @mleibman is now inactive by it's author for personal reasons).
 
 ### Goal
 The goal is of course to be able to run SlickGrid within Angular 4+ but also to incorporate as much as possible the entire list of functionalities that SlickGrid offers (you can see a vast list of samples on the [6pac SlickGrid examples](https://github.com/6pac/SlickGrid/wiki/Examples) website) and more extras... 
