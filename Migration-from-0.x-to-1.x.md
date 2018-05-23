@@ -12,6 +12,9 @@ Migration Changes Guide from version `0.x` to `1.x`
 - For consistencies, all **Grid Menu** `showX` flags were renamed to `hideX` to align with some of the SlickGrid `hideX` (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#grid-menu-showx-renamed-to-hidex))
 - `exportWithFormatter` is no longer available directly in the Grid Options, it is now under `exportOptions` Grid Options (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#exportwithformatter-flag))
 
+#### Filters
+https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#singleselect--multipleselect-filters-selectoptions-removed
+
 #### Backend Service API
 - For `BackendServiceApi`, the `service` property now as to contain a `new` instance of the Backend Service that you want to use (`GraphqlService` or `GridOdataService`). See explanation [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#backend-service-api---service-with-new)
 - All 3 `onX` service methods were renamed to `processOnX` to remove confusion with `onX` Event Emitters with the same names. (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#backend-service-onx-methods-renamed-to-processonx))
