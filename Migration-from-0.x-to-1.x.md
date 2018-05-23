@@ -15,7 +15,7 @@ Migration Changes Guide from version `0.x` to `1.x`
 
 #### Filters
 - Select Filter (`FilterType.select`) with property `selectOptions` got renamed to `collection` (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#filters-selectoptions-renamed-to-collection))
-- `searchTerm` was dropped in favor of **only** `searchTerms` which is an array. This is to remove duplicate logic.
+- `searchTerm` was dropped in favor of **only** `searchTerms` to remove duplicate logic code (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#filter-searchterm-removed-in-favor-of-an-array-of-searchterms)).
 
 #### Backend Service API
 - For `BackendServiceApi`, the `service` property now as to contain a `new` instance of the Backend Service that you want to use (`GraphqlService` or `GridOdataService`). See explanation [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#backend-service-api---service-with-new)
