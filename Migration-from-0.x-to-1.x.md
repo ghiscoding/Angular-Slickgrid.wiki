@@ -12,7 +12,7 @@
 - `exportWithFormatter` is no longer available directly in the Grid Options, it is now under `exportOptions` Grid Options (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#exportwithformatter-flag))
 
 ### Filters
-- Select Filter (`FilterType.select`) with property `selectOptions` got renamed to `collection` (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#filters-selectoptions-renamed-to-collection))
+- Select Filter (`FilterType.select`) with `selectOptions` got renamed to `collection` (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#filters-selectoptions-renamed-to-collection))
 - `searchTerm` was dropped in favor of **only** `searchTerms` to remove duplicate logic code (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#filter-searchterm-removed-in-favor-of-an-array-of-searchterms)).
 
 ### Backend Service API
