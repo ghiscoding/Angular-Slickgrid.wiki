@@ -46,7 +46,7 @@ export interface AngularGridInstance {
 ##### code change
 ```diff
 export class MyGridDemo implements OnInit {
-+  angularGrid: AngularGridInstance; // NEW
++  angularGrid: AngularGridInstance;
   columnDefinitions: Column[];
   gridOptions: GridOption;
   dataset: any[];
