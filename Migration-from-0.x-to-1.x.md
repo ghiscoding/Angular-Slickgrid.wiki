@@ -23,16 +23,21 @@ Migration Changes Guide from version `0.x` to `1.x`
 This new instance will contain all the Angular-Slickgrid Services (that were previously available as DI). As you can see below, you simply need to remove all DI and get a reference of the service you want through the `AngularGridInstance` 
 
 ##### `AngularGridInstance` interface
+**Note:**
+- `GridExtraService` got renamed to `GridService`
+- `GroupingAndColspanService` got renamed to `GroupingService`
+- `ControlAndPluginService` got renamed to `PluginService`
+
 ```javascript
 export interface AngularGridInstance {
   backendService?: BackendService;
-  pluginService: ControlAndPluginService; // "ControlAndPluginService" is now exported as "PluginService"
+  pluginService: ControlAndPluginService;
   exportService: ExportService;
   filterService: FilterService;
-  gridService: GridService;  // "GridExtraService" is now exported as "GridService"
+  gridService: GridService;
   gridEventService: GridEventService;
   gridStateService: GridStateService;
-  groupingService: GroupingAndColspanService; // "GroupingAndColspanService" is now exported as "GroupingService"
+  groupingService: GroupingAndColspanService;
   resizerService: ResizerService;
   sortService: SortService;
 }
