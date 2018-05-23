@@ -91,7 +91,8 @@ export class MyGrid {
 
 ### `exportWithFormatter` flag 
 
-Previously available directly in the grid options but is now accessible **only** from the `exportOptions` property
+Previously available directly in the grid options but is now accessible **only** from the `exportOptions` property. Also worth to know that the `exportOptions` contains much more options, you can see the `exportOptions` interface [here](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/exportOption.interface.ts).
+
 ```diff
 this.gridOptions = {
 -  exportWithFormatter: true
