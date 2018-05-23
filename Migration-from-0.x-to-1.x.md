@@ -6,7 +6,7 @@ Migration Changes Guide from version `0.x` to `1.x`
 
 
 #### Column Definitions
-- all the Editors options were previously passed through the generic `params` property. To bring more TypeScript Types, all of these options got moved into the `editor` options (see below)
+- all the Editors options were previously passed through the generic `params` property. However this which removes the benefit of intellisense (VScode) and TypeScript Type check, so all of these options got moved into the `editor` options (see below)
 
 #### Grid Options
 - For consistencies, all **Grid Menu** `showX` flags were renamed to `hideX` to align with some of the SlickGrid `hideX` (see (below](/ghiscoding/aurelia-slickgrid/wiki/Migration-from-1.x-to-2.x#grid-menu-showx-renamed-to-hidex))
