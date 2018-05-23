@@ -19,7 +19,7 @@ Migration Changes Guide from version `0.x` to `1.x`
 - `BackendService` method `initOptions` got removed and replaced by `init` which has a different argument signature
 
 ## Code Refactoring Samples & Extra Explanations
-#### `onAngularGridCreated` instance
+### `onAngularGridCreated` instance
 This new instance will contain all the Angular-Slickgrid Services (that were previously available as DI). As you can see below, you simply need to remove all DI and get a reference of the service you want through the `AngularGridInstance` 
 
 ##### `AngularGridInstance` interface
@@ -61,7 +61,7 @@ export class MyGridDemo implements OnInit {
 
 ```
 
-##### Backend Service API - service with `new` 
+### Backend Service API - service with `new` 
 ```diff
 export class MyGrid {
 -  constructor(private graphqlService: GraphqlService, private i18n: I18N) {
@@ -81,7 +81,7 @@ export class MyGrid {
     };
 ```
 
-##### `exportWithFormatter` flag 
+### `exportWithFormatter` flag 
 
 Previously available directly in the grid options but is now accessible **only** from the `exportOptions` property
 ```diff
@@ -93,7 +93,7 @@ this.gridOptions = {
 };
 ```
 
-#### SingleSelect & MultipleSelect Filters, `selectOptions` removed
+### SingleSelect & MultipleSelect Filters, `selectOptions` removed
 This was already renamed long time ago but was still available. It is now removed, if you have any references simply change `selectOptions` to `collection`
 
 ```diff
@@ -113,7 +113,7 @@ this.columnDefinitions = [
 ];
 ```
 
-#### Grid Menu `showX` renamed to `hideX`
+### Grid Menu `showX` renamed to `hideX`
 Since these flags are now inverse, please do not forget to also inverse your `boolean` value. Here is the entire list
   - `showClearAllFiltersCommand` renamed to `hideClearAllFiltersCommand`
   - `showClearAllSortingCommand` renamed to `hideClearAllSortingCommand`
@@ -122,7 +122,7 @@ Since these flags are now inverse, please do not forget to also inverse your `bo
   - `showRefreshDatasetCommand` renamed to `hideRefreshDatasetCommand`
   - `showToggleFilterCommand` renamed to `hideToggleFilterCommand`
 
-#### Backend Service `onX` methods renamed to `processOnX`
+### Backend Service `onX` methods renamed to `processOnX`
 Here is the entire list
    - `onFilterChanged` was renamed to `processOnFilterChanged`
    - `onPaginationChanged` was renamed to `processOnPaginationChanged`
