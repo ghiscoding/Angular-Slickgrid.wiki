@@ -1,7 +1,7 @@
 Migration Changes Guide from version `0.x` to `1.x` 
 
 #### Services
-- Aurelia-Slickgrid Services are no longer Singleton and are no longer available as Dependency Injection (DI) anymore, they are instead available in the Aurelia Grid Instance that can be obtained by the `onAngularGridCreated` Event Emitter
+- Aurelia-Slickgrid Services are no longer Singleton and are no longer available as Dependency Injection (DI) anymore, they are instead available in the Aurelia Grid Instance that can be obtained by the `onAngularGridCreated` Event Emitter (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#onangulargridcreated-instance))
 - `GridExtraUtil` no longer exist, it was containing only 1 function `getColumnDefinitionAndData()` that got moved into the `GridService` and renamed to `getColumnFromEventArguments`
 
 
