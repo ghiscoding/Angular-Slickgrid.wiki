@@ -24,9 +24,9 @@ This new instance will contain all the Angular-Slickgrid Services (that were pre
 
 ##### `AngularGridInstance` interface
 **Note:**
-- `GridExtraService` got renamed to `GridService`
-- `GroupingAndColspanService` got renamed to `GroupingService`
-- `ControlAndPluginService` got renamed to `PluginService`
+- `GridExtraService` is now exported as `GridService`
+- `GroupingAndColspanService` is now exported as `GroupingService`
+- `ControlAndPluginService` is now exported as `PluginService`
 
 ```javascript
 export interface AngularGridInstance {
