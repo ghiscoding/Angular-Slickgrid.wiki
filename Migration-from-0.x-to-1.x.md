@@ -101,8 +101,8 @@ this.gridOptions = {
 };
 ```
 
-### SingleSelect & MultipleSelect Filters, `selectOptions` removed
-This was already renamed long time ago but was still available. It is now removed, if you have any references simply change `selectOptions` to `collection`
+### Filters `selectOptions` renamed to `collection`
+This was already renamed long time ago but was still available under the `FilterType.single`. It is now removed, if you have any references simply change `selectOptions` to `collection`
 
 ```diff
 // column definitions
