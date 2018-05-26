@@ -3,7 +3,6 @@
    - **this is the biggest change, so please make sure to review the [code sample below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#onangulargridcreated-instance)**
 - `GridExtraUtil` no longer exist, it was containing only 1 function `getColumnDefinitionAndData()` that got moved into the `GridService` and renamed to `getColumnFromEventArguments`
 
-
 ### Column Definitions
 - all the Editors options were previously passed through the generic `params` property. However this which removes the benefit of intellisense (VScode) and TypeScript Type check, so all of these options got moved into the `editor` options (see below)
 
@@ -24,6 +23,12 @@
 # Code Refactoring Samples & Other Explanations
 ### `onAngularGridCreated` instance
 This new instance will contain all the Angular-Slickgrid Services (that were previously available as DI). As you can see below, you simply need to remove all DI and get a reference of the service you want through the `AngularGridInstance` 
+
+### @deprecated code removed
+- removed `onBackendEventApi` which was replaced by `backendServiceApi`
+- removed Select Filter `selectOptions`, replaced by `collection`
+- removed `FormElementType` which was replaced by `FilterType`
+- removed `initOptions` function from `backendServiceApi`, which was replaced by `init` with a different signature
 
 ##### `AngularGridInstance` interface
 **Note:**
@@ -103,7 +108,7 @@ this.gridOptions = {
 ```
 
 ### Filters `selectOptions` renamed to `collection`
-This was already renamed long time ago but was still available under the `FilterType.select`. It is now removed, if you have any references simply change `selectOptions` to `collection`
+
 
 ```diff
 // column definitions
