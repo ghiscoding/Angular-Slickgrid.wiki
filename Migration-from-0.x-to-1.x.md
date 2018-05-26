@@ -20,15 +20,15 @@
    - this will probably **not** concern you, unless you built your own custom Backend Service API
 - `BackendService` method `initOptions` got removed and replaced by `init` which has a different argument signature
 
-# Code Refactoring Samples & Other Explanations
-### `onAngularGridCreated` instance
-This new instance will contain all the Angular-Slickgrid Services (that were previously available as DI). As you can see below, you simply need to remove all DI and get a reference of the service you want through the `AngularGridInstance` 
-
 ### @deprecated code removed
 - removed `onBackendEventApi` which was replaced by `backendServiceApi`
 - removed Select Filter `selectOptions`, replaced by `collection`
 - removed `FormElementType` which was replaced by `FilterType`
 - removed `initOptions` function from `backendServiceApi`, which was replaced by `init` with a different signature
+
+# Code Refactoring Samples & Other Explanations
+### `onAngularGridCreated` instance
+This new instance will contain all the Angular-Slickgrid Services (that were previously available as DI). As you can see below, you simply need to remove all DI and get a reference of the service you want through the `AngularGridInstance` 
 
 ##### `AngularGridInstance` interface
 **Note:**
