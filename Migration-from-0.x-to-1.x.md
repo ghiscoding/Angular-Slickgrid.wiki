@@ -73,7 +73,6 @@ export class MyGridDemo implements OnInit {
 -    this.gridExtraService.addItemToDatagrid(newItem);
 +    this.angularGrid.gridService.addItemToDatagrid(newItem);
   }
-
 ```
 
 ### Backend Service API - service with `new` 
