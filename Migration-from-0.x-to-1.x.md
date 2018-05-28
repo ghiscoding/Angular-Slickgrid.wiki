@@ -140,7 +140,7 @@ this.columnDefinitions = [
        collection: [ { value: '', label: '' }, { value: true, label: 'true' }, { value: false, label: 'false' } ],
        type: FilterType.multipleSelect,
 -       searchTerm: true, // default selection
--       searchTerms: [true], // default selection
++       searchTerms: [true], // default selection
      }
   }
 ];
