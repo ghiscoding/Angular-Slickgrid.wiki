@@ -15,6 +15,8 @@
 - the Grid Option `editor` is now a complex object with the same structure as the `filter` Grid Option. This also mean that all the arguments that were previously passed to the generic `params` are now passed in the `editor`
    - this also brings TypeScript types and intellisense to `collection`, `collectionFilterBy` and `collectionSortBy`
 - along with previous paragraph, `Editors` import is no longer available, it's been replaced by `EditorType` which you need pass to your `editor` definition.
+- Custom Editor is now also supported
+- see code change [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#editor-new-structure)
 
 ### Filters
 - Select Filter (`FilterType.select`) with `selectOptions` got renamed to `collection` (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#filters-selectoptions-renamed-to-collection))
@@ -173,6 +175,7 @@ this.columnDefinitions = [
 -        value: 'Task 2'
 -      }
 -    }
+  }
 ];
 ```
 
