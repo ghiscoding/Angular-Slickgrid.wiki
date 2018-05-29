@@ -11,6 +11,10 @@
 - `exportWithFormatter` is no longer available directly in the Grid Options, it is now under `exportOptions` Grid Options (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#exportwithformatter-flag))
 - `i18n` is now a Grid Options which is easier to deal with instead of using the generic `params` (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#i18n-now-directly-in-grid-options))
 
+### Editors
+- the Grid Option `editor` is now a complex object with the same structure as the `filter` Grid Option. This also mean that all the arguments that were previously passed to the generic `params` are now passed in the `editor`
+   - this also brings TypeScript types and intellisense to `collection`, `collectionFilterBy` and `collectionSortBy`
+
 ### Filters
 - Select Filter (`FilterType.select`) with `selectOptions` got renamed to `collection` (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#filters-selectoptions-renamed-to-collection))
 - previously we had `searchTerms` (array) and `searchTerm` (singular), but the latter `searchTerm` was dropped in favor of using **only** `searchTerms` to remove duplicate logic code (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#filter-searchterm-removed-in-favor-of-an-array-of-searchterms)).
