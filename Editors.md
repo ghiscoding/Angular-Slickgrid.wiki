@@ -123,7 +123,6 @@ You can also use the Slick Grid events as shown below
 ```html
 <angular-slickgrid gridId="grid2"
             (onAngularGridCreated)="angularGridReady($event)"
-            (onGridCreated)="gridReady($event)"
             (sg-on-cell-change)="onCellChanged($event.detail.eventData, $event.detail.args)"
             (sg-on-click)="onCellClicked($event.detail.eventData, $event.detail.args)"
             [columnDefinitions]="columnDefinitions" [gridOptions]="gridOptions" [dataset]="dataset">
