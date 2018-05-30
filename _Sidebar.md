@@ -1,6 +1,7 @@
 **Contents**    
     
 * [Angular-Slickgrid Wiki](/ghiscoding/angular-slickgrid/wiki)
+    * [Migration Guide to 1.x](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x)
 * Installation
     * [HOWTO - Step by Step](/ghiscoding/angular-slickgrid/wiki/HOWTO---Step-by-Step)
     * [NPM Package](/ghiscoding/angular-slickgrid/wiki/Download-and-Install-it)
