@@ -2,6 +2,7 @@
 - Angular-Slickgrid Services are no longer Singleton and are no longer available as Dependency Injection (DI) anymore, they are instead available in the Angular Grid Instance that can be obtained by the `onAngularGridCreated` Event Emitter (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#onangulargridcreated-instance))
    - **this is the biggest change, so please make sure to review the [code sample below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#onangulargridcreated-instance)**
 - Event Emitters `(onGridCreated)` and `(onDataviewCreated)` still exists but it is now much easier to get the Slick Grid & DataView objects directly from the `(onAngularGridCreated)` Event Emitter (it's an all in 1 emitter that includes Slick objects and Angular-Slickgrid Services)
+- Event Emitter `(onGridStateServiceChanged)` renamed to `(onGridStateChanged)`
 - `GridExtraUtil` no longer exist, it was containing only 1 function `getColumnDefinitionAndData()` that got moved into the `GridService` and renamed to `getColumnFromEventArguments`
 
 ### Column Definitions
