@@ -1,4 +1,6 @@
-##### index
+##### update doc to `1.x` version
+
+#### index
 - [Example with Event Dispatch](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events#example-with-event-dispatch-sg-on-x)
 - [Example with Event Emitters](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events#example-with-event-emitters)
 
