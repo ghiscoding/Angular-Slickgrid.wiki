@@ -1,5 +1,29 @@
 SlickGrid has a nice amount of [Grid Events](https://github.com/6pac/SlickGrid/wiki/Grid-Events) or [DataView Events](https://github.com/6pac/SlickGrid/wiki/Dataview-Events) which you can use by simply hooking a `subscribe` to them (please note, `subscribe` are custom `SlickGrid Event` and are **NOT** `RxJS Observables`, however they are very similar concept). To get access to all these events, you will have to bind to the `Grid` and the `DataView` objects which are exposed in `Angular-Slickgrid` with `EventEmitter` (`Angular-Slickgrid` uses `emit` after the `Grid` and `DataView` becomes ready). Once these are called, it basically mean that the `Grid` and `DataView` are ready and we can `subscribe` to any of the [SlickGrid Events](https://github.com/6pac/SlickGrid/wiki/Grid-Events). 
 
+### Example with Event Dispatch `(sg-on-X)`
+All the Slick Grid events (and DataView) are exposed through Event Dispatch and are available as `(sg-on-X)`, for example
+##### View
+```html
+<angular-slickgrid gridId="grid2"
+     (onAngularGridCreated)="angularGridReady($event)"
+     (sg-on-cell-change)="onCellChanged($event.detail.eventData, $event.detail.args)"
+     (sg-on-click)="onCellClicked($event.detail.eventData, $event.detail.args)"
+     [columnDefinitions]="columnDefinitions" [gridOptions]="gridOptions" [dataset]="dataset">
+</angular-slickgrid>
+```
+
+##### Component
+Hook yourself to the Changed event of the bindable grid object.
+
+```javascript
+export class GridEditorComponent {
+  onCellChanged(e, args) {
+    this.updatedObject = args.item;
+    this.angularGrid.resizerService.resizeGrid(10);
+  }
+}
+```
+
 ### Event Emitters
 Angular-Slickgrid (starting with version `0.7.10`) have the following Event Emitters that you can hook to
 - `onDataviewCreated`
@@ -8,10 +32,6 @@ Angular-Slickgrid (starting with version `0.7.10`) have the following Event Emit
 - `onBeforeGridDestroy`
 - `onAfterGridDestroyed`
 
-##### DEPRECATED (please don't use)
-These 2 Event Emitters got renamed to be consistent in the naming. 
-- `dataviewChanged` renamed to `onDataviewCreated`
-- `gridChanged` renamed to `onGridCreated` 
 
 ### View
 Bind `(onDataviewCreated)` and `(onGridCreated)` if you want to call any `SlickGrid` legacy functions.
