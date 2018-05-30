@@ -1,5 +1,6 @@
 ##### index
 - [Example with Event Dispatch](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events#example-with-event-dispatch-sg-on-x)
+- [Example with Event Emitters](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events#example-with-event-emitters)
 
 #### Description
 SlickGrid has a nice amount of [Grid Events](https://github.com/6pac/SlickGrid/wiki/Grid-Events) or [DataView Events](https://github.com/6pac/SlickGrid/wiki/Dataview-Events) which you can use by simply hooking a `subscribe` to them (please note, `subscribe` are custom `SlickGrid Event` and are **NOT** `RxJS Observables`, however they are very similar concept). To get access to all these events, you will have to bind to the `Grid` and the `DataView` objects which are exposed in `Angular-Slickgrid` with `EventEmitter` (`Angular-Slickgrid` uses `emit` after the `Grid` and `DataView` becomes ready). Once these are called, it basically mean that the `Grid` and `DataView` are ready and we can `subscribe` to any of the [SlickGrid Events](https://github.com/6pac/SlickGrid/wiki/Grid-Events). 
@@ -29,7 +30,7 @@ export class GridEditorComponent {
 ```
 
 ### Example with Event Emitters
-Angular-Slickgrid (starting with version `0.7.10`) have the following Event Emitters that you can hook to
+Angular-Slickgrid have the following Event Emitters that you can hook to
 - `onDataviewCreated`
 - `onGridCreated`
 - `onBeforeGridCreate`
