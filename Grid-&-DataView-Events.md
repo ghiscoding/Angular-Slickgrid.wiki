@@ -28,7 +28,7 @@ export class GridEditorComponent {
 }
 ```
 
-### Event Emitters
+### Example with Event Emitters
 Angular-Slickgrid (starting with version `0.7.10`) have the following Event Emitters that you can hook to
 - `onDataviewCreated`
 - `onGridCreated`
@@ -37,7 +37,7 @@ Angular-Slickgrid (starting with version `0.7.10`) have the following Event Emit
 - `onAfterGridDestroyed`
 
 
-### View
+##### View
 Bind `(onDataviewCreated)` and `(onGridCreated)` if you want to call any `SlickGrid` legacy functions.
 ```html
 <angular-slickgrid 
@@ -50,7 +50,7 @@ Bind `(onDataviewCreated)` and `(onGridCreated)` if you want to call any `SlickG
 </angular-slickgrid>
 ```
 
-### Component
+##### Component
 Once the `Grid` and `DataView` are ready, you can subscribe to any [SlickGrid Events (click to see the full list)](https://github.com/6pac/SlickGrid/wiki/Grid-Events). See below for the `gridReady(grid)` and `dataviewReady(dataview)` functions. 
 - The `GridExtraUtils` is to bring easy access to common functionality like getting a `column` from it's `row` and `cell` index.
 - The example shown below is subscribing to `onClick` and ask the user to confirm a delete, then will delete it from the `DataView`. 
