@@ -104,9 +104,11 @@ this.columnDefinitions = [
 ```
 The `args` returned to the `onCellClick` callback is of type `OnEventArgs` which is the following:
 ```javascript
-{
+export interface OnEventArgs {
+  row: number;
+  cell: number;
   columnDef: Column;
-  dataContext: any;  // basically the row data
+  dataContext: any;
   dataView: any;
   grid: any;
   gridDefinition: GridOption;
