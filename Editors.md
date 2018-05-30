@@ -38,15 +38,52 @@ this.columnDefinitions = [
 ### Select Editors
 The library ships with two select editors: [singleSelectEditor](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/editors/singleSelectEditor.ts) and the [multipleSelectEditor](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/editors/multipleSelectEditor.ts). Both support the [multiple-select](/ghiscoding/Angular-Slickgrid/tree/master/src/assets/lib/multiple-select) library, but fallback to the bootstrap form-control style if you decide to exclude this library from your build. These editors will work with a list of foreign key values (custom structure not supported) and can be displayed properly with the [collectionFormatter](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/formatters/collectionFormatter.ts). [example 3](https://ghiscoding.github.io/Angular-Slickgrid/#/editor) has all the details for you to get started with these editors.
 
+```javascript
+this.columnDefinitions = [
+  {
+    id: 'prerequisites', name: 'Prerequisites', field: 'prerequisites',
+    type: FieldType.string,
+    editor: {
+      type: EditorType.multipleSelect,
+      collection: Array.from(Array(12).keys()).map(k => ({ value: `Task ${k}`, label: `Task ${k}` })),
+      collectionSortBy: {
+        property: 'label',
+        sortDesc: true
+      },
+      collectionFilterBy: {
+        property: 'label',
+        value: 'Task 2'
+      }
+    }
+  }
+];
+```
+
 ### Perform an action after inline edit
 #### Recommended way
 What is ideal is to bind to a SlickGrid Event, for that you can take a look at this [Wiki - On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
 
-#### Not the recommended way
+#### Not recommended
 You could also, perform an action after the item changed event with `onCellChange`. However, this is not the recommended way, since it would require to add a `onCellChange` on every every single column definition (while you can do with 1 onEvent). 
 
 ## Custom Inline Editor
-To create a custom editor, you simply need to create a `class` implementing the [`Editors` interface](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/editor.interface.ts) and then use it in your grid with `editor: myCustomEditor` and that should be it. For a `class` example, you can take a look at any of the [inline editors](/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors) or take a look at the [floatEditor](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/editors/floatEditor.ts) for a very simple example. 
+To create a Custom Editor, you need to create a `class` that will extend the [`Editors` interface](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/editor.interface.ts) and then use it in your grid with `editor: myCustomEditor` and that should be it. 
+
+For Custom Editor class example, take a look at [custom-inputEditor.ts](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/custom-inputEditor.ts)
+
+```javascript
+this.columnDefinitions = [
+  {
+    id: 'title2', name: 'Title, Custom Editor', field: 'title',
+    type: FieldType.string,
+    editor: {
+      // new CUSTOM EDITOR type added
+      type: EditorType.custom,
+      customEditor: CustomInputEditor
+    },
+  }
+];
+```
 
 ## OnClick Editor (icon click)
 Instead of an inline editor, you might want to simply click on an edit icon that could call a modal window, or a redirect URL, or whatever you wish to do. For that you can use the inline `onCellClick` event and define a callback function for the action (you could also create your [Custom Formatter](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Formatters)). 
