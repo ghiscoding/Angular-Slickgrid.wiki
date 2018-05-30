@@ -7,6 +7,7 @@
     * [NPM Package](/ghiscoding/angular-slickgrid/wiki/Download-and-Install-it)
     * [CSS / SASS Styling](/ghiscoding/Angular-Slickgrid/wiki/Styling)
 * Interfaces/Models
+    * [Column](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/column.interface.ts)
     * [Grid Options](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/gridOption.interface.ts)
 * Column Functionalities
     * [Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors)
