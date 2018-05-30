@@ -114,3 +114,43 @@ export interface OnEventArgs {
   gridDefinition: GridOption;
 }
 ```
+
+## Event through Slick Grid object
+You can also use the Slick Grid events as shown below
+
+##### View
+```html
+<angular-slickgrid gridId="grid2"
+            (onAngularGridCreated)="angularGridReady($event)"
+            (onGridCreated)="gridReady($event)"
+            (sg-on-cell-change)="onCellChanged($event.detail.eventData, $event.detail.args)"
+            (sg-on-click)="onCellClicked($event.detail.eventData, $event.detail.args)"
+            [columnDefinitions]="columnDefinitions" [gridOptions]="gridOptions" [dataset]="dataset">
+        </angular-slickgrid>
+```
+
+##### Component
+```javascript
+  onCellChanged(e, args) {
+    this.updatedObject = args.item;
+    this.angularGrid.resizerService.resizeGrid(10);
+  }
+
+  onCellClicked(e, args) {
+    const metadata = this.angularGrid.gridService.getColumnFromEventArguments(args);
+
+    if (metadata.columnDef.id === 'edit') {
+      this.alertWarning = `open a modal window to edit: ${metadata.dataContext.title}`;
+
+      // highlight the row, to customize the color, you can change the SASS variable $row-highlight-background-color
+      this.angularGrid.gridService.highlightRow(args.row, 1500);
+
+      // you could also select the row, when using "enableCellNavigation: true", it automatically selects the row
+      // this.angularGrid.gridService.setSelectedRow(args.row);
+    } else if (metadata.columnDef.id === 'delete') {
+      if (confirm('Are you sure?')) {
+        this.angularGrid.gridService.deleteDataGridItemById(metadata.dataContext.id);
+      }
+    }
+  }
+```
