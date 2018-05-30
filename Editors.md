@@ -69,7 +69,7 @@ What is ideal is to bind to a SlickGrid Event, for that you can take a look at t
 #### Not recommended
 You could also, perform an action after the item changed event with `onCellChange`. However, this is not the recommended way, since it would require to add a `onCellChange` on every every single column definition (while you can do with 1 onEvent). 
 
-## Custom Inline Editor
+### Custom Inline Editor
 To create a Custom Editor, you need to create a `class` that will extend the [`Editors` interface](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/editor.interface.ts) and then use it in your grid with `editor: myCustomEditor` and that should be it. 
 
 For Custom Editor class example, take a look at [custom-inputEditor.ts](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/custom-inputEditor.ts)
@@ -87,7 +87,7 @@ this.columnDefinitions = [
 ];
 ```
 
-## OnClick Editor (icon click)
+### OnClick Editor (icon click)
 Instead of an inline editor, you might want to simply click on an edit icon that could call a modal window, or a redirect URL, or whatever you wish to do. For that you can use the inline `onCellClick` event and define a callback function for the action (you could also create your [Custom Formatter](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Formatters)). 
 - The `Formatters.editIcon` will give you a pen icon, while a `Formatters.deleteIcon` is an "x" icon
 ```javascript
@@ -116,17 +116,17 @@ export interface OnEventArgs {
 }
 ```
 
-## Event through Slick Grid object
+### Event through Slick Grid object
 You can also use the Slick Grid events as shown below
 
 ##### View
 ```html
 <angular-slickgrid gridId="grid2"
-            (onAngularGridCreated)="angularGridReady($event)"
-            (sg-on-cell-change)="onCellChanged($event.detail.eventData, $event.detail.args)"
-            (sg-on-click)="onCellClicked($event.detail.eventData, $event.detail.args)"
-            [columnDefinitions]="columnDefinitions" [gridOptions]="gridOptions" [dataset]="dataset">
-        </angular-slickgrid>
+     (onAngularGridCreated)="angularGridReady($event)"
+     (sg-on-cell-change)="onCellChanged($event.detail.eventData, $event.detail.args)"
+     (sg-on-click)="onCellClicked($event.detail.eventData, $event.detail.args)"
+     [columnDefinitions]="columnDefinitions" [gridOptions]="gridOptions" [dataset]="dataset">
+</angular-slickgrid>
 ```
 
 ##### Component
