@@ -63,6 +63,15 @@ export interface AngularGridInstance {
 ```
 
 ##### code change
+###### View
+```diff
+<angular-slickgrid gridId="grid1"
+        [columnDefinitions]="columnDefinitions"
+        [gridOptions]="gridOptions"
+        [dataset]="dataset"
++        (onAngularGridCreated)="angularGridReady($event)">
+</angular-slickgrid>
+```
 ```diff
 export class MyGridDemo implements OnInit {
 +  angularGrid: AngularGridInstance;
@@ -71,6 +80,10 @@ export class MyGridDemo implements OnInit {
   dataset: any[];
 
 - constructor(private GridExtraService) {}
+
++  angularGridReady(angularGrid: AngularGridInstance) {
++    this.angularGrid = angularGrid;
++  }
 
   addNewItem() {
     const newItem = {
