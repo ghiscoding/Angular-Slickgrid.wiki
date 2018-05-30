@@ -1,3 +1,5 @@
+##### update doc to `1.x` version
+
 ### Index
 - [Inline Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors#inline-editors)
   - [Select (single/multi) Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors#select-editors)
@@ -13,15 +15,15 @@
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/editor) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-editor.component.ts)
 
 ### How to use Inline Editors
-Simply call the `editor` in your column definition with the `Editors` you want, as for example (`editor: Editors.text`). Here is an example with a full column definition: 
+Simply call the `editor` in your column definition with the `EditorType` you want, as for example (`editor: { type: EditorType.text }`). Here is an example with a full column definition: 
 ```javascript 
 this.columnDefinitions = [      
-      { id: 'title', name: 'Title', field: 'title', type: FieldType.string, editor: Editors.longText },
-      { id: 'duration', name: 'Duration (days)', field: 'duration', type: FieldType.number, editor: Editors.text },
-      { id: 'complete', name: '% Complete', field: 'percentComplete', type: FieldType.number, editor: Editors.integer },
-      { id: 'start', name: 'Start', field: 'start', type: FieldType.date, editor: Editors.date },
-      { id: 'finish', name: 'Finish', field: 'finish', type: FieldType.date, editor: Editors.date },
-      { id: 'effort-driven', name: 'Effort Driven', field: 'effortDriven', formatter: Formatters.checkmark, type: FieldType.number, editor: Editors.checkbox }
+      { id: 'title', name: 'Title', field: 'title', type: FieldType.string, editor: { type: EditorType.longText } },
+      { id: 'duration', name: 'Duration (days)', field: 'duration', type: FieldType.number, editor: { type: EditorType.text } },
+      { id: 'complete', name: '% Complete', field: 'percentComplete', type: FieldType.number, editor: { type: EditorType.integer } },
+      { id: 'start', name: 'Start', field: 'start', type: FieldType.date, editor: { type: EditorType.date } },
+      { id: 'finish', name: 'Finish', field: 'finish', type: FieldType.date, editor: { type: EditorType.date } },
+      { id: 'effort-driven', name: 'Effort Driven', field: 'effortDriven', formatter: Formatters.checkmark, type: FieldType.number, editor: { type: EditorType.checkbox } }
     ];
 ```
 
@@ -29,7 +31,7 @@ this.columnDefinitions = [
 You could also define an `outputType` to an inline editor. The only built-in Editor with this functionality for now is the `dateEditor`. For example, on a date field, we can call this `outputType: fieldType.dateIso` (by default it uses `dateUtc` as the output):
 ```javascript
 this.columnDefinitions = [  
- { id: 'start', name: 'Start', field: 'start', type: FieldType.date, editor: Editors.date, outputType: fieldType.dateIso }
+ { id: 'start', name: 'Start', field: 'start', type: FieldType.date, editor: { type: EditorType.date }, outputType: fieldType.dateIso }
 ];
 ```
 
