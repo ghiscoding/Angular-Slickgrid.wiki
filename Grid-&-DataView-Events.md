@@ -31,6 +31,7 @@ export class GridEditorComponent {
 
 ### Example with Event Emitters
 Angular-Slickgrid have the following Event Emitters that you can hook to
+- `onAngularGridCreated`
 - `onDataviewCreated`
 - `onGridCreated`
 - `onBeforeGridCreate`
