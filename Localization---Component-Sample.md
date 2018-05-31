@@ -33,7 +33,7 @@ export class Example implements OnInit {
       { id: 'duration', name: 'Duration (days)', field: 'duration', headerKey: 'DURATION', sortable: true, minWidth: 100 },
       { id: 'start', name: 'Start', field: 'start', headerKey: 'START', formatter: Formatters.dateIso, minWidth: 100 },
       { id: 'finish', name: 'Finish', field: 'finish', headerKey: 'FINISH', formatter: Formatters.dateIso, minWidth: 100 },
-      { id: 'completed', name: 'Completed', field: 'completed', headerKey: 'COMPLETED', formatter: Formatters.translate, params: { i18n: this.translate }, sortable: true, minWidth: 100 }
+      { id: 'completed', name: 'Completed', field: 'completed', headerKey: 'COMPLETED', formatter: Formatters.translate, sortable: true, minWidth: 100 }
       // OR via your own custom translate formatter
       // { id: 'completed', name: 'Completed', field: 'completed', headerKey: 'COMPLETED', formatter: translateFormatter, sortable: true, minWidth: 100 }
     ];
@@ -63,19 +63,23 @@ taskTranslateFormatter: Formatter = (row, cell, value, columnDef, dataContext) =
 ```
 
 #### Filtering with Translated cell value (`translateFormatter`)
-Since the cell value is to be translated, the regular filtering might behave differently than excepted (it will filter against a translation key instead of filtering against the formatted output which is what we want). If you want to filter against the formatted output (`translateFormatter` or even a custom formatter), you need to enable the extra `params` flag `useFormatterOuputToFilter` to True, for more info please see [Wiki - input filter with localization](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filtering-with-localization-i18n)
+Since the cell value is to be translated, the regular filtering might behave differently than excepted (it will filter against a translation key instead of filtering against the formatted output which is what we want). If you want to filter against the formatted output (`translateFormatter` or even a custom formatter), you need to fill in the `i18n` property in the Grid Options and set `useFormatterOuputToFilter` to True, for more info please see [Wiki - input filter with localization](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filtering-with-localization-i18n)
 
 #### Using Angular-Slickgrid Formatters.Translate
 Instead of defining a custom formatter over and over, you could also use the built-in Angular-Slickgrid `Formatters.translate`. However for the formatter to work, you need to provide the `ngx-translate` Service instance, you can do so using the `params` properties which is made to pass any type of data, however you need to pass it with this structure: `params: { i18n: this.translate } `. 
 ```javascript
 this.columnDefinitions = [
-      { 
-        id: 'title', 
-        name: 'Title', 
-        field: 'title', 
-        headerKey: 'TITLE', 
-        formatter: Formatters.translate, 
-        params: { i18n: this.translate } // provide the `ngx-translate instance through the params.i18n property
-      }
-    ];
+  { 
+    id: 'title', 
+    name: 'Title', 
+    field: 'title', 
+    headerKey: 'TITLE', 
+    formatter: Formatters.translate
+  }
+];
+
+this.gridOptions = {
+  enableTranslate: true,
+  i18n: this.translate  // provide the `ngx-translate instance through the params.i18n property
+}
 ```
