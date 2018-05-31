@@ -1,4 +1,4 @@
-##### update doc to `1.x` version
+##### updated doc to `1.x` version
 
 ### Index
 - [Inline Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors#inline-editors)
