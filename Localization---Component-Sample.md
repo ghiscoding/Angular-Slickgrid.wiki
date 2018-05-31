@@ -45,7 +45,8 @@ export class Example implements OnInit {
         sidePadding: 15
       },
       enableAutoResize: true,
-      enableTranslate: true
+      enableTranslate: true,
+      i18n: this.translate
     };
   }
 }
