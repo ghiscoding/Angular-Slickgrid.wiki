@@ -15,7 +15,7 @@ Angular-Slickgrid have the following Event Emitters that you can hook to
 
 The ones we want to use for our usage would be `onGridCreated` and `onDataviewCreated`, depending on which object you want to obtain. 
 
-### Grid & DataView object through `onAngularGridCreated`
+### Grid & DataView objects through `onAngularGridCreated`
 Since version `1.x`, we can now access the Slick Grid & DataView object directly from the `AngularGridInstance` through the `(onAngularGridCreated)` Event Emitter, for example:
 
 ##### View
