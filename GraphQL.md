@@ -1,3 +1,5 @@
+##### updated doc to `1.x` version
+
 GraphQL Backend Service (for Pagination purposes) to get data from a backend server with the help of GraphQL.
 
 ### Note
