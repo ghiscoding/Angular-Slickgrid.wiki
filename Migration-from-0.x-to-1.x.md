@@ -6,7 +6,7 @@
 - `GridExtraUtil` no longer exist, it was containing only 1 function `getColumnDefinitionAndData()` that got moved into the `GridService` and renamed to `getColumnFromEventArguments`
 
 ### Column Definitions
-- Column Definition `onCellClick` and `onCellChange` signature changed to be more in line with SlickGrid subscribed events and also to provide a way to stop event bubbling if user need that
+- Column Definition `onCellClick` and `onCellChange` function signatures changed to be more in line with SlickGrid subscribed events and also to provide a way to stop event bubbling if user needs that
    - both functions now have 2 arguments e.g.: `onCellChange?: (e: Event, args: OnEventArgs) => void;`, see full example [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#column-definition-events)
 - all the Editors options were previously passed through the generic `params` property. However this which removes the benefit of intellisense (VScode) and TypeScript Type check, so all of these options got moved into the `editor` options (see below)
 
