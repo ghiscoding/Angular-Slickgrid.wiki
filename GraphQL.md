@@ -38,28 +38,6 @@ backendServiceApi: {
 ```
 As you can see, you mainly need to define which service to use (GridODataService or GraphQLService) and finally add the `process` callback all the rest are totally optional. 
 
-
-#### App Module
-Modify your `app.module.ts` to include the `GraphqlService`
-```javascript
-import { AngularSlickgridModule, GraphqlService } from 'angular-slickgrid';
-// ...
-
-@NgModule({
-  declarations: [
-    AppComponent,
-    // ...
-  ],
-  imports: [
-    AppRoutingRoutingModule,
-    // ...
-    AngularSlickgridModule
-  ],
-  providers: [GraphqlService],
-  bootstrap: [AppComponent]
-})
-export class AppModule { }
-```
 #### Grid Definition & call of `backendServiceApi`
 ##### Notes
 - Pagination is optional and if not defined, it will use what is set in the  [Angular-Slickgrid - Global Options](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/global-grid-options.ts)
@@ -72,7 +50,7 @@ export class AppModule { }
 ##### Code
 ```javascript
 import { Component, Injectable, OnInit } from '@angular/core';
-import { GraphqlService } from 'angular-slickgrid';
+import { Column, GraphqlService, GridOption } from 'angular-slickgrid';
 
 @Injectable()
 
@@ -81,7 +59,7 @@ export class MyComponent implements OnInit {
   gridOptions: GridOption;
   dataset = [];
 
-  constructor(private http: HttpClient, private graphqlService: GraphqlService) { }
+  constructor(private http: HttpClient) { }
 
   ngOnInit(): void {
     this.columnDefinitions = [
@@ -97,7 +75,7 @@ export class MyComponent implements OnInit {
         totalItems: 0
       },
       backendServiceApi: {
-        service: this.graphqlService,
+        service: new GraphqlService(),
 
         // add some options to the backend service to work
         // shown below is the minimum setup for the service to work correctly
