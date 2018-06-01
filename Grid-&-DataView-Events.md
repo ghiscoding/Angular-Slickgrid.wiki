@@ -5,11 +5,11 @@
 - [Example with Event Emitters](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events#example-with-event-emitters)
 
 ### Description
-SlickGrid has a nice amount of [Grid Events](https://github.com/6pac/SlickGrid/wiki/Grid-Events) or [DataView Events](https://github.com/6pac/SlickGrid/wiki/Dataview-Events) which you can use by simply hooking a `subscribe` to them (please note, `subscribe` are custom `SlickGrid Event` and are **NOT** `RxJS Observables`, however they are very similar concept). To get access to all these events, you will have to bind to the `Grid` and the `DataView` objects which are exposed in `Angular-Slickgrid` with `EventEmitter` (`Angular-Slickgrid` uses `emit` after the `Grid` and `DataView` becomes ready). Once these are called, it basically mean that the `Grid` and `DataView` are ready and we can `subscribe` to any of the [SlickGrid Events](https://github.com/6pac/SlickGrid/wiki/Grid-Events). There are 3 options to get access to all these events (For the last 2 you will have to get access to the `Grid` and the `DataView` objects which are exposed in `Aurelia-Slickgrid`):
+SlickGrid has a nice amount of [Grid Events](https://github.com/6pac/SlickGrid/wiki/Grid-Events) or [DataView Events](https://github.com/6pac/SlickGrid/wiki/Dataview-Events) which you can use by simply hooking a `subscribe` to them (please note, `subscribe` are custom `SlickGrid Event` and are **NOT** `RxJS Observables`, however they are very similar concept). To get access to all these events, you will have to bind to the `Grid` and the `DataView` objects which are exposed in `Angular-Slickgrid` with `EventEmitter` (`Angular-Slickgrid` uses `emit` after the `Grid` and `DataView` becomes ready). Once these are called, it basically mean that the `Grid` and `DataView` are ready and we can `subscribe` to any of the [SlickGrid Events](https://github.com/6pac/SlickGrid/wiki/Grid-Events). There are 2 options to get access to all these events:
 
 ### Example with Event Dispatch `(sgOnX)`
 #### Event Dispatch is the preferred way to access any [Slick Grid](https://github.com/6pac/SlickGrid/wiki/Grid-Events) or [DataView Events](https://github.com/6pac/SlickGrid/wiki/Dataview-Events)
-All the Slick Grid events (and DataView) are exposed through Event Dispatch and are available as `(sgOnX)`, for example
+All the Slick Grid events (and DataView) are exposed through Event Dispatch and are available as `(sgOnX)`and that's it, for example
 ##### View
 ```html
 <angular-slickgrid gridId="grid2"
@@ -34,7 +34,7 @@ export class GridEditorComponent {
 
 ### Example with Event Emitters
 Angular-Slickgrid have the following Event Emitters that you can hook to. However please note that `onDataviewCreated`
-and `onGridCreated` are a lot less used since `onAngularGridCreated` now exposes both the Slick Grid & DataView objects.
+and `onGridCreated` are a lot less used now since `onAngularGridCreated` now exposes both the Slick Grid & DataView objects.
 - `onAngularGridCreated`
 - `onDataviewCreated`
 - `onGridCreated`
@@ -57,8 +57,7 @@ Bind `(onDataviewCreated)` and `(onGridCreated)` if you want to call any `SlickG
 ```
 
 ##### Component
-Once the `Grid` and `DataView` are ready, you can subscribe to any [SlickGrid Events (click to see the full list)](https://github.com/6pac/SlickGrid/wiki/Grid-Events). See below for the `gridReady(grid)` and `dataviewReady(dataview)` functions. 
-- The `GridExtraUtils` is to bring easy access to common functionality like getting a `column` from it's `row` and `cell` index.
+Once the `Grid` and `DataView` are ready, you can subscribe to any [SlickGrid Events (click to see the full list)](https://github.com/6pac/SlickGrid/wiki/Grid-Events) and don't forget to **unsubscribe** to avoid unwanted behaviors and memory leak when your component is destroyed. See below for the `gridReady(grid)` and `dataviewReady(dataview)` functions. 
 - The example shown below is subscribing to `onClick` and ask the user to confirm a delete, then will delete it from the `DataView`. 
 - Technically, the `Grid` and `DataView` are created at the same time by `Angular-Slickgrid`, so it's ok to call the `dataViewObj` within some code of the `gridReady()` function since `DataView` object will already be available at that time.
 
@@ -109,6 +108,65 @@ export class GridEditorComponent implements OnInit {
   }
   dataviewReady(dataview) {
     this.dataviewObj = dataview;
+  }
+}
+```
+
+### Example with `(onAngularGridCreated)` Event Emitter
+Angular-Slickgrid now also expose the Slick Grid and DataView objects through the `(onAngularGridCreated)` Event Emitter, for example:
+
+##### View
+```html
+<span id="radioAutoEdit">
+    <label class="radio-inline control-label" for="radioTrue">
+        <input type="radio" name="inlineRadioOptions" id="radioTrue" checked [value]="isAutoEdit" (change)="setAutoEdit(true)"> ON (single-click)
+    </label>
+    <label class="radio-inline control-label" for="radioFalse">
+        <input type="radio" name="inlineRadioOptions" id="radioFalse" [value]="isAutoEdit" (change)="setAutoEdit(false)"> OFF (double-click)
+    </label>
+</span>
+
+<angular-slickgrid gridId="grid2"
+          [columnDefinitions]="columnDefinitions"
+          [gridOptions]="gridOptions"
+          [dataset]="dataset"
+          (onAngularGridCreated)="angularGridReady($event)">
+</angular-slickgrid>
+```
+
+##### Component
+```javascript
+import { AngularGridInstance, Column, GridOption } from 'angular-slickgrid';
+
+export class MyApp {
+  angularGrid: AngularGridInstance;
+  columnDefinitions: Column[];
+  gridOptions: GridOption;
+  dataset: any[];
+  isAutoEdit = true;
+  gridObj: any;
+  dataViewObj: any;
+
+
+  angularGridReady(angularGrid: any) {
+    this.angularGrid = angularGrid;
+    this.gridObj = angularGrid.slickGrid;
+    this.dataViewObj = angularGrid.dataView;
+  }
+
+  /** Change dynamically `autoEdit` grid options */
+  setAutoEdit(isAutoEdit) {
+    this.isAutoEdit = isAutoEdit;
+    this.gridObj.setOptions({ autoEdit: isAutoEdit }); // change the grid option dynamically
+    return true;
+  }
+
+  collapseAllGroups() {
+    this.dataviewObj.collapseAllGroups();
+  }
+
+  expandAllGroups() {
+    this.dataviewObj.expandAllGroups();
   }
 }
 ```
