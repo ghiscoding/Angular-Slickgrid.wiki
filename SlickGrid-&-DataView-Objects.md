@@ -46,6 +46,7 @@ export class MyApp {
   columnDefinitions: Column[];
   gridOptions: GridOption;
   dataset: any[];
+  isAutoEdit = true;
   gridObj: any;
   dataViewObj: any;
 
