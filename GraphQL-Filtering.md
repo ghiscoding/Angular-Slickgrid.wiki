@@ -1,4 +1,6 @@
-##### index
+##### updated doc to `1.x` version
+
+#### index
 - [filterBy](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Filtering#filterby)
 - [Complex Objects](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Filtering#complex-objects)
 - [Extra Query Arguments](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Filtering#extra-query-arguments)
@@ -40,14 +42,14 @@ Dealing with complex objects are a little bit more involving. Because of some li
 
 ##### Grid Definition example
 ```javascript
-import { GraphqlService } from 'angular-slickgrid';
+import { Column, GraphqlService, GridOption } from 'angular-slickgrid';
 
 export class Example implements OnInit {
   columnDefinitions: Column[];
   gridOptions: GridOption;
   dataset: any[];
 
-  constructor(private graphqlService: GraphqlService ) {}
+  constructor() {}
 
   ngOnInit(): void {
     this.columnDefinitions = [
@@ -59,7 +61,7 @@ export class Example implements OnInit {
 
     this.gridOptions = {
       backendServiceApi: {
-        service: this.graphqlService,
+        service: new GraphqlService(),
         process: (query) => this.userService.getAll<User[]>(query),
         options: {
           columnDefinitions: this.columnDefinitions,
@@ -101,7 +103,7 @@ If you want to pass extra arguments outside of the `filterBy` argument, that wil
 ```javascript
 this.gridOptions = {
     backendServiceApi: {
-      service: this.graphqlService,
+      service: new GraphqlService(),
       process: (query) => this.userService.getAll<User[]>(query),
       options: {
         columnDefinitions: this.columnDefinitions,
