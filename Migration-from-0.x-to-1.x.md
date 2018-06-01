@@ -199,7 +199,6 @@ this.columnDefinitions = [
 
 ### Filters `selectOptions` renamed to `collection`
 
-
 ```diff
 // column definitions
 this.columnDefinitions = [
