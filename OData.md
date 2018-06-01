@@ -1,3 +1,5 @@
+##### updated doc to `1.x` version
+
 OData Backend Service (for Pagination purposes) to get data from a backend server with the help of OData.
 
 ### Note
@@ -70,7 +72,7 @@ export class AppModule { }
 ##### Code
 ```javascript
 import { Component, Injectable, OnInit } from '@angular/core';
-import { GridOdataService } from 'angular-slickgrid';
+import { Column, GridOdataService, GridOption } from 'angular-slickgrid';
 
 @Injectable()
 
@@ -79,7 +81,7 @@ export class MyComponent implements OnInit {
   gridOptions: GridOption;
   dataset = [];
 
-  constructor(private http: HttpClient, private odataService: GridOdataService) {}
+  constructor(private http: HttpClient) {}
 
   ngOnInit(): void {
     this.columnDefinitions = [
@@ -87,11 +89,7 @@ export class MyComponent implements OnInit {
     ];
 
     this.gridOptions = {
-      service: this.odataService,
-      options: {
-        caseType: CaseType.pascalCase,
-        top: defaultPageSize
-      }
+      service: new GridOdataService(),
       enableFiltering: true,
       enablePagination: true,
       pagination: {
@@ -99,13 +97,18 @@ export class MyComponent implements OnInit {
         pageSize: defaultPageSize,
         totalItems: 0
       },
-
-      // define all the on Event callbacks
-      preProcess: () => this.displaySpinner(true),
-      process: (query) => this.getCustomerApiCall(query),
-      postProcess: (response) => {
-        this.displaySpinner(false);
-        this.getCustomerCallback(response);
+      backendServiceApi: {
+        // define all the on Event callbacks
+        options: {
+          caseType: CaseType.pascalCase,
+          top: defaultPageSize
+        },
+        preProcess: () => this.displaySpinner(true),
+        process: (query) => this.getCustomerApiCall(query),
+        postProcess: (response) => {
+          this.displaySpinner(false);
+          this.getCustomerCallback(response);
+        }
       }
     };
   }
@@ -114,6 +117,7 @@ export class MyComponent implements OnInit {
   getCustomerApiCall(odataQuery) {
     return this.http.get(`/api/getCustomers?${odataQuery}`).toPromise();
   }
+}
 ```
 
 ### UI Sample of the OData demo
