@@ -33,6 +33,6 @@ import 'custom-event-polyfill'; // npm install custom-event-polyfill
 ```
 3. The last line of previous step adds the `custom-event-polyfill`, and you need to install it with NPM (see the commented section)
 ```bash
-npm install custom-event-polyfill # or yarn add custom-event-polyfill
+npm install custom-event-polyfill # OR yarn add custom-event-polyfill
 ```
 4. Enjoy Angular-Slickgrid with the super slow IE11 (the bigger the dataset, the slower it will be)
