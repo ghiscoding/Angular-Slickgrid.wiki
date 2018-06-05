@@ -11,7 +11,7 @@
 - all the Editors options were previously passed through the generic `params` property. However this which removes the benefit of intellisense (VScode) and TypeScript Type check, so all of these options got moved into the `editor` options (see below)
 
 ### Grid Options
-- For consistencies, all **Grid Menu** `showX` flags were renamed to `hideX` to align with some of the SlickGrid `hideX` (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#grid-menu-showx-renamed-to-hidex))
+- For consistencies, all **Grid Menu** and **Header Menu** `showX` flags were renamed to `hideX` to align with some of the SlickGrid `hideX` (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#grid-menu-showx-renamed-to-hidex))
 - `exportWithFormatter` is no longer available directly in the Grid Options, it is now under `exportOptions` Grid Options (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#exportwithformatter-flag))
 - `i18n` is now a Grid Options which is easier to deal with instead of using the generic `params` (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#i18n-now-directly-in-grid-options))
 
@@ -260,13 +260,20 @@ this.columnDefinitions = [
 ```
 
 ### Grid Menu `showX` renamed to `hideX`
-Since these flags are now inverse, please do not forget to also inverse your `boolean` value. Here is the entire list
+Since these flags are now inverse, please do not forget to also inverse your `boolean` value. 
+
+Here is the entire list of Grid Menu
   - `showClearAllFiltersCommand` renamed to `hideClearAllFiltersCommand`
   - `showClearAllSortingCommand` renamed to `hideClearAllSortingCommand`
   - `showExportCsvCommand` renamed to `hideExportCsvCommand`
   - `showExportTextDelimitedCommand` renamed to `hideExportTextDelimitedCommand`
   - `showRefreshDatasetCommand` renamed to `hideRefreshDatasetCommand`
   - `showToggleFilterCommand` renamed to `hideToggleFilterCommand`
+
+and here is the list for Header Menu
+showColumnHideCommand
+  - `showColumnHideCommand` renamed to `hideColumnHideCommand`
+  - `showSortCommands` renamed to `hideSortCommands`
 
 ### Backend Service `onX` methods renamed to `processOnX`
 Here is the entire list
