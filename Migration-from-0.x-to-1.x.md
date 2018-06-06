@@ -16,6 +16,7 @@
 - `i18n` is now a Grid Options which is easier to deal with instead of using the generic `params` (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#i18n-now-directly-in-grid-options))
 
 ### Editors
+- all the Editors options were previously passed through the generic `params` property. However this was removing the benefit of intellisense (VScode) and TypeScript Type checking. We moved all of these options into the `editor` options
 - the Grid Option `editor` is now a complex object with the same structure as the `filter` Grid Option. This also mean that all the arguments that were previously passed to the generic `params` are now passed in the `editor`
    - this also brings TypeScript types and intellisense to `collection`, `collectionFilterBy` and `collectionSortBy`
 - along with previous paragraph, `Editors` import is no longer available, it's been replaced by `EditorType` which you need pass to your `editor` definition.
