@@ -30,11 +30,11 @@ Scroll down below to see the [UI Print Screens](/ghiscoding/Angular-Slickgrid/wi
 
 ### Types
 There are 3 types of select filter
-1. `FilterType.singleSelect` which will filter the dataset with 1 value (uses `EQ` internally) with checkbox icons.
-2. `FilterType.multipleSelect` which will do a search with 1 or more values (uses `IN` internally) with radio icons.
+1. `Filters.singleSelect` which will filter the dataset with 1 value (uses `EQ` internally) with checkbox icons.
+2. `Filters.multipleSelect` which will do a search with 1 or more values (uses `IN` internally) with radio icons.
 
 ##### Less recommended
-3. `FilterType.select` which will filter the dataset with 1 value (uses `EQ` internally), same as `singleSelect` but uses styling from the browser setup.
+3. `Filters.select` which will filter the dataset with 1 value (uses `EQ` internally), same as `singleSelect` but uses styling from the browser setup.
   - this one is less recommended, it is a simple and plain select dropdown. There are no styling applied and will be different in every browser. If you want a more consistent visual UI, it's suggested to use the other 2 filters (`multipleSelect` or `singleSelect`)
 
 ### SASS Styling
@@ -52,7 +52,7 @@ this.columnDefinitions = [
     filterable: true,
     filter: {
        collection: [ { value: '', label: '' }, { value: true, label: 'true' }, { value: false, label: 'false' } ],
-       type: FilterType.multipleSelect,
+       model: Filters.multipleSelect,
        searchTerms: [], // default selection
 
        // you can add "multiple-select" plugin options like styling the first row
@@ -91,7 +91,7 @@ this.columnDefinitions = [
     filterable: true,
     filter: {
        collection: [ { value: '', label: '' }, { value: true, labelKey: 'TRUE' }, { value: false, label: 'FALSE' } ],
-       type: FilterType.singleSelect,
+       model: Filters.singleSelect,
        searchTerm: '', // default selection
    }
 ];
@@ -108,7 +108,7 @@ this.columnDefinitions = [
     filterable: true,
     filter: {
        collection: [ { value: '', label: '' }, { value: true, label: 'true' }, { value: false, label: 'false' } ],
-       type: FilterType.singleSelect,
+       model: Filters.singleSelect,
        enableTranslateLabel: true
    }
 ];
@@ -133,7 +133,7 @@ this.columnDefinitions = [
          label: 'customLabel',
          value: 'customValue'
        },
-       type: FilterType.multipleSelect,
+       model: Filters.multipleSelect,
        searchTerm: '', // default selection
    }
 ];
@@ -161,7 +161,7 @@ this.columnDefinitions = [
        },
        enableTranslateLabel: true,
        searchTerm: '', // default selection
-       type: FilterType.multipleSelect,
+       model: Filters.multipleSelect,
    }
 ];
 ```
@@ -192,19 +192,19 @@ this.columnDefinitions = [
           sortDesc: false,             // defaults to "false" when not provided
           fieldType: FieldType.boolean // defaults to FieldType.string when not provided
        }, 
-       type: FilterType.multipleSelect
+       model: Filters.multipleSelect
    }
 ];
 ```
 
 #### UI Sample
-##### FilterType.multipleSelect
+##### Filters.multipleSelect
 ![Multiple-Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/multipleSelectFilter.png)
 
-##### FilterType.singleSelect
+##### Filters.singleSelect
 ![Single-Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/singleFilter.png)
 
-##### FilterType.select (regular dropdown select)
+##### Filters.select (regular dropdown select)
 This one is less recommended, it is a plain and simple select dropdown. Depending on your browser, the styling is expected to be different. If you want a more consistent styling, then it's suggested to use the other 2 filters (`multipleSelect` or `singleSelect`)
 
 ![Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/selectFilter.png)
