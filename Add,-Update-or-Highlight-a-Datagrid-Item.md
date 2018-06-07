@@ -1,3 +1,5 @@
+##### updated doc to `1.x` version
+
 When working with the grid, you might want to Add / Update or Hightlight an item row from the Datagrid.
 
 **Note:** This is strictly a client side event, you still have to implement any backend change yourself.
@@ -7,7 +9,18 @@ When working with the grid, you might want to Add / Update or Hightlight an item
 
 ## Add an Item (row)
 Please note that you need to provide the `id` by yourself and remember that it has to be **unique**, else the `Slickgrid DataView` will throw you an error in the console.
-### Component
+
+##### View
+```html
+<angular-slickgrid gridId="grid2"
+     (onAngularGridCreated)="angularGridReady($event)"
+     (sgOnCellChange)="onCellChanged($event.detail.eventData, $event.detail.args)"
+     (sgOnClick)="onCellClicked($event.detail.eventData, $event.detail.args)"
+     [columnDefinitions]="columnDefinitions" [gridOptions]="gridOptions" [dataset]="dataset">
+</angular-slickgrid>
+```
+
+##### Component
 ```javascript
 import { Component, OnInit, Injectable } from '@angular/core';
 import { GridExtraService } from 'angular-slickgrid';
@@ -18,10 +31,16 @@ export class GridBasicComponent implements OnInit {
   gridOptions: GridOption;
   dataset: any[];
 
-  constructor(private gridExtraService: GridExtraService){}
+  constructor(){}
 
   ngOnInit(): void {
     this.columnDefinitions = [];
+  }
+
+  angularGridReady(angularGrid: any) {
+    this.angularGrid = angularGrid;
+    this.gridObj = angularGrid.slickGrid;
+    this.dataViewObj = angularGrid.dataView;
   }
 
   addNewItem() {
@@ -31,7 +50,7 @@ export class GridBasicComponent implements OnInit {
     };
 
     // add the item to the grid
-    this.gridExtraService.addItemToDatagrid(newItem);
+    this.angularGrid.gridService.addItemToDatagrid(newItem);
   }
 }
 ```
@@ -56,7 +75,7 @@ export class GridBasicComponent implements OnInit {
   }
 
   updateItem(upItem) {
-    this.gridExtraService.updateDataGridItem(upItem);
+    this.angularGrid.gridService.updateDataGridItem(upItem);
   }
 }
 ```
@@ -85,7 +104,7 @@ export class GridBasicComponent implements OnInit {
     const fadingDelay = 2000; // in milliseconds
 
     // you can pass an optional fading delay (1500ms by default)
-    this.gridExtraService.highlightRow(rowNumber, fadingDelay);
+    this.angularGrid.gridService.highlightRow(rowNumber, fadingDelay);
   }
 }
 ```
