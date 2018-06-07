@@ -1,3 +1,5 @@
+##### updated doc to `1.x` version
+
 #### index
 - [Demo](/ghiscoding/Angular-Slickgrid/wiki/Grouping-&-Aggregators#demo)
 - [Description](/ghiscoding/Angular-Slickgrid/wiki/Grouping-&-Aggregators#description)
@@ -31,12 +33,13 @@ One of the very first thing that you need to do is to provide the `SlickGrid Dat
 ```html
 <angular-slickgrid 
     gridId="grid2" 
-    (onDataviewCreated)="dataviewReady($event)" 
     [columnDefinitions]="columnDefinitions"
-    [gridOptions]="gridOptions" [dataset]="dataset">
+    [gridOptions]="gridOptions" 
+    [dataset]="dataset"
+    (onAngularGridCreated)="angularGridReady($event)">
 </angular-slickgrid>
 ```
-##### ViewModel
+##### Component
 
 ```javascript
 
@@ -48,8 +51,10 @@ export class GridGroupingComponent implements OnInit, OnDestroy {
   gridOptions: GridOption;
   dataviewObj: any;
 
-  dataviewReady(dataview) {
-    this.dataviewObj = dataview;
+  angularGridReady(angularGrid: any) {
+    this.angularGrid = angularGrid;
+    this.gridObj = angularGrid.slickGrid;
+    this.dataViewObj = angularGrid.dataView;
   }
 }
 ```
