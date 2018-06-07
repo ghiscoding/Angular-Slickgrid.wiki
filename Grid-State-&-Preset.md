@@ -28,17 +28,19 @@ It currently does not hold the `columns` (order position with show/hide flags), 
 ## Grid State
 You can get the `Grid State` at any point in time. However if you wish to save the grid state before leaving the page and store that in Local Storage, then the best way is to use the `onBeforeGridDestroy` Event Emitter.
 
-**Template**
+##### View
 ```html
-<angular-slickgrid gridId="grid1"
-            [columnDefinitions]="columnDefinitions"
-            [gridOptions]="gridOptions"
-            [dataset]="dataset"
-            (onBeforeGridDestroy)="saveCurrentGridState($event)">
-  </angular-slickgrid>
+<angular-slickgrid 
+     gridId="grid2"
+     [columnDefinitions]="columnDefinitions" 
+     [gridOptions]="gridOptions" 
+     [dataset]="dataset"
+     (onAngularGridCreated)="angularGridReady($event)"
+     (onBeforeGridDestroy)="saveCurrentGridState($event)">
+</angular-slickgrid>
 ```
 
-**Component**
+##### Component
 ```javascript
 import { GridState, GridStateService } from 'angular-slickgrid';
 
@@ -47,11 +49,15 @@ import { GridState, GridStateService } from 'angular-slickgrid';
 })
 @Injectable()
 export class GridDemoComponent {
-  constructor(private gridStateService: GridStateService) { }
+  constructor() { }
+
+  angularGridReady(angularGrid: any) {
+    this.angularGrid = angularGrid;
+  }
 
   // you can save it to Local Storage of DB in this call
   saveCurrentGridState(grid) {
-    const gridState: GridState = this.gridStateService.getCurrentGridState();
+    const gridState: GridState = this.angularGrid.gridStateService.getCurrentGridState();
     console.log('Leaving page with current grid state', gridState);
   }
 }
@@ -91,14 +97,14 @@ export interface GridState {
 For example, we can set `presets` on a grid like so:
 **Component**
 ```javascript
-import { GridState, GridStateService } from 'angular-slickgrid';
+import { GridState} from 'angular-slickgrid';
 
 @Component({
   templateUrl: './grid-demo.component.html'
 })
 @Injectable()
 export class GridDemoComponent {
-  constructor(private gridStateService: GridStateService) { }
+  constructor() { }
 
   ngOnInit(): void {
     this.columnDefinitions = [
@@ -156,15 +162,27 @@ export class ExampleComponent implements OnInit {
 ```
 
 #### 2. Through `onGridStateChanged` Observable on the GridState Service 
+##### View
+```html
+<angular-slickgrid 
+     gridId="grid2"
+     [columnDefinitions]="columnDefinitions" 
+     [gridOptions]="gridOptions" 
+     [dataset]="dataset"
+     (onAngularGridCreated)="angularGridReady($event)"
+     (onBeforeGridDestroy)="saveCurrentGridState($event)">
+</angular-slickgrid>
+```
 ##### Component
 ```javascript
-import { GridStateChange, GridStateService } from 'angular-slickgrid';
+import { GridStateChange} from 'angular-slickgrid';
 
 export class ExampleComponent implements OnInit, OnDestroy {
   gridStateSub: Subscription;
 
-  constructor(private gridStateService: GridStateService) {
-    this.gridStateSub = this.gridStateService.onGridStateChanged.subscribe((data: GridStateChange) => console.log(data));
+  angularGridReady(angularGrid: any) {
+    this.angularGrid = angularGrid;
+    this.gridStateSub = this.angularGrid.gridStateService.onGridStateChanged.subscribe((data: GridStateChange) => console.log(data));
   }
 
   ngOnDestroy() {
