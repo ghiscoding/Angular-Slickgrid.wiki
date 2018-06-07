@@ -1,3 +1,5 @@
+##### updated doc to `1.x` version
+
 #### index
 - [Single Row Selection](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#single-row-selection)
 - [Unsubscribe Events](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#unsubscribe)
@@ -22,10 +24,10 @@ For a single row selection, you need to `enableCellNavigation` and `enableRowSel
 #### View
 ```html
 <angular-slickgrid gridId="grid4"
-      (onGridCreated)="gridReady($event)"
       [columnDefinitions]="columnDefinitions"
       [gridOptions]="gridOptions"
-      [dataset]="dataset">
+      [dataset]="dataset"
+      (sgOnSelectedRowsChanged)="onSelectedRowsChanged($event.detail.eventData, $event.detail.args)">
 </angular-slickgrid>
 ```
 
@@ -38,25 +40,13 @@ this.gridOptions = {
   enableRowSelection: true
 }
 
-gridReady(grid) {
-  grid.onSelectedRowsChanged.subscribe((e, args) => {
-    if (Array.isArray(args.rows)) {
-      this.selectedObjects = args.rows.map(idx => {
-        const item = grid.getDataItem(idx);
-        return item.title || '';
-      });
-    }
-  });
-}
-```
-
-### Unsubscribe
-Don't forget to unsubscribe any Event including Slickgrid Events.
-```javascript
-ngOnDestroy(): void {
-    // unsubscrible any Slick.Event you might have used
-    // a reminder again, these are SlickGrid Event, not RxJS events
-    this.gridObj.onSelectedRowsChanged.unsubscribe();
+onSelectedRowsChanged(e, args) {
+  if (Array.isArray(args.rows)) {
+    this.selectedObjects = args.rows.map(idx => {
+      const item = grid.getDataItem(idx);
+      return item.title || '';
+    });
+  }
 }
 ```
 
@@ -66,23 +56,16 @@ As for multiple row selections, you need to provide an extra grid option of `row
 #### View
 ```html
 <angular-slickgrid gridId="grid4"
-      (gridChanged)="gridReady($event)"
       [columnDefinitions]="columnDefinitions"
       [gridOptions]="gridOptions"
-      [dataset]="dataset">
+      [dataset]="dataset"
+      (sgOnSelectedRowsChanged)="onSelectedRowsChanged($event.detail.eventData, $event.detail.args)">
 </angular-slickgrid>
 ```
 
 #### Component
 ```javascript
-export class Example1 implements OnInit, OnDestroy {
-  ngOnDestroy(): void {
-    // unsubscrible any Slick.Event you might have used
-    // a reminder again, these are SlickGrid Event, not RxJS events
-    this.gridObj.onSelectedRowsChanged.unsubscribe();
-    this.gridObj.onClick.unsubscribe();
-  }
-
+export class Example1 implements OnInit {
   ngOnInit() {
     this.gridOptions = {
       enableAutoResize: true,
@@ -94,16 +77,14 @@ export class Example1 implements OnInit, OnDestroy {
         selectActiveRow: false
       },
     }
- }
+  }
 
-  gridReady(grid) {
-    this.gridObj = grid;
-
-    grid.onSelectedRowsChanged.subscribe((e, args) => {
+  onSelectedRowsChanged(e, args) {
+    if (Array.isArray(args.rows)) {
       // user clicked on the 1st column, multiple checkbox selection
       console.log('multiple row checkbox selected', event, args);
-    });
-}
+    }
+  }
 ```
 ## Changing Dynamically from Single to Multiple Selections (and vice-versa)
 If you want to change from Multiple Selections to Single Selection (and vice-versa), you could toggle the grid options `enableCellNavigation` flag (`False` when you want Single Selection), however this is not possible when using Inline Editors since this flag is required. Note that there is currently no other ways of toggling dynamically without re-creating the grid.
@@ -114,38 +95,28 @@ SlickGrid is so powerful and customizable, you could if you wish mix the multipl
 #### View
 ```html
 <angular-slickgrid gridId="grid4"
-      (onGridCreated)="gridReady($event)"
       [columnDefinitions]="columnDefinitions"
       [gridOptions]="gridOptions"
-      [dataset]="dataset">
+      [dataset]="dataset"
+      (sgOnSelectedRowsChanged)="onSelectedRowsChanged($event.detail.eventData, $event.detail.args)"
+      (sgOnClick)="onCellClicked($event.detail.eventData, $event.detail.args)">
 </angular-slickgrid>
 ```
 
 #### Component
 ```javascript
-export class Example1 implements OnInit, OnDestroy {
-  ngOnDestroy(): void {
-    // unsubscrible any Slick.Event you might have used
-    // a reminder again, these are SlickGrid Event, not RxJS events
-    this.gridObj.onSelectedRowsChanged.unsubscribe();
-    this.gridObj.onClick.unsubscribe();
+export class Example1 implements OnInit {
+  onSelectedRowsChanged(e, args) {
+    // user clicked on the 1st column, multiple checkbox selection
+    console.log('multiple row checkbox selected', event, args);
   }
 
-  gridReady(grid) {
-    this.gridObj = grid;
-
-    grid.onSelectedRowsChanged.subscribe((e, args) => {
-      // user clicked on the 1st column, multiple checkbox selection
-      console.log('multiple row checkbox selected', event, args);
-    });
-
-    grid.onClick.subscribe((e, args) => {
-      // when clicking on any cell, we will make it the new selected row
-      // however, we don't want to interfere with multiple row selection checkbox which is on 1st column cell
-      if (args.cell !== 0) {
-        grid.setSelectedRows([args.row]);
-      }
-    });
+  onCellClicked(e, args) {
+    // when clicking on any cell, we will make it the new selected row
+    // however, we don't want to interfere with multiple row selection checkbox which is on 1st column cell
+    if (args.cell !== 0) {
+      grid.setSelectedRows([args.row]);
+    }
   }
 }
 ```
