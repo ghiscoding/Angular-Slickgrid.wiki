@@ -10,7 +10,9 @@
 ## Inline Editors
 `Angular-Slickgrid` ships with a few default inline editors (checkbox, dateEditor, float, integer, text, longText). You can see the full list [here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors). 
 
-**Note:** For the Float Editor, you can provide decimal places with `editor: { params: { decimalPlaces: 2 }}` to your column definition else it will be 0 decimal places by default.
+**Note:** For the Float Editor, you can provide decimal places with 
+`editor: { params: { decimalPlaces: 2 }}` 
+to your column definition else it will be 0 decimal places by default.
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/editor) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-editor.component.ts)
