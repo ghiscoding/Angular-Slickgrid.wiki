@@ -26,6 +26,7 @@
 ### Filters
 - Select Filter (`FilterType.select`) with `selectOptions` got renamed to `collection` (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#filters-selectoptions-renamed-to-collection))
 - previously we had `searchTerms` (array) and `searchTerm` (singular), but the latter `searchTerm` was dropped in favor of using **only** `searchTerms` to remove duplicate logic code (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#filter-searchterm-removed-in-favor-of-an-array-of-searchterms)).
+- `FilterType` got removed and you can now use directly `Filters`, also to emphasis the change we renamed the `filter` property `type` to `model` (see example [below]())
 
 ### Backend Service API
 - For `BackendServiceApi`, the `service` property now as to contain a `new` instance of the Backend Service that you want to use (`GraphqlService` or `GridOdataService`). See explanation [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#backend-service-api---service-with-new)
@@ -198,9 +199,17 @@ this.columnDefinitions = [
 ];
 ```
 
-### Filters `selectOptions` renamed to `collection`
+### Filtes structure change
+- `selectOptions` renamed to `collection`
+- `FilterType` replaced by `Filters`
+- `type` renamed to `model`
+- `searchTerm` removed in favor of an array of `searchTerms`
+- Custom Filter is now much simpler, just pass a new instance of your class
 
 ```diff
+- import { Column, FilterType } from 'angular-slickgrid';
++ import { Column, Filters } from 'angular-slickgrid';
+
 // column definitions
 this.columnDefinitions = [
   { 
@@ -210,19 +219,20 @@ this.columnDefinitions = [
      filter: {
 -       selectOptions: [ { value: '', label: '' }, { value: true, label: 'true' }, { value: false, label: 'false' } ],
 +       collection: [ { value: '', label: '' }, { value: true, label: 'true' }, { value: false, label: 'false' } ],
-       type: FilterType.multipleSelect,
+-       type: FilterType.multipleSelect,
++       model: Filters.multipleSelect,
        searchTerms: [], // default selection
      }
-  }
-];
-```
-
-### Filter `searchTerm` removed in favor of an array of `searchTerms`
-If you used the singular `searchTerm` in your project, simply change it to an array of `searchTerms`, for example
-```diff
-// column definitions
-this.columnDefinitions = [
+  },
   { 
+     id: 'description', name: 'Description', field: 'description',
+     filter: {
+-       type: FilterType.custom,
+-       customFilter: new CustomInputFilter()
++       model: new CustomInputFilter() // create a new instance to make each Filter independent from each other
+     }
+   },
+   { 
      id: 'isActive', name: 'Is Active', field: 'isActive', 
      type: FieldType.boolean,
      filterable: true,
@@ -232,7 +242,7 @@ this.columnDefinitions = [
 -       searchTerm: true, // default selection
 +       searchTerms: [true], // default selection
      }
-  }
+   }
 ];
 ```
 
