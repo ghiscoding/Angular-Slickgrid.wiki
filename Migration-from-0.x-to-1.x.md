@@ -147,8 +147,7 @@ this.gridOptions = {
 
 ### `editor` new structure
 ```diff
--import { Column, Editors, FieldType, Formatters, GridOption } from 'angular-slickgrid';
-+import { Column, EditorType, FieldType, Formatters, GridOption } from 'angular-slickgrid';
+import { Column, EditorType, GridOption } from 'angular-slickgrid';
 
 this.columnDefinitions = [
   {
@@ -156,16 +155,15 @@ this.columnDefinitions = [
     type: FieldType.string,
 -    editor: Editors.longText,
 +    editor: {
-+      type: EditorType.longText
++      model: Editors.longText
 +    },
   }, 
   {
     id: 'title2', name: 'Title, Custom Editor', field: 'title',
     type: FieldType.string,
 +    editor: {
-      // new CUSTOM EDITOR type added
-+      type: EditorType.custom,
-+      customEditor: CustomInputEditor
+      // new CUSTOM EDITOR added
++     model: CustomInputEditor  // no need to instantiate it
 +    },
   }, 
   {
@@ -173,7 +171,7 @@ this.columnDefinitions = [
     type: FieldType.string,
 -    editor: Editors.multipleSelect,
 +    editor: {
-+      type: EditorType.multipleSelect,
++      model: Editors.multipleSelect,
 +      collection: Array.from(Array(12).keys()).map(k => ({ value: `Task ${k}`, label: `Task ${k}` })),
 +      collectionSortBy: {
 +        property: 'label',
@@ -199,7 +197,7 @@ this.columnDefinitions = [
 ];
 ```
 
-### Filters structure change
+### `filter` new structure
 - `selectOptions` renamed to `collection`
 - `FilterType` replaced by `Filters`
 - `type` renamed to `model`
