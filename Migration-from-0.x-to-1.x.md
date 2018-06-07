@@ -199,7 +199,7 @@ this.columnDefinitions = [
 ];
 ```
 
-### Filtes structure change
+### Filters structure change
 - `selectOptions` renamed to `collection`
 - `FilterType` replaced by `Filters`
 - `type` renamed to `model`
