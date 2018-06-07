@@ -1,3 +1,5 @@
+##### updated doc to `1.x` version
+
 ### Description
 You can also create your own Custom Filter with any html/css you want and/or jQuery library you wish to use. Angular template (component) are not supported at this point, if you wish to contribute on that end then I certainly accept PR (Pull Request). 
 
