@@ -5,6 +5,9 @@
 - Event Emitter `(onGridStateServiceChanged)` renamed to `(onGridStateChanged)`
 - `GridExtraUtil` no longer exist, it was containing only 1 function `getColumnDefinitionAndData()` that got moved into the `GridService` and renamed to `getColumnFromEventArguments`
 
+### Slick Grid & DataView objects
+
+
 ### Column Definitions
 - Column Definition `onCellClick` and `onCellChange` function signatures changed to be more in line with SlickGrid subscribed events and also to provide a way to stop event bubbling if user needs that
    - both functions now have 2 arguments e.g.: `onCellChange?: (e: Event, args: OnEventArgs) => void;`, see full example [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#column-definition-events)
@@ -54,6 +57,11 @@ This new instance will contain all the Angular-Slickgrid Services (that were pre
 
 ```javascript
 export interface AngularGridInstance {
+  // Slick Grid & DataView objects
+  dataView: any;
+  slickGrid: any;
+
+  // Services
   backendService?: BackendService;
   pluginService: ControlAndPluginService;
   exportService: ExportService;
@@ -88,6 +96,10 @@ export class MyGridDemo implements OnInit {
 
 +  angularGridReady(angularGrid: AngularGridInstance) {
 +    this.angularGrid = angularGrid;
+
++    // Slick Grid & DataView objects
++     this.gridObj = angularGrid.slickGrid;
++     this.dataViewObj = angularGrid.dataView;
 +  }
 
   addNewItem() {
