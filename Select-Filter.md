@@ -72,14 +72,13 @@ this.gridOptions = {
 ```
 
 ### Default Search Term(s)
-If you want to load the grid with certain default filter(s), you can use the following optional properties:
-- `searchTerm` (single value) with `singleSelect` or `select`
-- `searchTerms` (array of values) with `multipleSelect`
+If you want to load the grid with certain default filter(s), you can use the following optional property:
+- `searchTerms` (array of values)
 
 It is preferable to use this property only when intending to have default search term(s) when loading the grid.
 
 **NOTE**
-If you also have `presets` in the grid options, then your `searchTerm(s)` will be ignored since `presets` have higher priority over `searchTerm(s)`. See [Grid State & Grid Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset) from more info.
+If you also have `presets` in the grid options, then your `searchTerms` will be ignored since `presets` have higher priority over `searchTerms`. See [Grid State & Grid Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset) from more info.
 
 ### How to add Translation?
 #### LabelKey
@@ -94,7 +93,7 @@ this.columnDefinitions = [
     filter: {
        collection: [ { value: '', label: '' }, { value: true, labelKey: 'TRUE' }, { value: false, label: 'FALSE' } ],
        model: Filters.singleSelect,
-       searchTerm: '', // default selection
+       searchTerms: [], // default selection
    }
 ];
 ```
@@ -136,7 +135,7 @@ this.columnDefinitions = [
          value: 'customValue'
        },
        model: Filters.multipleSelect,
-       searchTerm: '', // default selection
+       searchTerms: [], // default selection
    }
 ];
 ```
@@ -162,7 +161,7 @@ this.columnDefinitions = [
          value: 'customValue'
        },
        enableTranslateLabel: true,
-       searchTerm: '', // default selection
+       searchTerms: [], // default selection
        model: Filters.multipleSelect,
    }
 ];
