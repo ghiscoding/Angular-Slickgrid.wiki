@@ -31,6 +31,8 @@ For a [UI sample](/ghiscoding/Angular-Slickgrid/wiki/Formatters#ui-sample), scro
 - `dateTimeUsAmPm` : represents a Date in ISO format & time am/pm (MM/DD/YYYY h:mm:ss a) 
 - `hyperlink`: takes a URL cell value and wraps it into a clickable hyperlink `<a href="value">value</a>`
 - `hyperlinkUriPrefix`: format a URI prefix into an hyperlink 
+- `mask`: to change the string output using a mask, use `params` to pass a `mask` property
+   - example: `{ field: 'phone', formatter: Formatters.mask, params: { mask: '(000) 000-0000' }}`
 - `multiple`: pipe multiple formatters (executed in sequence), use `params` to pass the list of formatters.
    - e.g.: `{ field: 'title', formatter: Formatters.multiple, params: { formatters: [ Formatters.lowercase, `Formatters.uppercase ] }`
 - `percentComplete` : takes a percentage value (0-100%), displays a bar following this logic:
