@@ -19,13 +19,13 @@
 Simply call the `editor` in your column definition with the `Editors` you want, as for example (`editor: { model: Editors.text }`). Here is an example with a full column definition: 
 ```javascript 
 this.columnDefinitions = [      
-      { id: 'title', name: 'Title', field: 'title', type: FieldType.string, editor: { model: Editors.longText } },
-      { id: 'duration', name: 'Duration (days)', field: 'duration', type: FieldType.number, editor: { model: Editors.text } },
-      { id: 'complete', name: '% Complete', field: 'percentComplete', type: FieldType.number, editor: { model: Editors.integer } },
-      { id: 'start', name: 'Start', field: 'start', type: FieldType.date, editor: { model: Editors.date } },
-      { id: 'finish', name: 'Finish', field: 'finish', type: FieldType.date, editor: { model: Editors.date } },
-      { id: 'effort-driven', name: 'Effort Driven', field: 'effortDriven', formatter: Formatters.checkmark, type: FieldType.number, editor: { model: Editors.checkbox } }
-    ];
+  { id: 'title', name: 'Title', field: 'title', type: FieldType.string, editor: { model: Editors.longText } },
+  { id: 'duration', name: 'Duration (days)', field: 'duration', type: FieldType.number, editor: { model: Editors.text } },
+  { id: 'complete', name: '% Complete', field: 'percentComplete', type: FieldType.number, editor: { model: Editors.integer } },
+  { id: 'start', name: 'Start', field: 'start', type: FieldType.date, editor: { model: Editors.date } },
+  { id: 'finish', name: 'Finish', field: 'finish', type: FieldType.date, editor: { model: Editors.date } },
+  { id: 'effort-driven', name: 'Effort Driven', field: 'effortDriven', formatter: Formatters.checkmark, type: FieldType.number, editor: { model: Editors.checkbox } }
+];
 ```
 
 #### Editor Output Type
