@@ -36,10 +36,9 @@ this.gridOptions = {
 
 ### Default Search Term(s)
 If you want to load the grid with certain default filter(s), you can use the following optional properties:
-- `searchTerm` (single value) with `singleSelect` or `select`
-- `searchTerms` (array of values) with `multipleSelect`
+- `searchTerms` (array of values)
 
-For example, setting a default value into an `input` element, you can simply get the search term with `columnDef.filter.searchTerm` and set the default value in jquery with `$(filterElm).val(this.searchTerm);`
+For example, setting a default value into an `input` element, you can simply get the search terms with `columnDef.filter.searchTerms` and set the default value in jquery with `$(filterElm).val(this.searchTerms);`
 
 ### Collection 
 If you want to pass a `collection` to your filter (for example, a multiple-select needs a select list of options), you can then use it in your custom filter through `columnDef.filter.collection`
