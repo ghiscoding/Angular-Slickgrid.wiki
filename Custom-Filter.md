@@ -15,7 +15,7 @@ You can also create your own Custom Filter with any html/css you want and/or jQu
 ### How to use Custom Filter?
 1. You first need to create a `class` using the [Filter interface](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/filter.interface.ts). Make sure to create all necessary public properties and functions. 
  - You can see a demo with a [custom-inputFilter.ts](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/custom-inputFilter.ts) that is used in the [demo - example 4](https://ghiscoding.github.io/Angular-Slickgrid/#/clientside)
-2. Simply set the filter type to `Filters.custom` and instantiate your class with `new` (can also pass DI in the constructor if you wish). Here is an example with a custom input filter: 
+2. Simply set the `columnDefinition.filter.model` to your new custom Filter class and instantiate it with `new` (you can also use dependency injection in the constructor if you wish). Here is an example with a custom input filter: 
 ```javascript 
 // define you columns, in this demo Effort Driven will use a Select Filter
 this.columnDefinitions = [      
@@ -23,8 +23,7 @@ this.columnDefinitions = [
   { id: 'description', name: 'Description', field: 'description', type: FieldType.string,
     filterable: true, 
     filter: {
-       model: Filters.custom,
-       customFilter: new CustomInputFilter() // create a new instance to make each Filter independent from each other
+       model: new CustomInputFilter() // create a new instance to make each Filter independent from each other
     }
   }
 ];
