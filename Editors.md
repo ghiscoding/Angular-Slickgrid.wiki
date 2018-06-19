@@ -32,7 +32,12 @@ this.columnDefinitions = [
 You could also define an `outputType` to an inline editor. The only built-in Editor with this functionality for now is the `dateEditor`. For example, on a date field, we can call this `outputType: fieldType.dateIso` (by default it uses `dateUtc` as the output):
 ```javascript
 this.columnDefinitions = [  
- { id: 'start', name: 'Start', field: 'start', type: FieldType.date, editor: { model: Editors.date }, outputType: fieldType.dateIso }
+ {  
+    id: 'start', name: 'Start', field: 'start', 
+    type: FieldType.date, 
+    editor: { model: Editors.date }, 
+    outputType: fieldType.dateIso 
+  }
 ];
 ```
 
@@ -70,7 +75,7 @@ What is ideal is to bind to a SlickGrid Event, for that you can take a look at t
 You could also, perform an action after the item changed event with `onCellChange`. However, this is not the recommended way, since it would require to add a `onCellChange` on every every single column definition (while you can do with 1 onEvent). 
 
 ### Custom Inline Editor
-To create a Custom Editor, you need to create a `class` that will extend the [`Editors` interface](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/editor.interface.ts) and then use it in your grid with `editor: myCustomEditor` and that should be it. 
+To create a Custom Editor, you need to create a `class` that will extend the [`Editors` interface](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/editor.interface.ts) and then use it in your grid with `editor: myCustomEditor` and that should be it. 
 
 For Custom Editor class example, take a look at [custom-inputEditor.ts](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/custom-inputEditor.ts)
 
