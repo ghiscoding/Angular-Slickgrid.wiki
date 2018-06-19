@@ -8,7 +8,7 @@
 - [Event through Slick Grid object](/ghiscoding/Angular-Slickgrid/wiki/Editors#event-through-slick-grid-object)
 
 ## Inline Editors
-`Angular-Slickgrid` ships with a few default inline editors (checkbox, dateEditor, float, integer, text, longText). You can see the full list [here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors). 
+`Angular-Slickgrid` ships with a few default inline editors (checkbox, dateEditor, float, integer, text, longText, slider). You can see the full list [here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors). 
 
 **Note:** For the Float Editor, you can provide decimal places with your column definition else it will be 0 decimal places by default (e.g. `editor: { params: { decimalPlaces: 2 }}`)
 
