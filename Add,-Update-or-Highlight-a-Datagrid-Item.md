@@ -22,25 +22,20 @@ Please note that you need to provide the `id` by yourself and remember that it h
 
 ##### Component
 ```javascript
-import { Component, OnInit, Injectable } from '@angular/core';
-import { GridExtraService } from 'angular-slickgrid';
+import { Component, OnInit} from '@angular/core';
+import { AngularGridInstance } from 'angular-slickgrid';
 
-@Injectable()
 export class GridBasicComponent implements OnInit {
   columnDefinitions: Column[];
   gridOptions: GridOption;
   dataset: any[];
 
-  constructor(){}
-
   ngOnInit(): void {
     this.columnDefinitions = [];
   }
 
-  angularGridReady(angularGrid: any) {
+  angularGridReady(angularGrid: AngularGridInstance) {
     this.angularGrid = angularGrid;
-    this.gridObj = angularGrid.slickGrid;
-    this.dataViewObj = angularGrid.dataView;
   }
 
   addNewItem() {
@@ -60,7 +55,7 @@ Updating an item is very similar to adding an item. It does not require you to k
 ### Component
 ```javascript
 import { Component, OnInit, Injectable } from '@angular/core';
-import { GridExtraService } from 'angular-slickgrid';
+import { AngularGridInstance } from 'angular-slickgrid';
 
 @Injectable()
 export class GridBasicComponent implements OnInit {
@@ -68,7 +63,9 @@ export class GridBasicComponent implements OnInit {
   gridOptions: GridOption;
   dataset: any[];
 
-  constructor(private gridExtraService: GridExtraService){}
+  angularGridReady(angularGrid: AngularGridInstance) {
+    this.angularGrid = angularGrid;
+  }
 
   ngOnInit(): void {
     this.columnDefinitions = [];
@@ -86,7 +83,7 @@ Take a look at all the available [SASS variables](https://github.com/ghiscoding/
 ### Component
 ```javascript
 import { Component, OnInit, Injectable } from '@angular/core';
-import { GridExtraService } from 'angular-slickgrid';
+import { AngularGridInstance } from 'angular-slickgrid';
 
 @Injectable()
 export class GridBasicComponent implements OnInit {
@@ -94,7 +91,9 @@ export class GridBasicComponent implements OnInit {
   gridOptions: GridOption;
   dataset: any[];
 
-  constructor(private gridExtraService: GridExtraService){}
+  angularGridReady(angularGrid: AngularGridInstance) {
+    this.angularGrid = angularGrid;
+  }
 
   ngOnInit(): void {
     this.columnDefinitions = [];
