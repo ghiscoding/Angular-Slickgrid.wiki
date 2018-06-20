@@ -29,6 +29,17 @@ Hook yourself to the Changed event of the bindable grid object.
 
 ```javascript
 export class GridEditorComponent {
+  angularGridReady(angularGrid: any) {
+    this.angularGrid = angularGrid;
+
+    // the Angular Grid Instance exposes both Slick Grid & DataView objects
+    this.gridObj = angularGrid.slickGrid;
+    this.dataViewObj = angularGrid.dataView;
+
+    // it also exposes all the Services
+    // this.angularGrid.resizerService.resizeGrid(10);
+  }
+
   onCellChanged(e, args) {
     this.updatedObject = args.item;
     this.angularGrid.resizerService.resizeGrid(10);
