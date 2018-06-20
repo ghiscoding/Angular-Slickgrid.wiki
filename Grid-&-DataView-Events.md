@@ -13,11 +13,14 @@ SlickGrid has a nice amount of [Grid Events](https://github.com/6pac/SlickGrid/w
 All the Slick Grid events (and DataView) are exposed through Event Dispatch and are available as `(sgOnX)`and that's it, for example
 ##### View
 ```html
-<angular-slickgrid gridId="grid2"
+<angular-slickgrid 
+     gridId="grid2"
+     [columnDefinitions]="columnDefinitions" 
+     [gridOptions]="gridOptions" 
+     [dataset]="dataset"
      (onAngularGridCreated)="angularGridReady($event)"
      (sgOnCellChange)="onCellChanged($event.detail.eventData, $event.detail.args)"
-     (sgOnClick)="onCellClicked($event.detail.eventData, $event.detail.args)"
-     [columnDefinitions]="columnDefinitions" [gridOptions]="gridOptions" [dataset]="dataset">
+     (sgOnClick)="onCellClicked($event.detail.eventData, $event.detail.args)">
 </angular-slickgrid>
 ```
 
