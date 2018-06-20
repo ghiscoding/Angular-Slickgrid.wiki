@@ -44,6 +44,10 @@ export class GridEditorComponent {
     this.updatedObject = args.item;
     this.angularGrid.resizerService.resizeGrid(10);
   }
+
+  onCellClicked(e, args) {
+    // do something
+  }
 }
 ```
 
