@@ -50,7 +50,7 @@ As you can see, you mainly need to define which service to use (GridODataService
 ##### Code
 ```javascript
 import { Component, Injectable, OnInit } from '@angular/core';
-import { Column, GridOption } from 'angular-slickgrid';
+import { Column, GridOption, GridOdataService } from 'angular-slickgrid';
 
 @Injectable()
 export class MyComponent implements OnInit {
