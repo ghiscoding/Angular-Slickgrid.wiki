@@ -38,28 +38,6 @@ backendServiceApi: {
 ```
 As you can see, you mainly need to define which service to use (GridODataService or GraphQLService) and finally add the `process` and `postProcess` callback. 
 
-#### App Module
-Modify your `app.module.ts` to include the `GridOdataService`
-```javascript
-import { AngularSlickgridModule, GridOdataService } from 'angular-slickgrid';
-// ...
-
-@NgModule({
-  declarations: [
-    AppComponent,
-    // ...
-  ],
-  imports: [
-    AppRoutingRoutingModule,
-    // ...
-    AngularSlickgridModule
-  ],
-  providers: [GridOdataService],
-  bootstrap: [AppComponent]
-})
-export class AppModule { }
-```
-
 #### Grid Definition & call of `backendServiceApi`
 ##### Notes
 - Pagination is optional and if not defined, it will use what is set in the  [Angular-Slickgrid - Global Options](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/global-grid-options.ts)
@@ -72,10 +50,9 @@ export class AppModule { }
 ##### Code
 ```javascript
 import { Component, Injectable, OnInit } from '@angular/core';
-import { Column, GridOdataService, GridOption } from 'angular-slickgrid';
+import { Column, GridOption } from 'angular-slickgrid';
 
 @Injectable()
-
 export class MyComponent implements OnInit {
   columnDefinitions: Column[];
   gridOptions: GridOption;
@@ -89,7 +66,6 @@ export class MyComponent implements OnInit {
     ];
 
     this.gridOptions = {
-      service: new GridOdataService(),
       enableFiltering: true,
       enablePagination: true,
       pagination: {
@@ -98,6 +74,7 @@ export class MyComponent implements OnInit {
         totalItems: 0
       },
       backendServiceApi: {
+        service: new GridOdataService(),
         // define all the on Event callbacks
         options: {
           caseType: CaseType.pascalCase,
