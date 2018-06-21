@@ -22,9 +22,6 @@ Presets can be used to preset a grid with certain `Columns` / `Filters` / `Sorte
 #### Combining the two together
 So basically, the idea is to save the `Grid State` in Local Storage (or DB) before the grid gets destroyed and once we come back to that same page we can preset the grid with the exact same state as it was before leaving the page (just like if we were doing a forward/back button with browser history).
 
-**Note**
-It currently does not hold the `columns` (order position with show/hide flags), but there are a plan to also add them in the future. If you wish to help and/or contribute, please reach out by opening a new issue. 
-
 ## Grid State
 You can get the `Grid State` at any point in time. However if you wish to save the grid state before leaving the page and store that in Local Storage, then the best way is to use the `onBeforeGridDestroy` Event Emitter.
 
@@ -42,14 +39,13 @@ You can get the `Grid State` at any point in time. However if you wish to save t
 
 ##### Component
 ```javascript
-import { GridState, GridStateService } from 'angular-slickgrid';
+import { GridState } from 'angular-slickgrid';
 
 @Component({
   templateUrl: './grid-demo.component.html'
 })
-@Injectable()
 export class GridDemoComponent {
-  constructor() { }
+  angularGrid: AureliaGridInstance;
 
   angularGridReady(angularGrid: any) {
     this.angularGrid = angularGrid;
@@ -64,19 +60,24 @@ export class GridDemoComponent {
 ```
 
 ### Using Grid Presets & Filter SearchTerm(s)
-What happens when we use the grid `presets` and a [Filter Default SearchTerm](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#default-search-terms)? In this case, the `presets` will win over filter searchTerm(s). The cascading order of priorities is the following
+What happens when we use the grid `presets` and a [Filter Default SearchTerms](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#default-search-terms)? In this case, the `presets` will win over filter `searchTerms`. The cascading order of priorities is the following
 1. Do we have any `presets`? Yes use them, else go to step 2
-2. Do we have any `Filter searchTerm(s)`? Yes use them, else go to step 3
-3. No `presets` and no `searchTerm(s)`, load grid with default grid & column definitions
+2. Do we have any Filter `searchTerms`? Yes use them, else go to step 3
+3. No `presets` and no `searchTerms`, load grid with default grid & column definitions
 
 ## Grid Presets
 ### Structure
 The current structure of a Grid Presets is the following
 ```javascript
+export interface CurrentColumn {
+  columnId: string;
+  cssClass?: string;
+  headerCssClass?: string;
+  width?: number;
+}
 export interface CurrentFilter {
   columnId: string;
   operator?: OperatorType | OperatorString;
-  searchTerm?: SearchTerm;
   searchTerms?: SearchTerm[];
 }
 export interface CurrentSorter {
@@ -84,8 +85,9 @@ export interface CurrentSorter {
   direction: SortDirection | SortDirectionString;
 }
 export interface GridState {
-  filters?: CurrentFilter[];
-  sorters?: CurrentSorter[];
+  columns?: CurrentColumn[] | null;
+  filters?: CurrentFilter[] | null;
+  sorters?: CurrentSorter[] | null;
   pagination?: {
     pageNumber: number;
     pageSize: number;
@@ -97,14 +99,13 @@ export interface GridState {
 For example, we can set `presets` on a grid like so:
 **Component**
 ```javascript
-import { GridState} from 'angular-slickgrid';
+import { GridState } from 'angular-slickgrid';
 
 @Component({
   templateUrl: './grid-demo.component.html'
 })
-@Injectable()
 export class GridDemoComponent {
-  constructor() { }
+  angularGrid: AureliaGridInstance;
 
   ngOnInit(): void {
     this.columnDefinitions = [
@@ -118,9 +119,15 @@ export class GridDemoComponent {
 
       // use columnDef searchTerms OR use presets as shown below
       presets: {
+        // the column position in the array is very important and represent
+        // the position that will show in the grid
+        columns: [
+          { columnId: 'duration', width: 88, headerCssClass: 'customHeaderClass' },
+          { columnId: 'complete', width: 57 }
+        ],
         filters: [
           { columnId: 'duration', searchTerms: [2, 22, 44] },
-          { columnId: 'complete', searchTerm: '>5' }
+          { columnId: 'complete', searchTerms: ['>5'] }
         ],
         sorters: [
           { columnId: 'duration', direction: 'DESC' },
@@ -175,12 +182,13 @@ export class ExampleComponent implements OnInit {
 ```
 ##### Component
 ```javascript
-import { GridStateChange} from 'angular-slickgrid';
+import { AureliaGridInstance, GridStateChange } from 'angular-slickgrid';
 
 export class ExampleComponent implements OnInit, OnDestroy {
+  angularGrid: AureliaGridInstance;
   gridStateSub: Subscription;
 
-  angularGridReady(angularGrid: any) {
+  angularGridReady(angularGrid: AureliaGridInstance) {
     this.angularGrid = angularGrid;
     this.gridStateSub = this.angularGrid.gridStateService.onGridStateChanged.subscribe((data: GridStateChange) => console.log(data));
   }
