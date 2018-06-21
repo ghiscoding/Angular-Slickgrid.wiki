@@ -1,8 +1,8 @@
 ##### updated doc to `1.x` version
 
-In some cases you might want a feature that is not yet available in `Angular-Slickgrid` but exists in the original `SlickGrid`, what should you do? Fear not, we got you covered. `Angular-Slickgrid` exposes the `SlickGrid` and `DataView` objects through Event Emitters, these objects are created when Angular-Slickgrid initialize the grid (with `ngAfterViewInit`). 
+In some cases you might want a feature that is not yet available in `Angular-Slickgrid` but exists in the original `SlickGrid`, what should you do? Fear not, we got you covered. `Angular-Slickgrid` exposes the SlickGrid `Grid` and `DataView` objects through Event Emitters, these objects are created when Angular-Slickgrid initialize the grid (with `ngAfterViewInit`). The ones we want to use for our usage would be `onGridCreated` and `onDataviewCreated`, depending on which object you want to obtain. 
 
-The ones we want to use for our usage would be `onGridCreated` and `onDataviewCreated`, depending on which object you want to obtain. 
+**The new preferred way is now to use the `AngularGridInstance`**
 
 ### Event Emitter
 Angular-Slickgrid have the following Event Emitters that you can hook to
@@ -16,7 +16,7 @@ Angular-Slickgrid have the following Event Emitters that you can hook to
 The ones we want to use for our usage would be `onGridCreated` and `onDataviewCreated`, depending on which object you want to obtain. 
 
 ### Grid & DataView objects through `onAngularGridCreated`
-Since version `1.x`, we can now access the Slick Grid & DataView object directly from the `AngularGridInstance` through the `(onAngularGridCreated)` Event Emitter, for example:
+Since version `1.x`, we can now access the Slick `Grid` & `DataView` objects directly from the `AngularGridInstance` through the `(onAngularGridCreated)` Event Emitter, for example:
 
 ##### View
 ```html
@@ -51,7 +51,7 @@ export class MyApp {
   dataViewObj: any;
 
 
-  angularGridReady(angularGrid: any) {
+  angularGridReady(angularGrid: AngularGridInstance) {
     this.angularGrid = angularGrid;
     this.gridObj = angularGrid.slickGrid;
     this.dataViewObj = angularGrid.dataView;
