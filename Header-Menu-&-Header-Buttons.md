@@ -64,8 +64,8 @@ For more info on all the available properties of the custom commands, you can re
 You can change any of the default command icon(s) by changing the `icon[X-command]`, for example, see below for the defaults.
 ```javascript
 this.gridOptions = {
-   enableGridMenu: true,
-   gridMenu: {
+   enableHeaderMenu: true,
+   headerMenu: {
      iconColumnHideCommand: 'fa fa-times'
      iconSortAscCommand: 'fa fa-sort-asc'
      iconSortDescCommand: 'fa fa-sort-desc',
