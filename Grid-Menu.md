@@ -1,6 +1,6 @@
 ##### updated doc to `1.x` version
 
-The `Grid Menu` (also known as the `Hamburger Menu`) is now part of `Angular-Slickgrid` and is enabled by default (it requires `Slickgrid` version `2.3.10+`). 
+The `Grid Menu` (also known as the `Hamburger Menu`) is now part of `Angular-Slickgrid` and is enabled by default). 
 
 ## How to use it? 
 #### It's Enabled by default
