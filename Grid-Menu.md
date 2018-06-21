@@ -16,8 +16,11 @@ The Grid Menu comes, by default, with a `Column Picker`. This brings an easy way
 ### Custom Commands
 The Grid Menu also comes, by default, with a list of custom commands
 - Clear all Filters (you can hide it with `hideClearAllFiltersCommand: true`)
+- Clear all Sorting (you can hide it with `hideClearAllSortingCommand: true`)
 - Toggle the Filter Row (you can hide it with `hideToggleFilterCommand: true`)
-- _Export to CSV_ (**not yet... but soon**)
+- _Export to CSV_ (you can hide it with `hideExportCsvCommand: true`)
+- _Export to Text Delimited (you can hide it with `hideExportTextDelimitedCommand: true`)
+- _Refresh Dataset_, only shown when using Backend Service API (you can hide it with `hideRefreshDatasetCommand: true`)
 
 This section is called Custom Commands because you can also customize this section with your own commands. To do that, you need to fill in 2 properties (an array of `customItems` and define `onGridMenuCommand` callback) in your Grid Options. For example, `Angular-Slickgrid` is configured by default with these settings (you can overwrite any one of them): 
 ```javascript
