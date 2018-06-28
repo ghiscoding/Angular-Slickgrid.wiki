@@ -16,11 +16,11 @@ In the case that you want to change the number of rows used to display each Colu
 For example, let say your grid as the `gridId` of `mygrid`, with the following code
 ```html
 <angular-slickgrid
-            gridId="mygrid"
-            [columnDefinitions]="columnDefinitions"
-            [gridOptions]="gridOptions"
-            [dataset]="dataset">
-        </angular-slickgrid>
+    gridId="mygrid"
+    [columnDefinitions]="columnDefinitions"
+    [gridOptions]="gridOptions"
+    [dataset]="dataset">
+</angular-slickgrid>
 ```
 
 You have to copy the id `mygrid` into the SASS code shown below (replace `mygrid` to your need). You also need to adjust the height in pixels, for 3 rows `52px` seems to be a good number to use.
