@@ -13,6 +13,11 @@ The goal is of course to be able to run SlickGrid within Angular 4+ but also to 
 ### NPM Package
 [Aurelia-Slickgrid on NPM](https://www.npmjs.com/package/angular-slickgrid)
 
+### Bootstrap support
+The creation of `Angular-Slickgrid` started with `Bootstrap 3` support and `Bootstrap 4` is now supported as well since version `1.2.0`
+- [Bootstrap 3 demo](https://ghiscoding.github.io/Angular-Slickgrid)
+- [Bootstrap 4 demo](https://ghiscoding.github.io/angular-slickgrid-bs4-demo)
+
 ## Main features
 You can see some screenshots below and the instructions down below.
 
