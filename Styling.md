@@ -23,3 +23,8 @@ $selected-hover-color: lightgreen;
 /* make sure to add the @import the SlickGrid Bootstrap Theme AFTER the variables changes */
 @import '../node_modules/angular-slickgrid/styles/sass/slickgrid-theme-bootstrap.scss';
 ```
+
+### Bootstrap support
+The creation of `Angular-Slickgrid` started with `Bootstrap 3` support and `Bootstrap 4` is now supported as well since version `1.2.0`
+- [Bootstrap 3 demo](https://ghiscoding.github.io/Angular-Slickgrid)
+- [Bootstrap 4 demo](https://ghiscoding.github.io/angular-slickgrid-bs4-demo)
