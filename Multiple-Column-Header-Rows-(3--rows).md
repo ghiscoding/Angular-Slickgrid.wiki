@@ -35,7 +35,7 @@ You have to copy the id `mygrid` into the SASS code shown below (replace `mygrid
 }
 
 ```
-Also note that if you use a stylesheet attached to your component, you might need to use the `ViewEncapsulation.None`, like this:
+Also note that if you use a stylesheet attached to your component (or inline), you might need to change the `encapsulation` to use the `ViewEncapsulation.None`, like this:
 ```javascript
 @Component({
   selector: 'demo',
