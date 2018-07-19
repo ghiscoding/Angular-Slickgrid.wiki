@@ -30,6 +30,10 @@ You have to copy the id `mygrid` into the SASS code shown below (replace `mygrid
     .slickgrid-container .slick-header-columns {
         .slick-header-column {
             height: 52px;
+
+            .slick-sort-indicator {
+                top: 40px;
+            }
         }
     }
 }
