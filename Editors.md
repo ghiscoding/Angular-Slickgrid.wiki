@@ -6,7 +6,7 @@
   - [Custom Editor](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-inline-editor)
 - [onClick Editor (icon click)](/ghiscoding/Angular-Slickgrid/wiki/Editors#onclick-editor-icon-click)
 - [Event through Slick Grid object](/ghiscoding/Angular-Slickgrid/wiki/Editors#event-through-slick-grid-object)
-- Select Editor
+- [Select Editors](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Editors#select-editors)
   - [Collection Label Prefix/Suffix](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-label-prefixsuffix)
   - [Collection Label Render HTML](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-label-render-html)
 
