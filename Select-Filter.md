@@ -198,7 +198,44 @@ this.columnDefinitions = [
    }
 ];
 ```
-### Render HTML (collection label)
+
+### Collection Label Prefix/Suffix
+You can use `labelPrefix` and/or `labelSuffix` which will concatenate the multiple properties together (`labelPrefix` + `label` + `labelSuffix`) which will used by each Select Filter option label.
+
+For example
+```javascript
+// prepare a multiple-select array to filter with
+// add a suffix to display "x days"
+const multiSelectFilterArray = [];
+for (let i = 0; i < NB_ITEMS; i++) {
+  multiSelectFilterArray.push({ value: i, label: i, labelSuffix: ' days' });
+}
+
+this.columnDefinitions = [
+    { 
+      id: 'duration', name: 'Duration (days)', field: 'duration', 
+      filterable: true,
+      filter: {
+        collection: multiSelectFilterArray,
+        collectionSortBy: {
+          property: 'value',
+          sortDesc: true,
+          fieldType: FieldType.number
+        },
+        model: Filters.multipleSelect,
+        searchTerms: [1, 33, 50], // default selection
+
+        // we could add certain option(s) to the "multiple-select" plugin
+        filterOptions: {
+          maxHeight: 250,
+          width: 175
+        }
+      }
+    }
+];
+```
+
+### Collection Label Render HTML
 By default HTML is not rendered and the `label` will simply show HTML as text. But in some cases you might want to render it, you can do so by enabling the `enableRenderHtml` flag. 
 
 **NOTE:** this is currently only used by the Filters that have a `collection` which are the `MultipleSelect` & `SingleSelect` Filters.
