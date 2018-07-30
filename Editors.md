@@ -70,7 +70,7 @@ this.columnDefinitions = [
 ];
 ```
 
-### Collection Label Prefix/Suffix
+#### Collection Label Prefix/Suffix
 You can use `labelPrefix` and/or `labelSuffix` which will concatenate the multiple properties together (`labelPrefix` + `label` + `labelSuffix`) which will used by each Select Filter option label.
 
 For example
@@ -104,7 +104,7 @@ this.columnDefinitions = [
 ];
 ```
 
-### Collection Label Render HTML
+#### Collection Label Render HTML
 By default HTML is not rendered and the `label` will simply show HTML as text. But in some cases you might want to render it, you can do so by enabling the `enableRenderHtml` flag. 
 
 **NOTE:** this is currently only used by the Filters that have a `collection` which are the `MultipleSelect` & `SingleSelect` Filters.
