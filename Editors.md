@@ -6,6 +6,9 @@
   - [Custom Editor](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-inline-editor)
 - [onClick Editor (icon click)](/ghiscoding/Angular-Slickgrid/wiki/Editors#onclick-editor-icon-click)
 - [Event through Slick Grid object](/ghiscoding/Angular-Slickgrid/wiki/Editors#event-through-slick-grid-object)
+- Select Editor
+  - [Collection Label Prefix/Suffix](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-label-prefixsuffix)
+  - [Collection Label Render HTML](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-label-render-html)
 
 ## Inline Editors
 `Angular-Slickgrid` ships with a few default inline editors (checkbox, dateEditor, float, integer, text, longText, slider). You can see the full list [here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors). 
@@ -65,6 +68,73 @@ this.columnDefinitions = [
     }
   }
 ];
+```
+
+### Collection Label Prefix/Suffix
+You can use `labelPrefix` and/or `labelSuffix` which will concatenate the multiple properties together (`labelPrefix` + `label` + `labelSuffix`) which will used by each Select Filter option label.
+
+For example
+```javascript
+// prepare a multiple-select array to filter with
+// add a suffix to display "x days"
+const multiSelectFilterArray = [];
+for (let i = 0; i < NB_ITEMS; i++) {
+  multiSelectFilterArray.push({ value: i, label: i, labelSuffix: ' days' });
+}
+
+this.columnDefinitions = [
+    { 
+      id: 'duration', name: 'Duration (days)', field: 'duration', 
+      editor: {
+        collection: multiSelectFilterArray,
+        collectionSortBy: {
+          property: 'value',
+          sortDesc: true,
+          fieldType: FieldType.number
+        },
+        model: Editors.multipleSelect,
+
+        // we could add certain option(s) to the "multiple-select" plugin
+        filterOptions: {
+          maxHeight: 250,
+          width: 175
+        }
+      }
+    }
+];
+```
+
+### Collection Label Render HTML
+By default HTML is not rendered and the `label` will simply show HTML as text. But in some cases you might want to render it, you can do so by enabling the `enableRenderHtml` flag. 
+
+**NOTE:** this is currently only used by the Filters that have a `collection` which are the `MultipleSelect` & `SingleSelect` Filters.
+
+```javascript
+this.columnDefinitions = [
+  { 
+    id: 'effort-driven', name: 'Effort Driven', field: 'effortDriven',
+    formatter: Formatters.checkmark,
+    type: FieldType.boolean,
+    editor: {
+      // display checkmark icon when True
+      enableRenderHtml: true,
+      collection: [{ value: '', label: '' }, { value: true, label: 'True', labelPrefix: `<i class="fa fa-check"></i> ` }, { value: false, label: 'False' }],
+      model: Editors.singleSelect
+    }
+  }
+];
+```
+
+#### Default Sanitize-Html Options
+If you find that the HTML that you passed is being sanitized and you wish to change it, then you can change the default `sanitizeHtmlOptions` property defined in the Global Grid Options, for more info on how to change these global options, see the [Wiki - Global Grid Options](/ghiscoding/Angular-Slickgrid/wiki/Global-Options). The current defaults are:
+
+```javascript
+sanitizeHtmlOptions: {
+    allowedTags: [ 'h3', 'h4', 'h5', 'h6', 'blockquote', 'p', 'a', 'ul', 'ol',
+    'nl', 'li', 'b', 'i', 'strong', 'em', 'strike', 'code', 'hr', 'br', 'div',
+    'table', 'thead', 'caption', 'tbody', 'tr', 'th', 'td', 'pre', 'iframe', 'span' ],
+    allowedAttributes: { '*': ['*'] }
+},
 ```
 
 ### Perform an action after inline edit
