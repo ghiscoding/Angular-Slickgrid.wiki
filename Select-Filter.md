@@ -197,6 +197,39 @@ this.columnDefinitions = [
    }
 ];
 ```
+### Render HTML (collection label)
+By default HTML is not rendered and the `label` will simply show HTML as text. But in some cases you might want to render it, you can do so by enabling the `enableRenderHtml` flag. 
+
+**NOTE:** this is currently only used by the Filters that have a `collection` which are the `MultipleSelect` & `SingleSelect` Filters.
+
+```javascript
+this.columnDefinitions = [
+  { 
+    id: 'effort-driven', name: 'Effort Driven', field: 'effortDriven',
+    formatter: Formatters.checkmark,
+    type: FieldType.boolean,
+    filterable: true,
+    filter: {
+      // display checkmark icon when True
+      enableRenderHtml: true,
+      collection: [{ value: '', label: '' }, { value: true, label: 'True', labelPrefix: `<i class="fa fa-check"></i> ` }, { value: false, label: 'False' }],
+      model: Filters.singleSelect
+    }
+  }
+];
+```
+
+#### Default Sanitize-Html Options
+If you find that the HTML that you passed is being sanitized and you wish to change it, then you can change the default `sanitizeHtmlOptions` property defined in the Global Grid Options, for more info on how to change these global options, see the [Wiki - Global Grid Options](/ghiscoding/Angular-Slickgrid/wiki/Global-Options). The current defaults are:
+
+```javascript
+sanitizeHtmlOptions: {
+    allowedTags: [ 'h3', 'h4', 'h5', 'h6', 'blockquote', 'p', 'a', 'ul', 'ol',
+    'nl', 'li', 'b', 'i', 'strong', 'em', 'strike', 'code', 'hr', 'br', 'div',
+    'table', 'thead', 'caption', 'tbody', 'tr', 'th', 'td', 'pre', 'iframe', 'span' ],
+    allowedAttributes: { '*': ['*'] }
+},
+```
 
 #### UI Sample
 ##### Filters.multipleSelect
