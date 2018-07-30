@@ -9,6 +9,7 @@
 - [Custom Structure](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#custom-structure-keylabel-pair)
 - [Custom Structure with Translation](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#custom-structure-with-translation)
 - [Collection filterBy/sortBy](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-filterbysortby)
+- [Collection Label Prefix/Suffix](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-label-prefixsuffix)
 - [Render HTML (collection label)](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#render-html-collection-label)
 - [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#ui-sample-1)
 
