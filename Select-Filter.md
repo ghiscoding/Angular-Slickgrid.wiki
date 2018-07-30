@@ -142,6 +142,9 @@ this.columnDefinitions = [
 ];
 ```
 
+#### LabelPrefix / LabelSuffix
+`labelPrefix` and `labelSuffix` were recently added, they are also supported by the `customStructure` and can also be overridden.
+
 ### Custom Structure with Translation
 What if you want to use `customStructure` and translate the labels? Simply pass the flag `enableTranslateLabel: true`
 
