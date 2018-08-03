@@ -7,6 +7,8 @@ Default compiled `css` (if you use the plain Bootstrap Theme CSS, you could simp
 "styles": [
     "../node_modules/bootstrap/dist/css/bootstrap.css",
     "../node_modules/font-awesome/css/font-awesome.css",
+    "../node_modules/flatpickr/dist/flatpickr.css",
+    "../node_modules/angular-slickgrid/lib/multiple-select/multiple-select.css",
     "styles.css",
     "../node_modules/angular-slickgrid/styles/css/slickgrid-theme-bootstrap.css"
 ],
