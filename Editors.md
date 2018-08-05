@@ -137,7 +137,7 @@ sanitizeHtmlOptions: {
 },
 ```
 
-### Perform an action after inline edit
+## Perform an action after inline edit
 #### Recommended way
 What is ideal is to bind to a SlickGrid Event, for that you can take a look at this [Wiki - On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
 
