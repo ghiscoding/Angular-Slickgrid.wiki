@@ -9,7 +9,6 @@
 - [Select Editors](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Editors#select-editors)
   - [Collection Label Prefix/Suffix](/ghiscoding/Angular-Slickgrid/wiki/Editors#collection-label-prefixsuffix)
   - [Collection Label Render HTML](/ghiscoding/Angular-Slickgrid/wiki/Editors#collection-label-render-html)
-- [Custom Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-inline-editor-1)
 
 ## Inline Editors
 `Angular-Slickgrid` ships with a few default inline editors (checkbox, dateEditor, float, integer, text, longText, slider). You can see the full list [here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors). 
@@ -148,6 +147,27 @@ You could also, perform an action after the item changed event with `onCellChang
 ### Custom Inline Editor
 To create a Custom Editor, you need to create a `class` that will extend the [`Editors` interface](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/editor.interface.ts) and then use it in your grid with `editor: myCustomEditor` and that should be it. 
 
+Once you are done with the class, just reference it's class name as the `editor`, for example:
+
+##### Class implementing Editor
+```javascript
+export class IntegerEditor implements Editor {
+  constructor(private args: any) {
+    this.init();
+  }
+
+  init(): void {}
+  destroy() {}
+  focus() {}
+  loadValue(item: any) {}
+  serializeValue() {}
+  applyValue(item: any, state: any) {}
+  isValueChanged() {}
+  validate() {}
+}
+```
+
+##### Use it in your Column Definition
 For Custom Editor class example, take a look at [custom-inputEditor.ts](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/custom-inputEditor.ts)
 
 ```javascript
@@ -229,43 +249,4 @@ You can also use the Slick Grid events as shown below
       }
     }
   }
-```
-
-## Custom Inline Editor
-To create a Custom Editor, you need to create a `class` that will extend the [`Editors` interface](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/editor.interface.ts) and then use it in your grid with `editor: myCustomEditor` and that should be it. 
-
-Once you are done with the class, just reference it's class name as the `editor`, for example:
-
-##### Class implementing Editor
-```javascript
-export class IntegerEditor implements Editor {
-  constructor(private args: any) {
-    this.init();
-  }
-
-  init(): void {}
-  destroy() {}
-  focus() {}
-  loadValue(item: any) {}
-  serializeValue() {}
-  applyValue(item: any, state: any) {}
-  isValueChanged() {}
-  validate() {}
-}
-```
-
-##### Use it in your Column Definition
-For Custom Editor class example, take a look at [custom-inputEditor.ts](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/custom-inputEditor.ts)
-
-```javascript
-this.columnDefinitions = [
-  {
-    id: 'title2', name: 'Title, Custom Editor', field: 'title',
-    type: FieldType.string,
-    editor: {
-      model: Editors.custom,        // use the "custom" type
-      customEditor: CustomInputEditor // reference your custom editor class
-    },
-  }
-];
 ```
