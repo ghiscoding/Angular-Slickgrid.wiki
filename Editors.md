@@ -8,7 +8,7 @@
 - [Event through Slick Grid object](/ghiscoding/Angular-Slickgrid/wiki/Editors#event-through-slick-grid-object)
 - [Select Editors](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Editors#select-editors)
   - [Collection Label Prefix/Suffix](/ghiscoding/Angular-Slickgrid/wiki/Editors#collection-label-prefixsuffix)
-  - [Collection Label Render HTML](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-label-render-html)
+  - [Collection Label Render HTML](/ghiscoding/Angular-Slickgrid/wiki/Editors#collection-label-render-html)
 
 ## Inline Editors
 `Angular-Slickgrid` ships with a few default inline editors (checkbox, dateEditor, float, integer, text, longText, slider). You can see the full list [here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors). 
@@ -44,7 +44,7 @@ this.columnDefinitions = [
 ];
 ```
 
-### Select Editors
+## Select Editors
 The library ships with two select editors: [singleSelectEditor](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/editors/singleSelectEditor.ts) and the [multipleSelectEditor](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/editors/multipleSelectEditor.ts). Both support the [multiple-select](/ghiscoding/Angular-Slickgrid/tree/master/src/assets/lib/multiple-select) library, but fallback to the bootstrap form-control style if you decide to exclude this library from your build. These editors will work with a list of foreign key values (custom structure not supported) and can be displayed properly with the [collectionFormatter](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/formatters/collectionFormatter.ts). [example 3](https://ghiscoding.github.io/Angular-Slickgrid/#/editor) has all the details for you to get started with these editors.
 
 Here's an example with a `collection`, `collectionFilterBy` and `collectionSortBy`
@@ -70,7 +70,7 @@ this.columnDefinitions = [
 ];
 ```
 
-#### Collection Label Prefix/Suffix
+### Collection Label Prefix/Suffix
 You can use `labelPrefix` and/or `labelSuffix` which will concatenate the multiple properties together (`labelPrefix` + `label` + `labelSuffix`) which will used by each Select Filter option label.
 
 For example
@@ -104,7 +104,7 @@ this.columnDefinitions = [
 ];
 ```
 
-#### Collection Label Render HTML
+### Collection Label Render HTML
 By default HTML is not rendered and the `label` will simply show HTML as text. But in some cases you might want to render it, you can do so by enabling the `enableRenderHtml` flag. 
 
 **NOTE:** this is currently only used by the Filters that have a `collection` which are the `MultipleSelect` & `SingleSelect` Filters.
