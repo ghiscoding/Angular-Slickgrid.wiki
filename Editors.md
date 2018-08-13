@@ -70,6 +70,56 @@ this.columnDefinitions = [
 ];
 ```
 
+### Collection Async Load
+You can also load the collection asynchronously, but for that you will have to use the `collectionAsync` property, which expect an Observable (`HttpClient`) to be passed.
+
+#### Load the collection through an Http call
+
+```javascript
+this.columnDefinitions = [
+    {
+    id: 'prerequisites', name: 'Prerequisites', field: 'prerequisites',
+    filterable: true,
+    editor: {
+      collectionAsync: this.http.get<{ value: string; label: string; }[]>('api/data/pre-requisites'),
+      model: Editors.multipleSelect,
+    }
+  }
+];
+```
+
+#### Modifying the collection afterward
+If you want to modify the `collection` afterward (can be `collection` or even `collectionAsync`), you can simply push or modify the `collection` directly. You just need to find in your Column Definition and Angular-Slickgrid will take care of the rest for you.
+
+For example
+```javascript
+  addItem() {
+    const lastRowIndex = this.dataset.length;
+    const newRows = this.mockData(1, lastRowIndex);
+
+    // wrap into a timer to simulate a backend async call
+    setTimeout(() => {
+      const requisiteColumnDef = this.columnDefinitions.find((column: Column) => column.id === 'prerequisites');
+      if (requisiteColumnDef) {
+        const collection = requisiteColumnDef.editor.collection;
+
+        if (Array.isArray(collection )) {
+          // add the new row to the grid
+          this.angularGrid.gridService.addItemToDatagrid(newRows[0]);
+
+          // then refresh the Filter "collection", we have 2 ways of doing it
+
+          // 1- Push to the Filter "collection"
+          collection.push({ value: lastRowIndex, label: lastRowIndex, prefix: 'Task' });
+
+          // or 2- replace the entire "collection"
+          // requisiteColumnDef.editor.collection = [...collection, ...[{ value: lastRowIndex, label: lastRowIndex }]];
+        }
+      }
+    }, 250);
+  }
+```
+
 ### Collection Label Prefix/Suffix
 You can use `labelPrefix` and/or `labelSuffix` which will concatenate the multiple properties together (`labelPrefix` + `label` + `labelSuffix`) which will used by each Select Filter option label. You can also use the property `separatorBetweenTextLabels` to define a separator between prefix, label & suffix.
 
