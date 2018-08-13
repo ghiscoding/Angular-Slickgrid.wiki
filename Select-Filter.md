@@ -148,6 +148,7 @@ this.columnDefinitions = [
 ### Custom Structure with Translation
 What if you want to use `customStructure` and translate the labels? Simply pass the flag `enableTranslateLabel: true`
 
+
 ```javascript 
 // define you columns, in this demo Effort Driven will use a Select Filter
 this.columnDefinitions = [      
@@ -204,39 +205,42 @@ this.columnDefinitions = [
 ```
 
 ### Collection Label Prefix/Suffix
-You can use `labelPrefix` and/or `labelSuffix` which will concatenate the multiple properties together (`labelPrefix` + `label` + `labelSuffix`) which will used by each Select Filter option label.
+You can use `labelPrefix` and/or `labelSuffix` which will concatenate the multiple properties together (`labelPrefix` + `label` + `labelSuffix`) which will used by each Select Filter option label. You can also use the property `separatorBetweenTextLabels` to define a separator between prefix, label & suffix.
 
-For example
+For example, say you have this collection
 ```javascript
-// prepare a multiple-select array to filter with
-// add a suffix to display "x days"
-const multiSelectFilterArray = [];
-for (let i = 0; i < NB_ITEMS; i++) {
-  multiSelectFilterArray.push({ value: i, label: i, labelSuffix: ' days' });
+[ { symbol: '$', currency: 'USD', country: 'USA' }, { symbol: '$', currency: 'CAD', country: 'Canada' }];
+```
+
+You can display all of these properties inside your dropdown labels, say you want to show (symbol with abbreviation and country name). Now you can.
+
+So you can create the  `multipleSelect` Filter with a `customStructure` by using the symbol as prefix, and country as suffix. That would make up something like this:
+- $ USD USA
+- $ CAD Canada
+
+with a `customStructure` defined as 
+```javascript
+filter: {
+      collectionAsync: this.http.get<{ option: string; value: string; }[]>(URL_SAMPLE_COLLECTION_DATA),
+      collectionFilterBy: {
+        property: 'value',
+        operator: OperatorType.notEqual,
+        value: 365
+      },
+      collectionSortBy: {
+        property: 'value',
+        sortDesc: true,
+        fieldType: FieldType.number
+      },
+      customStructure: {
+        value: 'currency',
+        label: 'currency',
+        labelPrefix: 'symbol',
+        labelSuffix: 'country',
+        addSpaceBetweenLabels: true
+      },
+      model: Filters.multipleSelect
 }
-
-this.columnDefinitions = [
-    { 
-      id: 'duration', name: 'Duration (days)', field: 'duration', 
-      filterable: true,
-      filter: {
-        collection: multiSelectFilterArray,
-        collectionSortBy: {
-          property: 'value',
-          sortDesc: true,
-          fieldType: FieldType.number
-        },
-        model: Filters.multipleSelect,
-        searchTerms: [1, 33, 50], // default selection
-
-        // we could add certain option(s) to the "multiple-select" plugin
-        filterOptions: {
-          maxHeight: 250,
-          width: 175
-        }
-      }
-    }
-];
 ```
 
 ### Collection Label Render HTML
@@ -261,16 +265,22 @@ this.columnDefinitions = [
 ];
 ```
 
-#### Default Sanitize-Html Options
-If you find that the HTML that you passed is being sanitized and you wish to change it, then you can change the default `sanitizeHtmlOptions` property defined in the Global Grid Options, for more info on how to change these global options, see the [Wiki - Global Grid Options](/ghiscoding/Angular-Slickgrid/wiki/Global-Options). The current defaults are:
+### Collection Async Load
+You can also load the collection asynchronously, but for that you will have to use the `collectionAsync` property, which expect an Observable (`HttpClient`) to be passed.
+
+#### Component
 
 ```javascript
-sanitizeHtmlOptions: {
-    allowedTags: [ 'h3', 'h4', 'h5', 'h6', 'blockquote', 'p', 'a', 'ul', 'ol',
-    'nl', 'li', 'b', 'i', 'strong', 'em', 'strike', 'code', 'hr', 'br', 'div',
-    'table', 'thead', 'caption', 'tbody', 'tr', 'th', 'td', 'pre', 'iframe', 'span' ],
-    allowedAttributes: { '*': ['*'] }
-},
+this.columnDefinitions = [
+    {
+    id: 'prerequisites', name: 'Prerequisites', field: 'prerequisites',
+    filterable: true,
+    filter: {
+      collectionAsync: this.http.get<{ value: string; label: string; }[]>('api/data/pre-requisites'),
+      model: Filters.multipleSelect,
+    }
+  }
+];
 ```
 
 #### UI Sample
