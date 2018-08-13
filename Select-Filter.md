@@ -209,7 +209,10 @@ You can use `labelPrefix` and/or `labelSuffix` which will concatenate the multip
 
 For example, say you have this collection
 ```javascript
-[ { symbol: '$', currency: 'USD', country: 'USA' }, { symbol: '$', currency: 'CAD', country: 'Canada' }];
+const currencies = [ 
+  { symbol: '$', currency: 'USD', country: 'USA' }, 
+  { symbol: '$', currency: 'CAD', country: 'Canada' }
+];
 ```
 
 You can display all of these properties inside your dropdown labels, say you want to show (symbol with abbreviation and country name). Now you can.
@@ -221,25 +224,15 @@ So you can create the  `multipleSelect` Filter with a `customStructure` by using
 with a `customStructure` defined as 
 ```javascript
 filter: {
-      collectionAsync: this.http.get<{ option: string; value: string; }[]>(URL_SAMPLE_COLLECTION_DATA),
-      collectionFilterBy: {
-        property: 'value',
-        operator: OperatorType.notEqual,
-        value: 365
-      },
-      collectionSortBy: {
-        property: 'value',
-        sortDesc: true,
-        fieldType: FieldType.number
-      },
-      customStructure: {
-        value: 'currency',
-        label: 'currency',
-        labelPrefix: 'symbol',
-        labelSuffix: 'country',
-        addSpaceBetweenLabels: true
-      },
-      model: Filters.multipleSelect
+  collection: this.currencies,
+  customStructure: {
+    value: 'currency',
+    label: 'currency',
+    labelPrefix: 'symbol',
+    labelSuffix: 'country',
+    separatorBetweenTextLabels: ' ' // add white space between each text
+  },
+  model: Filters.multipleSelect
 }
 ```
 
