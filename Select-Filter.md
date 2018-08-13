@@ -262,7 +262,7 @@ this.columnDefinitions = [
 ### Collection Async Load
 You can also load the collection asynchronously, but for that you will have to use the `collectionAsync` property, which expect an Observable (`HttpClient`) to be passed.
 
-#### Component
+#### Load the collection through an Http call
 
 ```javascript
 this.columnDefinitions = [
@@ -276,6 +276,47 @@ this.columnDefinitions = [
   }
 ];
 ```
+
+#### Modifying the collection afterward
+If you want to modify the `collection` afterward (can be `collection` or even `collectionAsync`), you will need to advise Angular-Slickgrid about the change via a `.next(newCollection)` call on a `Subject`. We need to do this because Filter(s) are shown at all time and we need to refresh them if the collection changes.
+
+For conveniences, we will use the `collectionAsync` property for that behavior (every Filter that support `collection` automatically have this `Subject` assigned as `collectionAsync`). So you will need to find the associated `column` which has the `collectionAsync` attached to it. 
+
+For example
+```javascript
+  addItem() {
+    const lastRowIndex = this.dataset.length;
+    const newRows = this.mockData(1, lastRowIndex);
+
+    // wrap into a timer to simulate a backend async call
+    setTimeout(() => {
+      const requisiteColumnDef = this.columnDefinitions.find((column: Column) => column.id === 'prerequisites');
+      if (requisiteColumnDef) {
+        const collectionFilterAsync = requisiteColumnDef.filter.collectionAsync;
+
+        if (Array.isArray(collectionFilterAsync)) {
+          // add the new row to the grid
+          this.angularGrid.gridService.addItemToDatagrid(newRows[0]);
+
+          // then refresh the Filter "collection", we have 2 ways of doing it
+
+          // 1- Push to the Filter "collection"
+          collection.push({ value: lastRowIndex, label: lastRowIndex, prefix: 'Task' });
+
+          // or 2- replace the entire "collection"
+          // requisiteColumnDef.filter.collection = [...collection, ...[{ value: lastRowIndex, label: lastRowIndex }]];
+
+          // finally we have a trigger the RxJS/Subject change with the new collection passed as argument
+          if (collectionFilterAsync instanceof Subject) {
+            collectionFilterAsync.next(collection);
+          }
+        }
+      }
+    }, 250);
+  }
+```
+
+**Note:** to my knowledge, Angular 4+ does not seem to support collection observers, unless someone knows how to do it without a `Subject` please reach out. 
 
 #### UI Sample
 ##### Filters.multipleSelect
