@@ -57,7 +57,6 @@ import { Column, GraphqlService, GridOption } from 'angular-slickgrid';
 export class MyComponent implements OnInit {
   columnDefinitions: Column[];
   gridOptions: GridOption;
-  dataset = [];
 
   constructor(private http: HttpClient) { }
 
@@ -100,6 +99,97 @@ export class MyComponent implements OnInit {
   getCustomerApiCall(graphqlQuery) {
     return this.http.get(`/api/getCustomers?${graphqlQuery}`).toPromise();
   }
+```
+
+#### Extra Query Arguments
+You can pass extra query arguments to the GraphQL query via the `extraQueryArguments` property defined in the `backendServiceApi.options`. For example let say you have a list of users and your GraphQL query accepts an optional `userId`, you can write it in code this way: 
+```javascript
+this.gridOptions = {
+      backendServiceApi: {
+        service: new GraphqlService(),
+
+        // add some options to the backend service to work
+        options: {
+          columnDefinitions: this.columnDefinitions,
+          datasetName: 'users',
+          paginationOptions: {
+            first: 25,
+            offset: 0
+          },
+          extraQueryArguments: [{
+            field: 'userId',
+            value: 567
+          }]
+        },
+
+        // define all the on Event callbacks
+        preProcess: () => this.displaySpinner(true),
+        process: (query) => this.getCustomerApiCall(query),
+        postProcess: (response) => this.displaySpinner(false)
+      }
+    };
+  }
+```
+The GraphQL query built with these options will be 
+```javascript
+// extraQueryArguments will change the userId with 
+{
+  users(first: 20, offset: 0, userId: 567) {
+    totalCount,
+    nodes {
+      id,
+      name,
+      company
+    }
+  }
+}
+```
+
+#### Changing/Updating Options Dynamically
+You might want to change certain options dynamically, for example passing new set of values to `extraQueryArguments`. For that you will have to first keep a reference to your `GraphqlService` instance and then you can call the `updateOptions` method. 
+
+##### Code Example
+```javascript
+export class MyComponent implements OnInit {
+  graphqlService: GraphqlService;
+  gridOptions: GridOption;
+  columnDefinitions: Column[];
+  gridOptions: GridOption;
+  
+  constructor() {
+    this.graphqlService = GraphqlService();
+  }
+
+  angularGridReady(angularGrid: AngularGridInstance) {
+    this.angularGrid = angularGrid;
+  }
+
+  ngOnInit(): void {
+    this.columnDefinitions = [
+      // ...
+    ];
+
+    this.gridOptions = {
+      backendServiceApi: {
+        service: this.graphqlService,
+        // ...
+      }
+    };
+  }
+}
+
+changeQueryArguments() {
+  // update any Backend Service Options you want
+  this.graphqlService.updateOptions({
+    extraQueryArguments: [{
+      field: 'userId',
+      value: 567
+    }]
+  });
+
+  // then make sure to refresh the dataset 
+  this.angularGrid.pluginService.refreshBackendDataset();
+}
 ```
 
 ## GraphQL Server Definition
