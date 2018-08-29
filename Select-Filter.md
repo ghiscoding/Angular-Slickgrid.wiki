@@ -12,17 +12,14 @@
 - [Collection filterBy/sortBy](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-filterbysortby)
 - [Collection Label Prefix/Suffix](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-label-prefixsuffix)
 - [Collection Label Render HTML](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-label-render-html)
+- [`multiple-select.js` Options](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#multiple-selectjs-options)
 - [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#ui-sample-1)
 
 ### Description
 Multiple Select (dropdown) filter is useful when we want to filter the grid 1 or more search term value.
 
 #### Note
-For this filter to work you will need to add [Multiple-Select.js](http://wenzhixin.net.cn/p/multiple-select) to your `angular-cli.json` file, however this is a customized version of the original (thought all the original [lib options](http://wenzhixin.net.cn/p/multiple-select/docs/) are available so you can still consult the original site for all options). Couple of small options were added to suit Angular-SlickGrid needs, which is why it points to `angular-slickgrid/lib` folder. This lib is required if you plan to use `multipleSelect` or `singleSelect` Filters. What was customized to (compare to the original)
-- `okButton` option was added to add an OK button for simpler closing of the dropdown after selecting multiple options.
-  - `okButtonText` was also added for locale (i18n)
-- `offsetLeft` option was added to make it possible to offset the dropdown. By default it is set to 0 and is aligned to the left of the select element. This option is particularly helpful when used as the last right column, not to fall off the screen.
-- `autoDropWidth` option was added to automatically resize the dropdown with the same width as the select filter element.
+For this filter to work you will need to add [Multiple-Select.js](http://wenzhixin.net.cn/p/multiple-select) to your `angular-cli.json` file, however this is a customized version of the original (thought all the original [lib options](http://wenzhixin.net.cn/p/multiple-select/docs/) are available so you can still consult the original site for all options). See [Multiple-Select.js Options](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#multiple-selectjs-options) down below for more info.
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
@@ -336,6 +333,25 @@ Couple of small options were added to suit Angular-SlickGrid needs, which is why
    - `maxWidth` (defaults to 500, to use when `autoAdjustDropWidthByTextSize` is enabled)
    - `adjustHeightPadding` (defaults to 10, to use when `autoAdjustDropHeight` is enabled), when using `autoAdjustDropHeight` we might want to add a bottom (or top) padding instead of taking the entire available space
    - `maxHeight` (defaults to 275, to use when `autoAdjustDropHeight` is enabled)
+
+##### Code
+```javascript
+this.columnDefinitions = [
+  {
+    id: 'isActive', name: 'Is Active', field: 'isActive', 
+    filterable: true,
+    filter: {
+      collection: [{ value: '', label: '' }, { value: true, label: 'true' }, { value: false, label: 'false' }],
+      model: Filters.singleSelect, 
+      filterOptions: {
+        // add any multiple-select.js options (from original or custom version)
+        autoAdjustDropPosition: false, // by default set to True, but you can disable it
+        position: 'top'
+      }
+    }
+  }
+];
+```
 
 #### UI Sample
 ##### Filters.multipleSelect
