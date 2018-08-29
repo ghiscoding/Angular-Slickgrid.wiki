@@ -320,6 +320,23 @@ For example
 
 **Note:** to my knowledge, Angular 4+ does not seem to support collection observers, unless someone knows how to do it without a `Subject` please reach out. 
 
+#### Multiple-select.js Options
+You can use any options from [Multiple-Select.js](http://wenzhixin.net.cn/p/multiple-select) and add them to your `filterOptions` property. However please note that this is a customized version of the original (all original [lib options](http://wenzhixin.net.cn/p/multiple-select/docs/) are available so you can still consult the original site for all options). 
+
+Couple of small options were added to suit Angular-SlickGrid needs, which is why it points to `angular-slickgrid/lib` folder (which is our customized version of the original). This lib is required if you plan to use `multipleSelect` or `singleSelect` Filters. What was customized to (compare to the original) is the following:
+- `okButton` option was added to add an OK button for simpler closing of the dropdown after selecting multiple options.
+  - `okButtonText` was also added for locale (i18n)
+- `offsetLeft` option was added to make it possible to offset the dropdown. By default it is set to 0 and is aligned to the left of the select element. This option is particularly helpful when used as the last right column, not to fall off the screen.
+- `autoDropWidth` option was added to automatically resize the dropdown with the same width as the select filter element.
+- `autoAdjustDropHeight` (defaults to true), when set will automatically adjust the drop (up or down) height
+- `autoAdjustDropPosition` (defaults to true), when set will automatically calculate the area with the most available space and use best possible choise for the drop to show (up or down)
+- `autoAdjustDropWidthByTextSize` (defaults to true), when set will automatically adjust the drop (up or down) width by the text size (it will use largest text width)
+- to extend the previous 3 autoAdjustX flags, the following options can be helpful
+   - `minWidth` (defaults to null, to use when `autoAdjustDropWidthByTextSize` is enabled)
+   - `maxWidth` (defaults to 500, to use when `autoAdjustDropWidthByTextSize` is enabled)
+   - `adjustHeightPadding` (defaults to 10, to use when `autoAdjustDropHeight` is enabled), when using `autoAdjustDropHeight` we might want to add a bottom (or top) padding instead of taking the entire available space
+   - `maxHeight` (defaults to 275, to use when `autoAdjustDropHeight` is enabled)
+
 #### UI Sample
 ##### Filters.multipleSelect
 ![Multiple-Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/multipleSelectFilter.png)
