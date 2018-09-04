@@ -119,7 +119,7 @@ import { Column, GridOption } from 'angular-slickgrid';
 export class GridBasicComponent implements OnInit {
   columnDefinitions: Column[];
   gridOptions: GridOption;
-  dataset: any[];
+  dataset: any[] = [];
 
   ngOnInit(): void {
     this.columnDefinitions = [
