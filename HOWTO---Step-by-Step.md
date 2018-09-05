@@ -117,8 +117,8 @@ import { Column, GridOption } from 'angular-slickgrid';
   templateUrl: './grid-basic.component.html'
 })
 export class GridBasicComponent implements OnInit {
-  columnDefinitions: Column[];
-  gridOptions: GridOption;
+  columnDefinitions: Column[] = [];
+  gridOptions: GridOption = {};
   dataset: any[] = [];
 
   ngOnInit(): void {
