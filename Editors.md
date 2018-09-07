@@ -233,7 +233,7 @@ What is ideal is to bind to a SlickGrid Event, for that you can take a look at t
 You could also, perform an action after the item changed event with `onCellChange`. However, this is not the recommended way, since it would require to add a `onCellChange` on every every single column definition (while you can do with 1 onEvent). 
 
 ### Custom Inline Editor
-To create a Custom Editor, you need to create a `class` that will extend the [`Editors` interface](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/editor.interface.ts) and then use it in your grid with `editor: myCustomEditor` and that should be it. 
+To create a Custom Editor, you need to create a `class` that will extend the [`Editors` interface](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/editor.interface.ts) and then use it in your grid with `editor: { model: myCustomEditor }` and that should be it. 
 
 Once you are done with the class, just reference it's class name as the `editor`, for example:
 
@@ -264,8 +264,7 @@ this.columnDefinitions = [
     id: 'title2', name: 'Title, Custom Editor', field: 'title',
     type: FieldType.string,
     editor: {
-      model: Editors.custom,        // use the "custom" type
-      customEditor: CustomInputEditor // reference your custom editor class
+      model: CustomInputEditor // reference your custom editor class
     },
   }
 ];
