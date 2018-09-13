@@ -18,6 +18,13 @@ SlickGrid is very flexible and it allows you to change or add CSS Class(es) dyna
 
 ##### Component
 ```typescript
+// VERY IMPORTANT
+// changing Styling only seems to work with ViewEncapsulation.None
+@Component({
+  styles: ['.duration-bg { background-color: #e9d4f1 !important }'],
+  encapsulation: ViewEncapsulation.None,
+  templateUrl: './grid-additem.component.html'
+})
 export class Example {
   // get the SlickGrid Grid & DataView object references
   angularGridReady(angularGrid: AngularGridInstance) {
