@@ -1,0 +1,1 @@
+SlickGrid is very flexible and it allows you to change or add CSS Class(es) dynamically (or on page load) by changing it's `Item Metadata` (see [SlickGrid Wiki - Item Metadata](https://github.com/6pac/SlickGrid/wiki/Providing-data-to-the-grid)).
