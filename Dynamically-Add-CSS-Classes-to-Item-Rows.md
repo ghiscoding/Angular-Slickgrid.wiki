@@ -19,7 +19,7 @@ SlickGrid is very flexible and it allows you to change or add CSS Class(es) dyna
 ##### Component
 ```typescript
 // VERY IMPORTANT
-// changing Styling only seems to work with ViewEncapsulation.None
+// changing CSS Styles only seems to work with Encapsulation set to None
 @Component({
   styles: ['.duration-bg { background-color: #e9d4f1 !important }'],
   encapsulation: ViewEncapsulation.None,
