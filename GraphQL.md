@@ -11,8 +11,8 @@ To connect a backend service into `Angular-Slickgrid`, you simply need to modify
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/gridgraphql) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-graphql.component.ts)
 
-### TypeScript Signature
-```javascript
+### TypeScript BackendServiceApi Signature
+```typescript
 backendServiceApi: {
   // Backend Service instance (could be OData or GraphQL Service)
   service: BackendService;
@@ -37,6 +37,45 @@ backendServiceApi: {
 }
 ```
 As you can see, you mainly need to define which service to use (GridODataService or GraphQLService) and finally add the `process` callback all the rest are totally optional. 
+
+### Typescript GraphQL Service Options 
+You can also pass certain options to the `backendServiceApi` through the `options` property. The list of options is the following
+```typescript
+export interface GraphqlServiceOption extends BackendServiceOption {
+  /**
+   * When using Translation, we probably want to add locale in the query for the filterBy/orderBy to work
+   * ex.: users(first: 10, offset: 0, locale: "en-CA", filterBy: [{field: name, operator: EQ, value:"John"}]) {
+   */
+  addLocaleIntoQuery?: boolean;
+
+  /** Array of column ids that are included in the column definitions */
+  columnIds?: string[];
+
+  /** What is the dataset, this is required for the GraphQL query to be built */
+  datasetName?: string;
+
+  /** Column definitions, you can pass this instead of "columnIds" */
+  columnDefinitions?: Column[];
+
+  /** (NOT FULLY IMPLEMENTED) Is the GraphQL Server using cursors? */
+  isWithCursor?: boolean;
+
+  /** What are the pagination options? ex.: (first, last, offset) */
+  paginationOptions?: GraphqlPaginationOption | GraphqlCursorPaginationOption;
+
+  /** array of Filtering Options, ex.: { field: name, operator: EQ, value: "John" }  */
+  filteringOptions?: GraphqlFilteringOption[];
+
+  /** array of Filtering Options, ex.: { field: name, direction: DESC }  */
+  sortingOptions?: GraphqlSortingOption[];
+
+  /**
+   * Do we want to keep double quotes on field arguments of filterBy/sortBy (field: "name" instead of field: name)
+   * ex.: { field: "name", operator: EQ, value: "John" }
+   */
+  keepArgumentFieldDoubleQuotes?: boolean;
+}
+```
 
 #### Grid Definition & call of `backendServiceApi`
 ##### Notes
