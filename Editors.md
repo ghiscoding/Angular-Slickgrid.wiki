@@ -337,3 +337,46 @@ You can also use the Slick Grid events as shown below
     }
   }
 ```
+
+### Custom Validator
+You can also pass a Custom Validator to an Editor. 
+
+#### Component
+```typescript
+// you can create custom validator to pass to an inline editor
+const myCustomTitleValidator: EditorValidator = (value: any, args: EditorArgs) => {
+  // you can get the Editor Args which can be helpful, e.g. we can get the Translate Service from it
+  const grid = args && args.grid;
+  const gridOptions = (grid && grid.getOptions) ? grid.getOptions() : {};
+  const translate = gridOptions.i18n;
+
+  // to get the editor object, you'll need to use "internalColumnEditor"
+  // don't use "editor" property since that one is what SlickGrid uses internally by it's editor factory
+  const columnEditor = args && args.column && args.column.internalColumnEditor;
+
+  if (value == null || value === undefined || !value.length) {
+    return { valid: false, msg: 'This is a required field' };
+  } else if (!/^Task\s\d+$/.test(value)) {
+    return { valid: false, msg: 'Your title is invalid, it must start with "Task" followed by a number' };
+    // OR use the Translate Service with your custom message
+    // return { valid: false, msg: translate.instant('YOUR_ERROR', { x: value }) };
+  } else {
+    return { valid: true, msg: '' };
+  }
+};
+
+
+export class MyExample {
+
+ngOnInit(): void {
+  this.columnDefinitions = [
+      {
+        id: 'title', name: 'Title', field: 'title',
+        editor: {
+          model: Editors.longText,
+          validator: myCustomTitleValidator, // use a custom validator
+        }
+      }
+  ];
+}
+```
