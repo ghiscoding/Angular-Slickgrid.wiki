@@ -1,5 +1,8 @@
 ##### updated doc to `1.x` version
 
+#### index
+- [Filter Complex Object](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filter-complex-object)
+
 ### Description
 You can also create your own Custom Filter with any html/css you want and/or jQuery library you wish to use. Angular template (component) are not supported at this point, if you wish to contribute on that end then I certainly accept PR (Pull Request). 
 
