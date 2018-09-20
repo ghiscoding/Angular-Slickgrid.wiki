@@ -14,6 +14,7 @@
 - [Collection Label Render HTML](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-label-render-html)
 - [`multiple-select.js` Options](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#multiple-selectjs-options)
 - [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#ui-sample-1)
+- [Filter Complex Object](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filter-complex-object)
 
 ### Description
 Multiple Select (dropdown) filter is useful when we want to filter the grid 1 or more search term value.
