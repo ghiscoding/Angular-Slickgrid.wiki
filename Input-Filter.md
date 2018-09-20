@@ -61,3 +61,29 @@ taskTranslateFormatter: Formatter = (row, cell, value, columnDef, dataContext) =
   return this.translate.instant('TASK_X', { x: value });
 }
 ```
+
+### Filter Complex Object
+For this to work as expected, you will have to have the `field` property follow the "." dot notation and the library will do the rest. 
+
+##### Collection Example
+```typescript
+const dataset = [
+ { item: 'HP Desktop', buyer: { id: 1234, address: { street: '123 belleville', zip: 123456 }},
+ { item: 'Lenovo Mouse', buyer: { id: 456, address: { street: '456 hollywood blvd', zip: 789123 }}
+];
+```
+
+##### Component
+```typescript
+this.columnDefinitions = [
+  {
+    // when the "field" string includes the dot "." notation, the library will consider this to be a complex object and Filter accordingly
+    // so this Field, tells us the child value is "zip" which is under the parent tree "buyer"
+    id: 'street', name: 'ZIP', field: 'buyer.address.zip',
+    filterable: true,
+    filter: {
+      model: Filters.input // this is the default, you don't even need to declare it
+    },
+   // ...
+];
+```
