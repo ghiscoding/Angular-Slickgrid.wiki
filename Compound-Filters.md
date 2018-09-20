@@ -1,6 +1,6 @@
 ##### updated doc to `1.x` version
 
-#### Legend
+#### index
 - [Filter Complex Object](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filter-complex-object)
 
 ### Description
