@@ -203,6 +203,42 @@ this.columnDefinitions = [
 ];
 ```
 
+##### Multiple FilterBy/SortBy
+You can also pass multiple `collectionFilterBy` or `collectionSortBy` simply by changing these object to array of objects. However please note that by default the `collectionFilterBy` will **not** merge the result after each pass, it will on the other hand use the new returned collection after each pass (which means that if original collection is 100 items and 20 items are returned after 1st pass, then the 2nd pass will filter out of these new collection 20 items).
+
+```typescript
+// prepare a multiple-select array to filter with
+    const multiSelectFilterArray = [];
+    for (let i = 0; i < NB_ITEMS; i++) {
+      multiSelectFilterArray.push({ value: i, label: i, labelSuffix: ' days' });
+    }
+this.columnDefinitions = [      
+  { id: 'duration', name: 'Duration', field: 'duration', 
+    formatter: Formatters.checkmark, 
+    type: FieldType.boolean,
+    filterable: true,
+    filter: {
+       collection: [ 
+         { value: '', label: '' }, 
+         { value: true, label: 'true' }, 
+         { value: false, label: 'false' },
+         { value: undefined, label: 'undefined' }
+       ],
+       collectionFilterBy: {
+          property: 'effortDriven',
+          operator: OperatorType.equal, // defaults to equal when not provided
+          value: undefined
+       },
+       collectionSortBy: {
+          property: 'effortDriven',    // will sort by translated value since "enableTranslateLabel" is true
+          sortDesc: false,             // defaults to "false" when not provided
+          fieldType: FieldType.boolean // defaults to FieldType.string when not provided
+       }, 
+       model: Filters.multipleSelect
+   }
+];
+```
+
 ### Collection Label Prefix/Suffix
 You can use `labelPrefix` and/or `labelSuffix` which will concatenate the multiple properties together (`labelPrefix` + `label` + `labelSuffix`) which will used by each Select Filter option label. You can also use the property `separatorBetweenTextLabels` to define a separator between prefix, label & suffix.
 
