@@ -203,39 +203,55 @@ this.columnDefinitions = [
 ];
 ```
 
-##### Multiple FilterBy/SortBy
-You can also pass multiple `collectionFilterBy` or `collectionSortBy` simply by changing these object to array of objects. However please note that by default the `collectionFilterBy` will **not** merge the result after each pass, it will on the other hand use the new returned collection after each pass (which means that if original collection is 100 items and 20 items are returned after 1st pass, then the 2nd pass will filter out of these new collection 20 items).
+#### Multiple FilterBy/SortBy
+You can also pass multiple `collectionFilterBy` or `collectionSortBy` simply by changing these object to array of objects. 
 
 ```typescript
 // prepare a multiple-select array to filter with
-    const multiSelectFilterArray = [];
-    for (let i = 0; i < NB_ITEMS; i++) {
-      multiSelectFilterArray.push({ value: i, label: i, labelSuffix: ' days' });
-    }
+const multiSelectFilterArray = [];
+for (let i = 0; i < 365; i++) {
+  multiSelectFilterArray.push({ value: i, label: i, labelSuffix: ' days' });
+}
+
 this.columnDefinitions = [      
   { id: 'duration', name: 'Duration', field: 'duration', 
     formatter: Formatters.checkmark, 
     type: FieldType.boolean,
     filterable: true,
     filter: {
-       collection: [ 
-         { value: '', label: '' }, 
-         { value: true, label: 'true' }, 
-         { value: false, label: 'false' },
-         { value: undefined, label: 'undefined' }
-       ],
-       collectionFilterBy: {
-          property: 'effortDriven',
-          operator: OperatorType.equal, // defaults to equal when not provided
-          value: undefined
-       },
-       collectionSortBy: {
-          property: 'effortDriven',    // will sort by translated value since "enableTranslateLabel" is true
-          sortDesc: false,             // defaults to "false" when not provided
-          fieldType: FieldType.boolean // defaults to FieldType.string when not provided
-       }, 
+       collection: multiSelectFilterArray,
+       collectionFilterBy: [{
+          property: 'value',
+          operator: OperatorType.notEqual, // remove day 1
+          value: 1
+       }, {
+          property: 'value',
+          operator: OperatorType.notEqual, // remove day 365
+          value: 365
+       }],
        model: Filters.multipleSelect
+     }
    }
+];
+```
+However please note that by default the `collectionFilterBy` will **not** merge the result after each pass, it will instead chain them and use the new returned collection after each pass (which means that if original collection is 100 items and 20 items are returned after 1st pass, then the 2nd pass will filter out of these 20 items and so on).
+
+What if you wanted to merge the results instead? Then in this case, you can change the `filterResultAfterEachPass` flag defined in `collectionOptions
+
+```typescript
+this.columnDefinitions = [      
+  { id: 'duration', name: 'Duration', field: 'duration', 
+    filter: {
+      collection: yourCollection,
+      collectionFilterBy: [
+        // ...
+      ],
+      collectionOptions: {
+        filterResultAfterEachPass: 'chain' // options are "merge" or "chain" (defaults to "chain")
+      },
+      model: Filters.multipleSelect
+    }
+  }
 ];
 ```
 
