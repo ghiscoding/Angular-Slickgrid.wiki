@@ -13,6 +13,7 @@
 - [Collection Label Prefix/Suffix](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-label-prefixsuffix)
 - [Collection Label Render HTML](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-label-render-html)
 - [`multiple-select.js` Options](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#multiple-selectjs-options)
+   - [Display shorter selected label text](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#display-shorter-selected-label-text)
 - [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#ui-sample-1)
 - [Filter Complex Object](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filter-complex-object)
 
