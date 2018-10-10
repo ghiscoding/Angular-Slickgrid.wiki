@@ -11,6 +11,7 @@
   - [Collection Label Prefix/Suffix](/ghiscoding/Angular-Slickgrid/wiki/Editors#collection-label-prefixsuffix)
   - [Collection Label Render HTML](/ghiscoding/Angular-Slickgrid/wiki/Editors#collection-label-render-html)
   - [`multiple-select.js` Options](/ghiscoding/Angular-Slickgrid/wiki/Editors#multiple-selectjs-options)
+- [Validators](/ghiscoding/Angular-Slickgrid/wiki/Editors#validators)
 - [Custom Validator](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-validator)
 
 ## Inline Editors
