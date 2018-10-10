@@ -12,7 +12,7 @@
   - [Collection Label Render HTML](/ghiscoding/Angular-Slickgrid/wiki/Editors#collection-label-render-html)
   - [`multiple-select.js` Options](/ghiscoding/Angular-Slickgrid/wiki/Editors#multiple-selectjs-options)
 - [Validators](/ghiscoding/Angular-Slickgrid/wiki/Editors#validators)
-- [Custom Validator](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-validator)
+   - [Custom Validator](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-validator-1)
 
 ## Inline Editors
 `Angular-Slickgrid` ships with a few default inline editors (checkbox, dateEditor, float, integer, text, longText, slider). You can see the full list [here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors). 
@@ -340,49 +340,6 @@ You can also use the Slick Grid events as shown below
   }
 ```
 
-### Custom Validator
-You can also pass a Custom Validator to an Editor. 
-
-#### Component
-```typescript
-// you can create custom validator to pass to an inline editor
-const myCustomTitleValidator: EditorValidator = (value: any, args: EditorArgs) => {
-  // you can get the Editor Args which can be helpful, e.g. we can get the Translate Service from it
-  const grid = args && args.grid;
-  const gridOptions = (grid && grid.getOptions) ? grid.getOptions() : {};
-  const translate = gridOptions.i18n;
-
-  // to get the editor object, you'll need to use "internalColumnEditor"
-  // don't use "editor" property since that one is what SlickGrid uses internally by it's editor factory
-  const columnEditor = args && args.column && args.column.internalColumnEditor;
-
-  if (value == null || value === undefined || !value.length) {
-    return { valid: false, msg: 'This is a required field' };
-  } else if (!/^Task\s\d+$/.test(value)) {
-    return { valid: false, msg: 'Your title is invalid, it must start with "Task" followed by a number' };
-    // OR use the Translate Service with your custom message
-    // return { valid: false, msg: translate.instant('YOUR_ERROR', { x: value }) };
-  } else {
-    return { valid: true, msg: '' };
-  }
-};
-
-
-export class MyExample {
-
-ngOnInit(): void {
-  this.columnDefinitions = [
-      {
-        id: 'title', name: 'Title', field: 'title',
-        editor: {
-          model: Editors.longText,
-          validator: myCustomTitleValidator, // use a custom validator
-        }
-      }
-  ];
-}
-```
-
 ## Validators
 Each Editor needs to implement the `validate()` method which will be executed and validated before calling the `save()` method. Most Editor will simply validate that the value passed is correctly formed. The Float Editor is one of the more complex one and will first check if the number is a valid float then also check if `minValue` or `maxValue` was passed and if so validate against them. If any errors is found it will return an object of type `EditorValidatorOutput` (see the signature on top).
 
@@ -413,6 +370,7 @@ export interface EditorValidatorOutput {
 ```
 
 So if we take all of these informations and we want to create our own Custom Editor to validate a Title field, we could create something like this:
+#### Component
 ```ts
 const myCustomTitleValidator: EditorValidator = (value: any, args: EditorArgs) => {
   // you can get the Editor Args which can be helpful, e.g. we can get the Translate Service from it
