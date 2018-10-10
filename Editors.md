@@ -12,7 +12,7 @@
   - [Collection Label Render HTML](/ghiscoding/Angular-Slickgrid/wiki/Editors#collection-label-render-html)
   - [`multiple-select.js` Options](/ghiscoding/Angular-Slickgrid/wiki/Editors#multiple-selectjs-options)
 - [Validators](/ghiscoding/Angular-Slickgrid/wiki/Editors#validators)
-   - [Custom Validator](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-validator-1)
+   - [Custom Validator](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-validator)
 
 ## Inline Editors
 `Angular-Slickgrid` ships with a few default inline editors (checkbox, dateEditor, float, integer, text, longText, slider). You can see the full list [here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors). 
