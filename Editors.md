@@ -240,6 +240,8 @@ You could also, perform an action after the item changed event with `onCellChang
 ### Custom Inline Editor
 To create a Custom Editor, you need to create a `class` that will extend the [`Editors` interface](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/editor.interface.ts) and then use it in your grid with `editor: { model: myCustomEditor }` and that should be it. 
 
+**NOTE** Custom Editor accepts **only** regular HTML and/or `jQuery` 3rd party lib. It will **not work** with any Angular lib or template. I have no time to invest in this and not much use either since all embedded Editors are enough for my usage. However, if you wish to create a PR to support Angular lib/template, I certainly welcome PR (Pull Request).
+
 Once you are done with the class, just reference it's class name as the `editor`, for example:
 
 ##### Class implementing Editor
