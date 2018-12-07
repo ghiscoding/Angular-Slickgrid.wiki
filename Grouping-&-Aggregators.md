@@ -12,10 +12,10 @@
 - [Styling - Change Icons](/ghiscoding/Angular-Slickgrid/wiki/Grouping-&-Aggregators#styling-change-icons)
 
 ## Demo
-#### Regular Grouping
+##### Regular Grouping
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/grouping) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-grouping.component.ts)
 
-#### Draggable Grouping
+##### Draggable Grouping
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/draggrouping) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-draggrouping.component.ts)
 
 
