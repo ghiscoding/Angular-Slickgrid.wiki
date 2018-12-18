@@ -83,6 +83,16 @@ import { AngularSlickgridModule } from 'angular-slickgrid';
 })
 export class AppModule { }
 ```
+
+#### Angular 7
+The new updated version of `ng-packagr` use strict metadata and you might get errors about `Lambda not supported`, to bypass this problem you can add the `@dynamic` over the `@NgModule` as so:
+```ts
+// @dynamic
+@NgModule({
+  ...
+})
+```
+
 And finally use it your code, for example let's create a `grid-basic.component.html` example.
 ```html
 <div class="container">
