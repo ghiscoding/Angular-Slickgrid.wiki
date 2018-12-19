@@ -15,7 +15,8 @@ npm install @ngx-translate/core@9.1.1
 npm install @ngx-translate/http-loader@2.0.0
 ```
 
-### 2. Modify the `angular.json` file (or `.angular-cli.json` in previous Angular version)
+### 2. Modify the `angular.json` file 
+#### previous Angular versions were using `.angular-cli.json`
 Then modify your `angular.json` file with the following Styles and Scripts:
 
 **Note:** The `Scripts` section includes every single controls/plugins, however if you wish to exclude some of them since you might never use some functionalities then just don't include them (for example if you never want to use the column picker, then just delete the `slick.columnpicker.js` file from the `Scripts` list).
