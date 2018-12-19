@@ -5,7 +5,11 @@ npm install --save angular-slickgrid jquery bootstrap font-awesome
 # or with yarn add
 ```
 #### Important note about `ngx-translate`
-Latest version `10.x.x` of `ngx-translate` is a breaking change and is not working with current implementation of `Angular-Slickgrid`, so you will have to manually fix the version of `ngx-translate` to be the earlier version.
+##### Angular 7
+Angular 7 should be fine with current dependencies in the lib, they are set at `@ngx-translate/core` version `11.x` and `@ngx-translate/http-loader` at version `4.x`
+
+##### Angular 4-5-6
+Use `@ngx-translate/core` version `9.x` for Angular 4-5 and version `10.x` for Angular 6. While `@ngx-translate/http-loader` has version `2.x` for Angular 4-5 and version `3.x` for Angular 6.
 ```
 npm install @ngx-translate/core@9.1.1
 npm install @ngx-translate/http-loader@2.0.0
