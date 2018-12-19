@@ -4,6 +4,10 @@ We use `ngx-translate` because the `i18n` from Angular core is yet to support dy
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/localization) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
 
+#### ngx-translate setup
+[Demo Component](/ghiscoding/angular-slickgrid-bs4-demo/tree/master/src/app)
+
+### Angular Versions
 ##### Angular 7
 Angular 7 should be fine with current dependencies in the lib, they are set at `@ngx-translate/core` version `11.x` and `@ngx-translate/http-loader` at version `4.x`
 
