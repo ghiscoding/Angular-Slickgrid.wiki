@@ -23,7 +23,7 @@ Then modify your `angular.json` file with the following Styles and Scripts:
 
 **Note 2:** [Flatpickr](https://github.com/chmln/flatpickr) is used by the date inline editor. If you are not planning to use it, you can skip including `flatpickr.css` in your `styles`.
 
-**Note 3:** [Multiple-Select.js](http://wenzhixin.net.cn/p/multiple-select) is a customized version of the original. Couple of small options were added to suit Angular-SlickGrid needs, which is why it points to `angular-slickgrid/lib` folder. This lib is required if you plan to use `multipleSelect` or `singleSelect` Filters (see [Wiki - Filter](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Select-Filter)).
+**Note 3:** [Multiple-Select.js](http://wenzhixin.net.cn/p/multiple-select) is a customized version of the original. Couple of small options were added to suit Angular-SlickGrid needs, which is why it points to `angular-slickgrid/lib` folder. This lib is required if you plan to use `multipleSelect` or `singleSelect` Filters (see [Wiki - Filter](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter)).
 
 ```json
 "styles": [
@@ -61,7 +61,7 @@ Default compiled `css` (if you use the plain Bootstrap Theme CSS, you could simp
 ```
 
 #### SASS (scss)
-You could also compile the SASS files with your own customization, for that simply take any of the [_variables.scss](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/dist/styles/sass/_variables.scss) (without the `!default` flag) variable file and make sure to import the Bootstrap Theme afterward. For example, you could modify your `style.scss` with the following changes:
+You could also compile the SASS files with your own customization, for that simply take any of the [_variables.scss](/ghiscoding/Angular-Slickgrid/blob/master/dist/styles/sass/_variables.scss) (without the `!default` flag) variable file and make sure to import the Bootstrap Theme afterward. For example, you could modify your `style.scss` with the following changes:
 
 ```scss
 /* for example, let's change the mouse hover color */
@@ -110,13 +110,13 @@ And finally use it your code, for example let's create a `grid-basic.component.h
 ```
 
 ### 5. Install/Setup `ngx-translate` for Localization
-Angular-Slickgrid requires `ngx-translate` since it is dependency and is required to be installed and setup. Please read the [Wiki - Localization](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Localization).
+Angular-Slickgrid requires `ngx-translate` since it is dependency and is required to be installed and setup. Please read the [Wiki - Localization](/ghiscoding/Angular-Slickgrid/wiki/Localization).
 
 #### Important note about `ngx-translate`
-Depending on the Angular version you use, you might need to choose a different version, see more info [here](https://github.com/ghiscoding/Angular-Slickgrid/wiki/HOWTO---Step-by-Step#important-note-about-ngx-translate)
+Depending on the Angular version you use, you might need to choose a different version, see more info [here](/ghiscoding/Angular-Slickgrid/wiki/HOWTO---Step-by-Step#important-note-about-ngx-translate)
 
 #### But I'm not using any locales, what then?
-You still need to do the minimal setup, which is described in the [Wiki - minimal setup](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Localization#minimal-installation-when-only-using-1-locale-like-english)
+You still need to do the minimal setup, which is described in the [Wiki - minimal setup](/ghiscoding/Angular-Slickgrid/wiki/Localization#minimal-installation-when-only-using-1-locale-like-english)
 
 ### 6. Create a basic grid
 and then configure the Column Definitions, Grid Options and pass a Dataset to the grid:
@@ -186,4 +186,4 @@ The creation of `Angular-Slickgrid` started with `Bootstrap 3` support and `Boot
 - [Bootstrap 4 demo](https://ghiscoding.github.io/angular-slickgrid-bs4-demo) / [examples repo](https://github.com/ghiscoding/angular-slickgrid-bs4-demo/tree/master/src/app/examples)
 
 ### 9. Missing Features? (fear not)
-What if `Angular-Slickgrid` is missing feature(s) versus the original `SlickGrid`? Fear not and directly use the `SlickGrid` and `DataView` objects that are expose from the start through Event Emitters. For more info continue reading on [Wiki - SlickGrid & DataView objects](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-&-DataView-Objects) and [Wiki - Grid & DataView Events](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
+What if `Angular-Slickgrid` is missing feature(s) versus the original `SlickGrid`? Fear not and directly use the `SlickGrid` and `DataView` objects that are expose from the start through Event Emitters. For more info continue reading on [Wiki - SlickGrid & DataView objects](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-&-DataView-Objects) and [Wiki - Grid & DataView Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
