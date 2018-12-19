@@ -1,15 +1,17 @@
 ### Why use ngx-translate and not i18n?
-We use `ngx-translate` because the `i18n` from Angular core is yet to support dynamic translation (without reloading the page) which is a must for our project. However it is suppose to land in Angular `6.x` (~March 2018) as the `ngx-translate` author wrote [here](https://github.com/ngx-translate/core/issues/495#issuecomment-325570932), he is also 1 of the guy working on implementing it in the Angular core. When the `i18n` Service supports dynamic translation, I will revisit this implementation but in the mean time we will stick with `ngx-translate`.
-
+We use `ngx-translate` because the `i18n` from Angular core is yet to support dynamic translation (without reloading the page) which is a must for our project. However it is ~~suppose to land in Angular `6.x`~~ (still postponed) as the `ngx-translate` author wrote [here](https://github.com/ngx-translate/core/issues/495#issuecomment-325570932), he is also 1 of the guy working on implementing it in the Angular core. When the `i18n` Service supports dynamic translation, I will revisit this implementation but in the mean time we will stick with `ngx-translate`.
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/localization) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
 
-#### Important note about `ngx-translate`
-Latest version `10.x.x` of `ngx-translate` is a breaking change and is not working with current implementation of `Angular-Slickgrid`, so you will have to manually fix the version of `ngx-translate` to be the earlier version.
+##### Angular 7
+Angular 7 should be fine with current dependencies in the lib, they are set at `@ngx-translate/core` version `11.x` and `@ngx-translate/http-loader` at version `4.x`
+
+##### Angular 4-5-6
+Use `@ngx-translate/core` version `9.x` for Angular 4-5 and version `10.x` for Angular 6. While `@ngx-translate/http-loader` has version `2.x` for Angular 4-5 and version `3.x` for Angular 6.
 ```
-npm install @ngx-translate/core@9.1.1
-npm install @ngx-translate/http-loader@2.0.0
+npm install @ngx-translate/core@9.1.1 # change to the version that works for you
+npm install @ngx-translate/http-loader@2.0.0 # change to the version that works for you
 ```
 
 ### Minimal installation (even if you are not using any other locales)
@@ -38,13 +40,6 @@ import { AngularSlickgridModule } from 'angular-slickgrid';
   bootstrap: [AppComponent]
 })
 export class AppModule { }
-```
-
-### Angular 4 note
-If you are still on Angular `4.x`, you will need to use an older version of `ngx-translate`, the following is what will work with `4.x`
-```javascript
-    "@ngx-translate/core": "^8.0.0",
-    "@ngx-translate/http-loader": "^0.1.0",
 ```
 
 ### Regular Installation
@@ -121,6 +116,16 @@ export function appInitializerFactory(translate: TranslateService, injector: Inj
 })
 export class AppModule { }
 ```
+
+#### Angular 7
+The new updated version of `ng-packagr` use strict metadata and you might get errors about `Lambda not supported`, to bypass this problem you can add the `@dynamic` over the `@NgModule` as so:
+```ts
+// @dynamic
+@NgModule({
+  ...
+})
+```
+
 #### Locales 
 The final step is that you need the actual translations. Note that `ngx-translate` does not support multiple files, with that in mind see below for the following options that you have.
 1. Manually copy the translation keys/values
