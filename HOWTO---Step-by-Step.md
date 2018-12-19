@@ -11,8 +11,8 @@ Angular 7 should be fine with current dependencies in the lib, they are set at `
 ##### Angular 4-5-6
 Use `@ngx-translate/core` version `9.x` for Angular 4-5 and version `10.x` for Angular 6. While `@ngx-translate/http-loader` has version `2.x` for Angular 4-5 and version `3.x` for Angular 6.
 ```
-npm install @ngx-translate/core@9.1.1
-npm install @ngx-translate/http-loader@2.0.0
+npm install @ngx-translate/core@9.1.1 # change to the version that works for you
+npm install @ngx-translate/http-loader@2.0.0 # change to the version that works for you
 ```
 
 ### 2. Modify the `angular.json` file 
