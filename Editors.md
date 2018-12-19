@@ -13,6 +13,7 @@
   - [`multiple-select.js` Options](/ghiscoding/Angular-Slickgrid/wiki/Editors#multiple-selectjs-options)
 - [Validators](/ghiscoding/Angular-Slickgrid/wiki/Editors#validators)
    - [Custom Validator](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-validator)
+- Use Angular Component in Editor, see this [post](/ghiscoding/Angular-Slickgrid/issues/77#issuecomment-436273821)
 
 ## Inline Editors
 `Angular-Slickgrid` ships with a few default inline editors (checkbox, dateEditor, float, integer, text, longText, slider). You can see the full list [here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors). 
