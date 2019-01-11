@@ -42,6 +42,12 @@ Then modify your `angular.json` file with the following Styles and Scripts:
 ],
 ```
 
+#### Bootstrap 4
+Bootstrap 4 doesn't require the `bootstrap.css` since it uses SASS, so you can remove that line. So from the previous code, just remove this line (as this is only for BS3)
+```json
+"../node_modules/bootstrap/dist/css/bootstrap.css",
+```
+
 <a name="step3"></a>
 ### 3. CSS / SASS Styles
 Load the default Bootstrap theme style and/or customize it to your taste (customization requires SASS)
