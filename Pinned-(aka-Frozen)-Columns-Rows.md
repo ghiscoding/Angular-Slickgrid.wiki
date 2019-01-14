@@ -1,7 +1,5 @@
 ##### Requires version `2.1.4+`
 
-One of the requested features, columns or rows pinning (aka frozen). 
-
 #### Index
 - [Columns/Rows Pinning Basic](/ghiscoding/Angular-Slickgrid/wiki/Pinned-(aka-Frozen)-Columns-Rows#columnsrows-pinning-basic)
 - [Rows Pinning starting from Bottom](/ghiscoding/Angular-Slickgrid/wiki/Pinned-(aka-Frozen)-Columns-Rows#rows-pinning-starting-from-bottom)
@@ -12,7 +10,7 @@ One of the requested features, columns or rows pinning (aka frozen).
 [Demo Page](https://ghiscoding.github.io/angular-slickgrid-bs4-demo/#/frozen) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-frozen.component.ts)
 
 ### Introduction
-You can pin 1 or more Columns and/or 1 or more Rows. Columns can only be pinned starting from the left side, while Rows can be pinned starting from the Top (default) or Bottom. You can also change the pinning dynamically with `setOptions()`.
+One of the requested features, columns or rows pinning (aka frozen). You can pin 1 or more Columns and/or 1 or more Rows. Columns can only be pinned starting from the left side, while Rows can be pinned starting from the Top (default) or Bottom. You can also change the pinning dynamically with `setOptions()`.
 
 ## Columns/Rows Pinning basic
 To set a pinning for the entire duration of the grid, simply use the Grid Options `frozenColumn` (starting from top) and `frozenRow` (starting from left), which are both `number` types. 
