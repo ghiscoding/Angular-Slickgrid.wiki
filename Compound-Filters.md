@@ -11,8 +11,11 @@ Compound filters are a combination of 2 elements (Operator Select + Input Filter
 
 ### Types Available
 There are 2 types of compound filters available
-1. `Filters.compoundInput` adds an Operator combine to an Input Filter.
-2. `Filters.compoundDate` adds an Operator combine to a Date Picker (flatpickr).
+1. `Filters.compoundInput` (or `Filters.compoundInputText`) adds an Operator combine to an Input of type `text`.
+2. `Filters.compoundInputNumber` adds an Operator combine to an Input of type `number`.
+3. `Filters.compoundInputPassword` adds an Operator combine to an Input of type `password.
+4. `Filters.compoundDate` adds an Operator combine to a Date Picker (flatpickr).
+5. `Filters.compoundSlider` adds an Operator combine to a Slider Filter.
 
 ### SASS Styling
 You can change the `$flatpickr-bgcolor` and any of the `$compound-filter-X` SASS [variables](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/_variables.scss#L125) for styling. For more info on how to use SASS in your project, read the [Wiki - Styling](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Styling)
