@@ -1,6 +1,8 @@
 ##### Requires version `2.1.4+`
 
 #### Index
+- [Using `collection` or `collectionAsync`](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter#using-collection-or-collectionasync)
+- [Using Remote API](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter#using-external-remote-api)
 - [Animated Gif Demo](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter#animated-gif-demo)
 
 ### Demo
@@ -51,6 +53,88 @@ export class GridBasicComponent implements OnInit {
           model: Filters.autoComplete,
           customStructure: { label: 'name', value: 'code' },
           collectionAsync: this.http.get('assets/data/countries.json'),
+        }
+      }
+    ];
+
+    this.gridOptions = {
+      // your grid options config
+    }
+  }
+}
+```
+
+## Using External Remote API
+You could also use external 3rd party Web API (can be JSONP query or regular JSON). This will make a much shorter result since it will only return a small subset of what will be displayed in the AutoComplete Editor or Filter. For example, we could use GeoBytes which provide a JSONP Query API for the cities of the world, you can imagine the entire list of cities would be way too big to download locally, so this is why we use such API. 
+
+#### Note
+I don't have time to invest in finding how to use JSONP + CORS in Angular, if someone wants to submit a PR (Pull Request) with the proper Angular code, I would be happy to merge the code and update the Wiki. For now, I'll simply make a quick and easy example with the jQuery `$.ajax` call just for you to get the idea of how it works.
+
+```html
+<angular-slickgrid gridId="grid2"
+     [columnDefinitions]="columnDefinitions" 
+     [gridOptions]="gridOptions" 
+     [dataset]="dataset">
+</angular-slickgrid>
+```
+
+##### Component
+```javascript
+import { Component, OnInit} from '@angular/core';
+
+export class GridBasicComponent implements OnInit {
+  columnDefinitions: Column[];
+  gridOptions: GridOption;
+  dataset: any[];
+
+  ngOnInit(): void {
+      // your columns definition
+    this.columnDefinitions = [
+      {
+        id: 'cityOfOrigin', name: 'City of Origin', field: 'cityOfOrigin',
+        filterable: true,
+        minWidth: 100,
+        editor: {
+          model: Editors.autoComplete,
+          placeholder: 'search city', //  you can provide an optional placeholder to help your users
+
+          // use your own autocomplete options, instead of $.ajax, use http
+          // here we use $.ajax just because I'm not sure how to configure http with JSONP and CORS
+          editorOptions: {
+            minLength: 3, // minimum count of character that the user needs to type before it queries to the remote
+            source: (request, response) => {
+              $.ajax({
+                url: 'http://gd.geobytes.com/AutoCompleteCity',
+                dataType: 'jsonp',
+                data: {
+                  q: request.term // geobytes requires a query with "q" queryParam representing the chars typed (e.g.:  gd.geobytes.com/AutoCompleteCity?q=van
+                },
+                success: (data) => response(data)
+              });
+            }
+          },
+        },
+        filter: {
+          model: Filters.autoComplete,
+          // placeholder: '&#128269; search city', // &#128269; is a search icon, this provide an option placeholder
+
+          // use your own autocomplete options, instead of $.ajax, use http
+          // here we use $.ajax just because I'm not sure how to configure http with JSONP and CORS
+          filterOptions: {
+            minLength: 3, // minimum count of character that the user needs to type before it queries to the remote
+            source: (request, response) => {
+              $.ajax({
+                url: 'http://gd.geobytes.com/AutoCompleteCity',
+                dataType: 'jsonp',
+                data: {
+                  q: request.term
+                },
+                success: (data) => {
+                  response(data);
+                }
+              });
+            }
+          },
         }
       }
     ];
