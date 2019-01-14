@@ -1,4 +1,4 @@
-#### Requires version `2.1.4+`
+##### Requires version `2.1.4+`
 
 One of the requested features, columns or rows pinning (aka frozen). 
 
