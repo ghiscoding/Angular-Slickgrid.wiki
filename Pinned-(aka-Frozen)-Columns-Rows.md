@@ -2,6 +2,12 @@
 
 One of the requested features, columns or rows pinning (aka frozen). 
 
+#### Index
+- [Columns/Rows Pinning Basic](/ghiscoding/Angular-Slickgrid/wiki/Pinned-(aka-Frozen)-Columns-Rows#columnsrows-pinning-basic)
+- [Rows Pinning starting from Bottom](/ghiscoding/Angular-Slickgrid/wiki/Pinned-(aka-Frozen)-Columns-Rows#rows-pinning-starting-from-bottom)
+- [Change Pinning Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Pinned-(aka-Frozen)-Columns-Rows#change-pinning-dynamically)
+- [Animated Gif Demo](/ghiscoding/Angular-Slickgrid/wiki/Pinned-(aka-Frozen)-Columns-Rows#animated-gif-demo)
+
 ### Demo
 [Demo Page](https://ghiscoding.github.io/angular-slickgrid-bs4-demo/#/frozen) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-frozen.component.ts)
 
@@ -67,7 +73,7 @@ export class GridBasicComponent implements OnInit {
 ```
 
 ## Change Pinning Dynamically
-You can change the number of pinned columns/rows and even the pinning of columns from top to bottom.
+You can change the number of pinned columns/rows and even the pinning of columns from top to bottom. For a demo of what that could look like, take a look at the [Animated Gif Demo](/ghiscoding/Angular-Slickgrid/wiki/Pinned-(aka-Frozen)-Columns-Rows#animated-gif-demo) below.
 
 ```html
     <div class="row col-sm-12">
