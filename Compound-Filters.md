@@ -11,7 +11,7 @@ Compound filters are a combination of 2 elements (Operator Select + Input Filter
 
 ### Types Available
 There are 2 types of compound filters available
-1. `Filters.compoundInput` (or `Filters.compoundInputText`) adds an Operator combine to an Input of type `text`.
+1. `Filters.compoundInputText` adds an Operator combine to an Input of type `text` (alias to `Filters.compoundInput`).
 2. `Filters.compoundInputNumber` adds an Operator combine to an Input of type `number`.
 3. `Filters.compoundInputPassword` adds an Operator combine to an Input of type `password.
 4. `Filters.compoundDate` adds an Operator combine to a Date Picker (flatpickr).
