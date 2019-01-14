@@ -39,6 +39,7 @@
       * [Header Menu & Header Buttons](/ghiscoding/Angular-Slickgrid/wiki/Header-Menu-&-Header-Buttons)
     * [SlickGrid Plugins](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-Plugins)
       * [Row Selection](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection)
+    * [Pinning of Columns/Rows](/ghiscoding/Angular-Slickgrid/wiki/Pinned-(aka-Frozen)-Columns-Rows) (aka Frozen)
 * [SlickGrid & DataView objects](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-&-DataView-Objects)
 * Pagination Backend Services
     * [OData](/ghiscoding/Angular-Slickgrid/wiki/OData)
