@@ -1,4 +1,4 @@
-##### Requires version `2.1.4+`
+##### Requires version `2.1.3+`
 
 #### Index
 - [Using `collection` or `collectionAsync`](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter#using-collection-or-collectionasync)
