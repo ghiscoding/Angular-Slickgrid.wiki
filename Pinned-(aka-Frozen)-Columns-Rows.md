@@ -1,4 +1,4 @@
-##### Requires version `2.1.4+`
+##### Requires version `2.1.3+`
 
 #### Index
 - [Columns/Rows Pinning Basic](/ghiscoding/Angular-Slickgrid/wiki/Pinned-(aka-Frozen)-Columns-Rows#columnsrows-pinning-basic)
