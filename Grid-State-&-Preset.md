@@ -5,7 +5,7 @@
 - [Grid State](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#grid-state-1)
 - [Grid Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#grid-presets)
 - [Grid State Event](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#grid-state-event)
-- [How to Load Grid with Certain Columns Hidden](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-%26-Preset/_edit#how-to-load-grid-with-certain-columns-preset-example-hide-certain-columns-on-load)
+- [How to Load Grid with Certain Columns Hidden](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#how-to-load-grid-with-certain-columns-preset-example-hide-certain-columns-on-load)
 
 ## Demo
 Look at your developer console before leaving the page
