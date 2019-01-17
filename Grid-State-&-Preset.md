@@ -205,6 +205,7 @@ You can show/hide or even change column position all via the `presets`, yes `pre
 
 So let say that we want to hide the last Column on page load, we can just find the column by it's `id` that you want to hide and pass the new column definition to the `preset` (again make sure to follow the correct preset structure).
 
+##### Component
 ```ts
 this.columnDefinitions = [
   // your definition
