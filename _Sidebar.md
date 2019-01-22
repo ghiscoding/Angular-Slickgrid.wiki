@@ -27,7 +27,7 @@
     * [Component Sample](/ghiscoding/Angular-Slickgrid/wiki/Localization---Component-Sample)
 * Grid Functionalities
     * [On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
-    * [Add/Update/Highlight item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item)
+    * [Add/Delete/Update/Highlight item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item)
     * [Dynamically Change Row CSS Classes](/ghiscoding/Angular-Slickgrid/wiki/Dynamically-Add-CSS-Classes-to-Item-Rows)
     * [Excel Copy Buffer](/ghiscoding/Angular-Slickgrid/wiki/Excel-Copy-Buffer-Plugin)
     * [Export to File](/ghiscoding/Angular-Slickgrid/wiki/Export-to-File)
