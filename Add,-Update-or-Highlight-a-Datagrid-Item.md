@@ -50,6 +50,49 @@ export class GridBasicComponent implements OnInit {
 }
 ```
 
+## Delete an Item (row)
+To delete a row, you need to provide the object `id` to delete and the method will find it in the grid and remove it from the grid. Also please note that it's only deleting from the grid (by removing it from the DataView), it won't remove it from your database. 
+
+##### View
+```html
+<angular-slickgrid gridId="grid2"
+     (onAngularGridCreated)="angularGridReady($event)"
+     (sgOnClick)="onCellClicked($event.detail.eventData, $event.detail.args)"
+     [columnDefinitions]="columnDefinitions" 
+     [gridOptions]="gridOptions" 
+     [dataset]="dataset">
+</angular-slickgrid>
+```
+
+##### Component
+```javascript
+import { Component, OnInit} from '@angular/core';
+import { AngularGridInstance } from 'angular-slickgrid';
+
+export class GridBasicComponent implements OnInit {
+  columnDefinitions: Column[];
+  gridOptions: GridOption;
+  dataset: any[];
+
+  ngOnInit(): void {
+    this.columnDefinitions = [];
+  }
+
+  angularGridReady(angularGrid: AngularGridInstance) {
+    this.angularGrid = angularGrid;
+    this.gridObj = angularGrid.grid;
+  }
+
+  removeItem(itemId: number | string) {
+    // remove the item from the grid
+    this.angularGrid.gridService.deleteDataGridItemById(itemId);
+
+    // or multiple Ids passed as an array (number or string)
+    // this.angularGrid.gridService.deleteDataGridItemByIds([1, 2]); // e.g. remove user id 1 and 2
+  }
+}
+```
+
 ## Update an Item (row)
 Updating an item is very similar to adding an item. It does not require you to know the row number, it will try to find it by itself (it uses the "id" for that). 
 ### Component
