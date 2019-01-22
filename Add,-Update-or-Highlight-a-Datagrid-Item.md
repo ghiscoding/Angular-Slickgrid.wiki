@@ -1,5 +1,9 @@
 ##### updated doc to `1.x` version
 
+#### index
+- [Filter Types](/ghiscoding/Angular-Slickgrid/wiki/Add%2C-Update-or-Highlight-a-Datagrid-Item#add-an-item-row)
+
+
 When working with the grid, you might want to Add / Update or Hightlight an item row from the Datagrid.
 
 **Note:** This is strictly a client side event, you still have to implement any backend change yourself.
