@@ -81,12 +81,12 @@ this.columnDefinitions = [
 ## Custom Formatter
 You could also create your own custom `Formatter` by simply following the structure shown below.
 
-#### TypeScript function signature
+### TypeScript function signature
 ```ts
 export type Formatter = (row: number, cell: number, value: any, columnDef: Column, dataContext: any, grid?: any) => string | FormatterResultObject;
 ```
 
-##### FormatterResultObject
+#### FormatterResultObject
 The most common return result of a Formatter is a `string` but you could also use the `FormatterResultObject` which is an object with the following signature
 ```ts
 export interface FormatterResultObject {
