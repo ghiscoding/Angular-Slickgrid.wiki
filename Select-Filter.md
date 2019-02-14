@@ -14,6 +14,7 @@
 - [Collection Label Render HTML](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-label-render-html)
 - [`multiple-select.js` Options](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#multiple-selectjs-options)
    - [Display shorter selected label text](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#display-shorter-selected-label-text)
+- [Query against a different field](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#query-against-another-field-property)
 - [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#ui-sample-1)
 - [Filter Complex Object](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filter-complex-object)
 
@@ -415,7 +416,7 @@ this.columnDefinitions = [
 
 #### Display shorter selected label text
 If we find that our text shown as selected text is too wide, we can choose change that by using `optionLabel` in Custom Structure.
-```javascript
+```ts
 this.columnDefinitions = [
   {
     id: 'isActive', name: 'Is Active', field: 'isActive', 
@@ -439,6 +440,32 @@ this.columnDefinitions = [
         // please note the Custom Structure with optionLabel defined 
         // or use "useSelectOptionLabelToHtml" to render HTML
         useSelectOptionLabel: true
+      }
+    }
+  }
+];
+```
+
+#### Query against another field property
+What if your grid is displaying a certain `field` but you wish to query against another field? Well you could do that with the 1 of following 3 column definition properties:
+- `queryField` (query on a specific field for both the Filter and Sort)
+- `queryFieldFilter` (query on a specific field for only the Filter)
+- `queryFieldSorter` (query on a specific field for only the Sort)
+
+##### Example
+```ts
+this.columnDefinitions = [
+  {
+    id: 'salesRepName', 
+    field: 'salesRepName',          // display in Grid the sales rep name with "field"
+    queryFieldFilter: 'salesRepId', // but query against a different field for our multi-select to work
+    filterable: true,
+    filter: {
+      collection: this.salesRepList, // an array of Sales Rep
+      model: Filters.multipleSelect,
+      customStructure: {
+        label: 'name',
+        value: 'id'
       }
     }
   }
