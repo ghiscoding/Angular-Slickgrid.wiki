@@ -446,7 +446,7 @@ this.columnDefinitions = [
 ];
 ```
 
-#### Query against another field property
+### Query against another field property
 What if your grid is displaying a certain `field` but you wish to query against another field? Well you could do that with the 1 of following 3 column definition properties:
 - `queryField` (query on a specific field for both the Filter and Sort)
 - `queryFieldFilter` (query on a specific field for only the Filter)
