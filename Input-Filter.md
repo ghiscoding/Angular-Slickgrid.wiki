@@ -128,8 +128,8 @@ this.columnDefinitions = [
       collection: this.salesRepList, // an array of Sales Rep
       model: Filters.multipleSelect,
       customStructure: {
-        label: 'name',
-        value: 'id'
+        label: 'salesRepName',
+        value: 'salesRepId'
       }
     }
   }
