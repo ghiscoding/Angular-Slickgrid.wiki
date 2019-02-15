@@ -472,7 +472,7 @@ this.columnDefinitions = [
 ];
 ```
 
-#### UI Sample
+### UI Sample
 ##### Filters.multipleSelect
 ![Multiple-Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/multipleSelectFilter.png)
 
