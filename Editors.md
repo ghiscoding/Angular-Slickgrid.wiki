@@ -22,7 +22,11 @@
 **Note:** For the Float Editor, you can provide decimal places with your column definition, defaults to 0 decimal places (e.g. `editor: { params: { decimalPlaces: 2 }}`)
 
 ### Demo
+##### with plain javascript/jQuery
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/editor) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-editor.component.ts)
+
+##### with Angular Component
+[Demo](https://ghiscoding.github.io/Angular-Slickgrid/#/angular-components) / [Demo Client Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-angular.component.ts)
 
 ### How to use Inline Editors
 Simply call the `editor` in your column definition with the `Editors` you want, as for example (`editor: { model: Editors.text }`). Here is an example with a full column definition: 
