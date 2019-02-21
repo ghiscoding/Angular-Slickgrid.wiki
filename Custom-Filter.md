@@ -4,10 +4,14 @@
 - [Filter Complex Object](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filter-complex-object)
 
 ### Demo
+#### with plain javascript/jQuery
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/clientside) / [Demo Client Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-clientside.component.ts) / [Custom InputFilter.ts](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/custom-inputFilter.ts)
 
+#### with Angular Component
+[Demo](https://ghiscoding.github.io/Angular-Slickgrid/#/angular-components) / [Demo Client Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-angular.component.ts)
+
 ### Description
-You can also create your own Custom Filter with any html/css you want and/or jQuery library you wish to use. Angular template (component) are not supported at this point, if you wish to contribute on that end then I certainly accept PR (Pull Request). 
+You can also create your own Custom Filter with any html/css you want and/or jQuery library you wish to use. ~Angular template (component) are not supported at this point, if you wish to contribute on that end then I certainly accept PR (Pull Request).~ Latest version now supports Custom Editor with Angular Component, see [Example 22](https://ghiscoding.github.io/Angular-Slickgrid/#/angular-components)
 
 #### Limitations
 - as mentioned in the description, only html/css and/or jQuery libraries are supported.
