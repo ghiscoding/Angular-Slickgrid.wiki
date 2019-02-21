@@ -4,10 +4,10 @@
 - [Filter Complex Object](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filter-complex-object)
 
 ### Demo
-#### with plain javascript/jQuery
+##### with plain javascript/jQuery
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/clientside) / [Demo Client Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-clientside.component.ts) / [Custom InputFilter.ts](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/custom-inputFilter.ts)
 
-#### with Angular Component
+##### with Angular Component
 [Demo](https://ghiscoding.github.io/Angular-Slickgrid/#/angular-components) / [Demo Client Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-angular.component.ts)
 
 ### Description
