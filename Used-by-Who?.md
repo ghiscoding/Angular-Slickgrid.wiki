@@ -1,4 +1,4 @@
-So I'm curious in knowing who uses the `Angular-Slickgrid` and how you might have customized it. If you want to let us know your company name or project with a link, then feel free to add it to this list. 
+So I'm curious in knowing who uses the `Angular-Slickgrid` and how you might have customized it. If you want to let us know your company name, site and/or project with a link, then feel free to add it to this list. Thanks you. ⭐️ 
 
 ### Company or Project
 ##### _Add your company/project and optionally a link of where it's used_
