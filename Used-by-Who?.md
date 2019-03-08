@@ -6,4 +6,4 @@ So I'm curious in knowing who uses the `Angular-Slickgrid` and how you might hav
 
 
 ### Print screen
-##### _Optionally show the world how you customized your grid (not more than 2 per person please)_
+##### _Optionally show the world how you customized your grid_
