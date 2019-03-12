@@ -14,7 +14,7 @@
   - [`multiple-select.js` Options](/ghiscoding/Angular-Slickgrid/wiki/Editors#multiple-selectjs-options)
 - [Validators](/ghiscoding/Angular-Slickgrid/wiki/Editors#validators)
    - [Custom Validator](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-validator)
-- Use Angular Component in Editor, see this [post](/ghiscoding/Angular-Slickgrid/issues/77#issuecomment-436273821)
+- Disabling specific cell edit in Slick grid
 
 ## Inline Editors
 `Angular-Slickgrid` ships with a few default inline editors (checkbox, dateEditor, float, integer, text, longText, slider). You can see the full list [here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors). 
@@ -418,4 +418,29 @@ this.columnDefinition = [
     }
   }
 ];
+```
+
+## Disabling specific cell edit
+This can be answered by searching on Stack Overflow Stack Overflow and this is the best [answer](https://stackoverflow.com/questions/10491676/disabling-specific-cell-edit-in-slick-grid) found. 
+
+Based on that, the only difference in Angular-Slickgrid is that all SlickGrid event needs the `sg` prefix to differentiate SlickGrid Events (`sg` prefix) versus Angular-Slickgrid Events (`asg` prefix). More info can be found in this [Wiki - Grid & DataView Events](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events). 
+
+With that in mind and the code from the SO answer, we end up with the following code. 
+
+#### View
+```html
+    <angular-slickgrid gridId="grid1"
+      [columnDefinitions]="columnDefinitions"
+      [gridOptions]="gridOptions"
+      (sgOnBeforeEditCell)="verifyCellIsEditableBeforeEditing($event.detail.eventData, $event.detail.args)"
+      >
+    </angular-slickgrid>
+```
+
+#### Component
+```ts
+  verifyCellIsEditableBeforeEditing(e, args): boolean {
+    // your logic here should return true/false if it's editable or not
+    // args contains the dataContext and other Slickgrid arguments
+  }
 ```
