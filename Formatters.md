@@ -114,7 +114,7 @@ First of... Why can't we use Angular Component with Customer Formatters? Because
 ##### Examples
 - [Example 22](https://ghiscoding.github.io/Angular-Slickgrid/#/angular-components) | [Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-angular.component.ts#L155) | [animated gif](https://user-images.githubusercontent.com/643976/53061045-87346580-348a-11e9-95f3-dfe33be6e966.gif)
 
-In the [animated gif](https://user-images.githubusercontent.com/643976/53061045-87346580-348a-11e9-95f3-dfe33be6e966.gif), you can see the 3rd column is using `asyncPostRender` and before it gets rendered we show 3 dots (...), and if you look carefully you can see them being rendered before the actual result, it's not very long but it's visible. 
+In the [animated gif](https://user-images.githubusercontent.com/643976/53061045-87346580-348a-11e9-95f3-dfe33be6e966.gif), you can see the 3rd column is using `asyncPostRender` and before it gets rendered we show 3 dots (...), and if you look carefully you can see them being rendered before the actual result, it's short but it is visible. 
 
 ## UI Sample
 ![Default Slickgrid Example](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/screenshots/formatters.png)
