@@ -3,7 +3,7 @@
 - [Extra Params/Arguments](/ghiscoding/Angular-Slickgrid/wiki/Formatters#extra-argumentsparams)
 - [Custom Formatter](/ghiscoding/Angular-Slickgrid/wiki/Formatters#custom-formatter)
 - [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Formatters#ui-sample)
-- [Using Angular Component with AsyncPostRenderer]()
+- [Using Angular Component with AsyncPostRenderer](/ghiscoding/Angular-Slickgrid/wiki/Formatters#using-angular-component-with-asyncpostrenderer)
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/formatter) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-formatter.component.ts)
@@ -87,7 +87,7 @@ You could also create your own custom `Formatter` by simply following the struct
 export type Formatter = (row: number, cell: number, value: any, columnDef: Column, dataContext: any, grid?: any) => string | FormatterResultObject;
 ```
 
-#### FormatterResultObject
+### FormatterResultObject
 The most common return result of a Formatter is a `string` but you could also use the `FormatterResultObject` which is an object with the following signature
 ```ts
 export interface FormatterResultObject {
@@ -98,17 +98,17 @@ export interface FormatterResultObject {
 }
 ```
 
-#### Example of a Custom Formatter
+### Example of a Custom Formatter
 For example, we will use `Font-Awesome` with a `boolean` as input data, and display a (fire) icon when `True` or a (snowflake) when `False`. This custom formatter is actually display in the [UI sample](/ghiscoding/Angular-Slickgrid/wiki/Formatters#ui-sample) shown below.
 ```ts
 // create a custom Formatter with the Formatter type
 const myCustomCheckboxFormatter: Formatter = (row: number, cell: number, value: any, columnDef: Column, dataContext: any, grid?: any) =>
   value ? `<i class="fa fa-fire" aria-hidden="true"></i>` : '<i class="fa fa-snowflake-o" aria-hidden="true"></i>';
 ```
-#### More Complex Example
+### More Complex Example
 If you need to add more complex logic to a `Formatter`, you can take a look at the [percentCompleteBar](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/formatters/percentCompleteBarFormatter.ts) `Formatter` for more inspiration.
 
-#### Using Angular Component with `asyncPostRenderer`
+### Using Angular Component with `asyncPostRenderer`
 First of... Why can't we use Angular Component with Customer Formatters? Because of how Angular is built, it requires a full cycle for the component to be rendered with data, however SlickGrid Formatter requires only string output and it must be right away (synchronous) and Angular Component can only be returned in an async fashion (you could return it right away but the data won't be populated). That is the reason that it's not doable with a Formatter, however SlickGrid offers `asyncPostRender` which is similar to a Formatter and works in an async fashion. So that works, but it has some drawback, since it's async, it is slightly slower to render (you might visually see it rendering on the screen). All that to say, regular Formatters with jQuery and/or HTML is still the preferred way (at least to me)... but hey, if you really wish to use Angular Component, well then it's possible, just remember it's async though and slightly slower to render. 
 
 ##### Examples
