@@ -116,7 +116,7 @@ And finally use it your code, for example let's create a `grid-basic.component.h
 ```
 
 ### 5. Install/Setup `ngx-translate` for Localization
-Angular-Slickgrid requires `ngx-translate` since it is dependency and is required to be installed and setup. Please read the [Wiki - Localization](/ghiscoding/Angular-Slickgrid/wiki/Localization).
+Angular-Slickgrid requires `ngx-translate` since it is dependency and is **mandatory**. It is **required** to be installed and **setup** properly. Please read the [Wiki - Localization](/ghiscoding/Angular-Slickgrid/wiki/Localization).
 
 #### Important note about `ngx-translate`
 Depending on the Angular version you use, you might need to choose a different version, see more info [here](/ghiscoding/Angular-Slickgrid/wiki/HOWTO---Step-by-Step#important-note-about-ngx-translate)
