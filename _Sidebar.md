@@ -23,6 +23,7 @@
         * [AutoComplete Filter](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter)
         * [Custom Filter](/ghiscoding/Angular-Slickgrid/wiki/Custom-Filter)
         * [Styling Filled Filters](/ghiscoding/Angular-Slickgrid/wiki/Styling-Filled-Filters)
+        * [Single Search Filter](/ghiscoding/Angular-Slickgrid/wiki/Single-Search-Filter)
 * [Global Grid Options](/ghiscoding/Angular-Slickgrid/wiki/Global-Options)
 * [Localization (i18n)](/ghiscoding/Angular-Slickgrid/wiki/Localization)
     * [Component Sample](/ghiscoding/Angular-Slickgrid/wiki/Localization---Component-Sample)
