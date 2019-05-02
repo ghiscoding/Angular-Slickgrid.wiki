@@ -41,6 +41,7 @@ this.columnDefinitions = [
     exportWithFormatter: true 
   },
 ];
+
 this.gridOptions = {
   enableExcelCopyBuffer: true,
 };
@@ -52,6 +53,7 @@ this.columnDefinitions = [
   { id: 'start', name: 'Start', field: 'start', formatter: Formatters.dateIso },
   { id: 'finish', name: 'Finish', field: 'finish', formatter: Formatters.dateIso },
 ];
+
 this.gridOptions = {
   enableExcelCopyBuffer: true,
   exportOptions: {
@@ -73,6 +75,7 @@ this.columnDefinitions = [
     sanitizeDataExport: true 
   }
 ];
+
 this.gridOptions = {
   enableExcelCopyBuffer: true
 };
@@ -83,6 +86,7 @@ this.gridOptions = {
 this.columnDefinitions = [
   { id: 'title', name: 'Title', field: 'id', formatter: Formatters.bold }
 ];
+
 this.gridOptions = {
   enableExcelCopyBuffer: true,
   exportOptions: {
