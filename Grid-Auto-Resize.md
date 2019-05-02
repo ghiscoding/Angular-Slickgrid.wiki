@@ -2,7 +2,6 @@
 Almost all grids from the demos are using the auto-resize feature, and the feature does what its name suggest, it resizes the grid to fill entirely within the container it is contained. It also automatically resizes when the user changes its browser size. 
 
 ### Demo
-#### with Inline Editor
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/formatter) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-formatter.component.ts)
 
 ### Usage
