@@ -17,9 +17,9 @@ import { AngularSlickgridModule } from 'angular-slickgrid';
       enablePagination: true,
       enableRowSelection: true,
       enableTranslate: true,
-      /*...*/
+      //...
     }),
-    /*...*/
+    //...
   ],
   providers: [ /*...*/ ]
 });
