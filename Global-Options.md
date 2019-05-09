@@ -19,7 +19,6 @@ import { AngularSlickgridModule } from 'angular-slickgrid';
       enableTranslate: true,
       //...
     }),
-    //...
   ],
   providers: [ /*...*/ ]
 });
