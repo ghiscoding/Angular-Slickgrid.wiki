@@ -4,7 +4,7 @@ You might find yourself re-using the same configurations over and over, in that 
 import { AngularSlickgridModule } from 'angular-slickgrid';
 
 @NgModule({
-  declarations: [ ... ],
+  declarations: [ /*...*/ ],
   imports: [
     AngularSlickgridModule.forRoot({
       enableAutoResize: true,
@@ -17,11 +17,11 @@ import { AngularSlickgridModule } from 'angular-slickgrid';
       enablePagination: true,
       enableRowSelection: true,
       enableTranslate: true,
-      ...
+      /*...*/
     }),
-    ...
+    /*...*/
   ],
-  providers: [ ... ]
+  providers: [ /*...*/ ]
 });
 
 export class AppModule { }
