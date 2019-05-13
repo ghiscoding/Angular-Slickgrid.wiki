@@ -148,3 +148,22 @@ export class GridBasicComponent implements OnInit {
 
 ## Animated Gif Demo
 ![](https://user-images.githubusercontent.com/643976/50624023-d5e16c80-0ee9-11e9-809c-f98967953ba4.gif)
+
+## Autocomplete - force user input
+If you want to add the autocomplete functionality but want the user to be able to input a new option, then follow the example below:
+
+```javascript
+ {
+        id: 'area',
+        name: 'Area',
+        field: 'area',
+        type: FieldType.string,
+        editor: {
+          model: Editors.autoComplete,
+          editorOptions: {
+            forceUserInput: true,
+            source: this.areas, // add here the array
+          }
+        }
+      },
+```
