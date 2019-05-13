@@ -149,7 +149,7 @@ export class GridBasicComponent implements OnInit {
 ## Animated Gif Demo
 ![](https://user-images.githubusercontent.com/643976/50624023-d5e16c80-0ee9-11e9-809c-f98967953ba4.gif)
 
-## Autocomplete - force user input
+## Autocomplete - force user input (v2.6.0+)
 If you want to add the autocomplete functionality but want the user to be able to input a new option, then follow the example below:
 
 ```javascript
