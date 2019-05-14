@@ -162,9 +162,11 @@ If you want to add the autocomplete functionality but want the user to be able t
         editor: {
           model: Editors.autoComplete,
           editorOptions: {
+            minLength: 0,
             forceUserInput: true,
             source: this.areas, // add here the array
           }
         }
       },
 ```
+You can also use the `minLength` to limit the autocomplete text to `0` characters or more, the default number is `3`.
