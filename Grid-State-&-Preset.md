@@ -48,7 +48,7 @@ import { GridState } from 'angular-slickgrid';
 export class GridDemoComponent {
   angularGrid: AureliaGridInstance;
 
-  angularGridReady(angularGrid: any) {
+  angularGridReady(angularGrid: AngularGridInstance) {
     this.angularGrid = angularGrid;
   }
 
