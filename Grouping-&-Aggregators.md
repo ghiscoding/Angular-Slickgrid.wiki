@@ -56,7 +56,7 @@ export class GridGroupingComponent implements OnInit, OnDestroy {
   gridOptions: GridOption;
   dataviewObj: any;
 
-  angularGridReady(angularGrid: any) {
+  angularGridReady(angularGrid: AngularGridInstance) {
     this.angularGrid = angularGrid;
     this.gridObj = angularGrid.slickGrid;
     this.dataViewObj = angularGrid.dataView;
