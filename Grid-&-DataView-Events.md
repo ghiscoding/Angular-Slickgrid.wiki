@@ -29,7 +29,7 @@ Hook yourself to the Changed event of the bindable grid object.
 
 ```javascript
 export class GridEditorComponent {
-  angularGridReady(angularGrid: any) {
+  angularGridReady(angularGrid: AngularGridInstance) {
     this.angularGrid = angularGrid;
 
     // the Angular Grid Instance exposes both Slick Grid & DataView objects
@@ -167,7 +167,7 @@ export class MyApp {
   dataViewObj: any;
 
 
-  angularGridReady(angularGrid: any) {
+  angularGridReady(angularGrid: AngularGridInstance) {
     this.angularGrid = angularGrid;
     this.gridObj = angularGrid.slickGrid;
     this.dataViewObj = angularGrid.dataView;
