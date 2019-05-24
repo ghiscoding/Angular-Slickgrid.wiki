@@ -3,6 +3,7 @@
 #### Index
 - [Using `collection` or `collectionAsync`](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter#using-collection-or-collectionasync)
 - [Using Remote API](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter#using-external-remote-api)
+- [Force User Input](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter#autocomplete---force-user-input)
 - [Animated Gif Demo](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter#animated-gif-demo)
 
 ### Demo
@@ -145,10 +146,6 @@ export class GridBasicComponent implements OnInit {
   }
 }
 ```
-
-## Animated Gif Demo
-![](https://user-images.githubusercontent.com/643976/50624023-d5e16c80-0ee9-11e9-809c-f98967953ba4.gif)
-
 ## Autocomplete - force user input
 ##### Requires version `2.6.0+`
 If you want to add the autocomplete functionality but want the user to be able to input a new option, then follow the example below:
@@ -170,3 +167,6 @@ If you want to add the autocomplete functionality but want the user to be able t
       },
 ```
 You can also use the `minLength` to limit the autocomplete text to `0` characters or more, the default number is `3`.
+
+## Animated Gif Demo
+![](https://user-images.githubusercontent.com/643976/50624023-d5e16c80-0ee9-11e9-809c-f98967953ba4.gif)
