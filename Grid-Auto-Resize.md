@@ -36,7 +36,7 @@ There are multiple options you can pass to the `autoResize` in the Grid Options,
 ### Global `autoResize` options
 If you always use the same configuration over and over (for example your container is always the same name), then I suggest you to look at the [Global Options](/ghiscoding/Angular-Slickgrid/wiki/Global-Options). This is the recommended way of using the auto-resize. 
 
-### Delay Resize
+### Delay a Grid Resize
 Note that you can also delay the resize via the 1st argument to the `resizeGrid()` call.
 ```ts
   openSidebar() {
