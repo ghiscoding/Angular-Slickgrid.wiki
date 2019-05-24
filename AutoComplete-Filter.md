@@ -1,9 +1,7 @@
-##### Requires version `2.1.3+`
-
 #### Index
 - [Using `collection` or `collectionAsync`](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter#using-collection-or-collectionasync)
 - [Using Remote API](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter#using-external-remote-api)
-- [Force User Input](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter#autocomplete---force-user-input)
+- [Force User Input](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter#autocomplete---force-user-input) (_Requires version `2.1.3+`_)
 - [Animated Gif Demo](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter#animated-gif-demo)
 
 ### Demo
