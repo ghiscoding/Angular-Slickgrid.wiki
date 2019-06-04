@@ -1,4 +1,5 @@
 ##### index
+- [Global Options](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#global-autoresize-options)
 - [Delay a Grid Resize](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#delay-a-grid-resize)
 - [Last Resize Dimension](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#last-resize-dimensions)
 - [Pause Resizer](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#pause-the-resizer-when-auto-resize-is-enabled)
