@@ -444,3 +444,37 @@ With that in mind and the code from the SO answer, we end up with the following 
     // args contains the dataContext and other Slickgrid arguments
   }
 ```
+
+### Editors on Mobile Phone
+If your grid uses the `autoResize` and you use Editors in your grid on a mobile phone, Android for example, you might have undesired behaviors. It might call a grid resize (and lose input focus) since the touch keyboard appears. This in term, is a bad user experience to your user, but there is a way to avoid this, you could use the `pauseResizer`
+
+##### View
+```
+<div id="grid1">
+   <angular-slickgrid gridId="grid1"
+         [columnDefinitions]="columnDefinitions"
+         [gridOptions]="gridOptions"
+         [dataset]="dataset"
+         (sgOnBeforeEditCell)="onBeforeEditCell($event)"
+         (sgOnBeforeCellEditorDestroy)="onAfterEditCell($event)"
+         (onAngularGridCreated)="angularGridReady($event)">
+   </angular-slickgrid>
+</div>
+```
+##### Component
+```
+ angularGridReady(angularGrid: AngularGridInstance) {
+    this.angularGrid = angularGrid;
+  }
+
+  onAfterEditCell($event) {
+    // resume autoResize feature,  and after leaving cell editing mode
+    // force a resize to make sure the grid fits the current dimensions
+    this.angularGrid.resizerService.pauseResizer(false);    
+    this.angularGrid.resizerService.resizeGrid();
+  }
+
+  onBeforeEditCell($event) {
+    this.angularGrid.resizerService.pauseResizer(true);
+  }
+```
