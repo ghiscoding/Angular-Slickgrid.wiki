@@ -52,7 +52,7 @@ export class GridBasicComponent implements OnInit {
     };
 
     // add the item to the grid
-    this.angularGrid.gridService.addItemToDatagrid(newItem);
+    this.angularGrid.gridService.addItem(newItem);
   }
 }
 ```
@@ -92,10 +92,10 @@ export class GridBasicComponent implements OnInit {
 
   removeItem(itemId: number | string) {
     // remove the item from the grid
-    this.angularGrid.gridService.deleteDataGridItemById(itemId);
+    this.angularGrid.gridService.deleteItemById(itemId);
 
     // or multiple Ids passed as an array (number or string)
-    // this.angularGrid.gridService.deleteDataGridItemByIds([1, 2]); // e.g. remove user id 1 and 2
+    // this.angularGrid.gridService.deleteItemByIds([1, 2]); // e.g. remove user id 1 and 2
   }
 }
 ```
@@ -123,7 +123,7 @@ export class GridBasicComponent implements OnInit {
   }
 
   updateItem(upItem) {
-    this.angularGrid.gridService.updateDataGridItem(upItem);
+    this.angularGrid.gridService.updateItem(upItem);
   }
 }
 ```
