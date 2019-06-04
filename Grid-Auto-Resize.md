@@ -3,6 +3,7 @@
 - [Delay a Grid Resize](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#delay-a-grid-resize)
 - [Last Resize Dimension](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#last-resize-dimensions)
 - [Pause Resizer](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#pause-the-resizer-when-auto-resize-is-enabled)
+- [Troubleshooting](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#troubleshooting)
 
 ### Description
 Almost all grids from the demos are using the auto-resize feature, and the feature does what its name suggest, it resizes the grid to fill entirely within the container it is contained. It also automatically resizes when the user changes its browser size. 
