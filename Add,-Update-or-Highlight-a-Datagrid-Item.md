@@ -159,7 +159,7 @@ export class GridBasicComponent implements OnInit {
 }
 ```
 
-### CRUD Option Flags
+### CRUD Default Option Flags
 All the CRUD methods have default option flags that can be changed which will do certain actions. The default option flags are the following for each of the CRUD method (upsert will use the flags of the insert or the update depending on which method it calls).
 ```ts
 const GridServiceDeleteOptionDefaults: GridServiceDeleteOption = { triggerEvent: true };
