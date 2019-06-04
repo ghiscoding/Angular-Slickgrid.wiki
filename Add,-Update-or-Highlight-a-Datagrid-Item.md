@@ -14,7 +14,8 @@ When working with the grid, you might want to Add / Update or Hightlight an item
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/additem) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-additem.component.ts)
 
-## Add an Item (row)
+## CRUD Methods
+### Add an Item (row)
 Please note that you need to provide the `id` by yourself and remember that it has to be **unique**, else the `Slickgrid DataView` will throw you an error in the console.
 
 ##### View
@@ -57,7 +58,7 @@ export class GridBasicComponent implements OnInit {
 }
 ```
 
-## Delete an Item (row)
+### Delete an Item (row)
 To delete a row, you need to provide the object `id` to delete and the method will find it in the grid and remove it from the grid. Also please note that it's only deleting from the grid (by removing it from the DataView), it won't remove it from your database. 
 
 ##### View
@@ -100,7 +101,7 @@ export class GridBasicComponent implements OnInit {
 }
 ```
 
-## Update an Item (row)
+### Update an Item (row)
 Updating an item is very similar to adding an item. It does not require you to know the row number, it will try to find it by itself (it uses the "id" for that). 
 
 ##### Component
@@ -127,6 +128,45 @@ export class GridBasicComponent implements OnInit {
   }
 }
 ```
+
+
+
+### Upsert an Item (row)
+Upsert will do an Insert when not found or update if it found the item already exist in the grid. 
+
+##### Component
+```javascript
+import { Component, OnInit, Injectable } from '@angular/core';
+import { AngularGridInstance } from 'angular-slickgrid';
+
+@Injectable()
+export class GridBasicComponent implements OnInit {
+  columnDefinitions: Column[];
+  gridOptions: GridOption;
+  dataset: any[];
+
+  angularGridReady(angularGrid: AngularGridInstance) {
+    this.angularGrid = angularGrid;
+  }
+
+  ngOnInit(): void {
+    this.columnDefinitions = [];
+  }
+
+  updateItem(upItem) {
+    this.angularGrid.gridService.upsertItem(upItem);
+  }
+}
+```
+
+### CRUD Option Flags
+All the CRUD methods have default option flags that can be changed which will do certain actions. The default option flags are the following for each of the CRUD method (upsert will use the flags of the insert or the update depending on which method it calls).
+```ts
+const GridServiceDeleteOptionDefaults: GridServiceDeleteOption = { triggerEvent: true };
+const GridServiceInsertOptionDefaults: GridServiceInsertOption = { highlightRow: true, resortGrid: false, selectRow: false, triggerEvent: true };
+const GridServiceUpdateOptionDefaults: GridServiceUpdateOption = { highlightRow: true, selectRow: false, triggerEvent: true };
+```
+
 
 ## Highlight a row item
 Highlighting a row is customizable with SASS, you can change the highlighted color and/or animation by changing the [SASS variables](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/_variables.scss) `$row-highlight-background-color` and/or `$row-highlight-fade-animation`
