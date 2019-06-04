@@ -60,6 +60,39 @@ async openSidebar() {
 }
 ```
 
+### Pause the resizer (when auto-resize is enabled)
+User can pause the resizer at any time and later resume the auto-resize. This might be useful in some use case, for example if you don't want the grid to resize after a certain event, you can pause the resizer before the action. 
+
+##### View
+```html
+  <button class="btn btn-default btn-sm"
+    (click)="togglePauseResizer()">
+    Pause auto-resize: <b>{{resizerPaused}}</b>
+  </button>
+
+  <angular-slickgrid gridId="grid2"
+    [columnDefinitions]="columnDefinitions"
+    [gridOptions]="gridOptions"
+    [dataset]="dataset"
+    (onAngularGridCreated)="angularGridReady($event)">
+  </angular-slickgrid>
+```
+
+##### Component
+```ts
+export class MyComponent {
+  resizerPaused = false;
+
+  angularGridReady(angularGrid: AngularGridInstance) {
+    this.angularGrid = angularGrid;
+  }
+
+  togglePauseResizer() {
+    this.resizerPaused = !this.resizerPaused;
+    this.angularGrid.resizerService.pauseResizer(this.resizerPaused);
+  }
+}
+
 ## Troubleshooting
 ### Why is my grid not resizing?
 1. Have you put your grid in a `<div>` container referenced in your `autoResize` grid options?
