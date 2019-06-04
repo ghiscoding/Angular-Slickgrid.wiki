@@ -1,9 +1,11 @@
 ##### updated doc to `1.x` version
 
 #### index
-- [Add Item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item#add-an-item-row)
-- [Delete Item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item#delete-an-item-row)
-- [Update Item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item#update-an-item-row)
+- CRUD Methods
+  - [Add Item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item#add-an-item-row)
+  - [Delete Item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item#delete-an-item-row)
+  - [Update Item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item#update-an-item-row)
+  - [Default Option Flags](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item#crud-default-option-flags)
 - [Highlight a Row](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item#highlight-a-row-item)
 
 ### Description
