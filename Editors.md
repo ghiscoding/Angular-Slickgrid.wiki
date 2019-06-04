@@ -15,6 +15,7 @@
 - [Validators](/ghiscoding/Angular-Slickgrid/wiki/Editors#validators)
    - [Custom Validator](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-validator)
 - [Disabling specific cell Edit](/ghiscoding/Angular-Slickgrid/wiki/Editors#disabling-specific-cell-edit)
+- [Editors on Mobile Phone](/ghiscoding/Angular-Slickgrid/wiki/Editors#editors-on-mobile-phone)
 
 ## Inline Editors
 `Angular-Slickgrid` ships with a few default inline editors (checkbox, dateEditor, float, integer, text, longText, slider). You can see the full list [here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors). 
