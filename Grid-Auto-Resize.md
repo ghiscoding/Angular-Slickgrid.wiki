@@ -1,4 +1,5 @@
 ##### index
+- [Last Resize Dimension](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#last-resize-dimensions)
 - [Pause Resizer](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#pause-the-resizer-when-auto-resize-is-enabled)
 
 ### Description
@@ -95,6 +96,7 @@ export class MyComponent {
     this.angularGrid.resizerService.pauseResizer(this.resizerPaused);
   }
 }
+```
 
 ## Troubleshooting
 ### Why is my grid not resizing?
