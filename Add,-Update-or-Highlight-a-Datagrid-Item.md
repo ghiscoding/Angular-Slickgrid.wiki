@@ -132,8 +132,6 @@ export class GridBasicComponent implements OnInit {
 }
 ```
 
-
-
 ### Upsert an Item (row)
 Upsert will do an Insert when not found or update if it found the item already exist in the grid. 
 
@@ -169,7 +167,6 @@ const GridServiceDeleteOptionDefaults: GridServiceDeleteOption = { triggerEvent:
 const GridServiceInsertOptionDefaults: GridServiceInsertOption = { highlightRow: true, resortGrid: false, selectRow: false, triggerEvent: true };
 const GridServiceUpdateOptionDefaults: GridServiceUpdateOption = { highlightRow: true, selectRow: false, triggerEvent: true };
 ```
-
 
 ## Highlight a row item
 Highlighting a row is customizable with SASS, you can change the highlighted color and/or animation by changing the [SASS variables](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/_variables.scss) `$row-highlight-background-color` and/or `$row-highlight-fade-animation`
