@@ -128,15 +128,15 @@ export class MyComponent implements OnInit {
 
         // define all the on Event callbacks
         preProcess: () => this.displaySpinner(true),
-        process: (query) => this.getCustomerApiCall(query),
+        process: (query) => this.getAllCustomers(query),
         postProcess: (response) => this.displaySpinner(false)
       }
     };
   }
 
   // Web API call
-  getCustomerApiCall(graphqlQuery) {
-    return this.http.get(`/api/getCustomers?${graphqlQuery}`).toPromise();
+  getAllCustomers(graphqlQuery) {
+    return this.http.post('/api/customers', { query: graphqlQuery });
   }
 ```
 
