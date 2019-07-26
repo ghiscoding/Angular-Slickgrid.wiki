@@ -25,8 +25,10 @@
         * [Styling Filled Filters](/ghiscoding/Angular-Slickgrid/wiki/Styling-Filled-Filters)
         * [Single Search Filter](/ghiscoding/Angular-Slickgrid/wiki/Single-Search-Filter)
 * [Global Grid Options](/ghiscoding/Angular-Slickgrid/wiki/Global-Options)
-* [Localization (i18n)](/ghiscoding/Angular-Slickgrid/wiki/Localization)
-    * [Component Sample](/ghiscoding/Angular-Slickgrid/wiki/Localization---Component-Sample)
+* Localization
+    * [with Custom Locales](/ghiscoding/Angular-Slickgrid/wiki/Localization-with-Custom-Locales)
+    * [with ngx-translate](/ghiscoding/Angular-Slickgrid/wiki/Localization)
+       * [Component Sample](/ghiscoding/Angular-Slickgrid/wiki/Localization---Component-Sample)
 * Grid Functionalities
     * [Auto-Resize](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize)
     * [On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
