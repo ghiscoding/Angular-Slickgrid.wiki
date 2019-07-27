@@ -1,3 +1,3 @@
-###### Requires version `2.4.10+`
+###### Requires version `2.4.0+`
 
 ... coming soon
