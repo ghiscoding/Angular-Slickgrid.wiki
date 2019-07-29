@@ -45,5 +45,21 @@ This will literally configure Custom Locales for the entire project, so if you w
 ##### Through the Grid Option of any grid 
 You can alternatively provide Custom Locales through any grid declaration through the `locales` Grid Options (it's the same as the global one, except that it's per grid)
 
+```ts
+import { localeFrench } from 'locales/fr';
+
+export class MyGridComponent {
+  prepareGrid() {
+    this.columnDefinitions = [ /* ... */ ];
+    this.gridOptions = {
+      enableAutoResize: true,
+      
+      // provide Custom Locale to this grid only
+      locales: localeFrench
+    };
+  }
+}
+```
+
 #### 3. Use the lib (without ngx-translate) 
 There's nothing else to do, just use the library without defining or providing TranslateService and you're good to go. Read through the Wiki of the [HOWTO](https://github.com/ghiscoding/angular-slickgrid/wiki/HOWTO---Step-by-Step) for basic grid samples.
