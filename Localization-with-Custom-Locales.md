@@ -51,6 +51,7 @@ import { localeFrench } from 'locales/fr';
 export class MyGridComponent {
   prepareGrid() {
     this.columnDefinitions = [ /* ... */ ];
+
     this.gridOptions = {
       enableAutoResize: true,
       
