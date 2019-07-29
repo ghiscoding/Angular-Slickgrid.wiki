@@ -33,8 +33,9 @@ This will literally configure Custom Locales for the entire project, so if you w
   imports: [
     AngularSlickgridModule.forRoot({
       // add any Global Grid Options/Config you might want
+
       // Provide a custom locales set
-      // locales: localeFrench, 
+      locales: localeFrench, 
     })
   ]
 });
