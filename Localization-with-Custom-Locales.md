@@ -7,6 +7,8 @@ Most of example that you will find across this library were made with `ngx-trans
 [Demo Component](https://github.com/ghiscoding/angular-slickgrid-demos/tree/master/bootstrap3-demo-with-locales)
 
 ## Installation
+There are 2 ways of using and defining Custom Locales, see below on how to achieve that.
+
 ### 1. Define your Custom Locales
 #### English Locale
 English is the default, if that is the locale you want to use then there's nothing to do, move along...
