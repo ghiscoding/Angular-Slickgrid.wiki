@@ -99,7 +99,6 @@ this.columnDefinitions = [
     filter: {
        collection: [ { value: '', label: '' }, { value: true, labelKey: 'TRUE' }, { value: false, label: 'FALSE' } ],
        model: Filters.singleSelect,
-       searchTerms: [], // default selection
    }
 ];
 ```
@@ -141,7 +140,6 @@ this.columnDefinitions = [
          value: 'customValue'
        },
        model: Filters.multipleSelect,
-       searchTerms: [], // default selection
    }
 ];
 ```
@@ -171,7 +169,6 @@ this.columnDefinitions = [
          value: 'customValue'
        },
        enableTranslateLabel: true,
-       searchTerms: [], // default selection
        model: Filters.multipleSelect,
    }
 ];
