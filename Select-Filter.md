@@ -78,13 +78,30 @@ this.gridOptions = {
 
 ### Default Search Term(s)
 If you want to load the grid with certain default filter(s), you can use the following optional property:
-- ~`searchTerms` (array of values)~
+- `searchTerms` (array of values)
 
 #### Note
-This property will be deprecated in the near future in favor to the more powerful `presets` grid options, please refer to the [Grid State & Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#grid-presets) for more info.
+Even though the option of `searchTerms` it is much better to use the more powerful `presets` grid options, please refer to the [Grid State & Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#grid-presets) for more info.
 
 **NOTE**
-If you also have `presets` in the grid options, then your `searchTerms` will be ignored since `presets` have higher priority over `searchTerms`. See [Grid State & Grid Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset) from more info.
+If you also have `presets` in the grid options, then your `searchTerms` will be ignored completely (even if it's a different column) since `presets` have higher priority over `searchTerms`. See [Grid State & Grid Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset) from more info.
+
+#### Sample
+```ts
+// define you columns, in this demo Effort Driven will use a Select Filter
+this.columnDefinitions = [
+  { id: 'title', name: 'Title', field: 'title' },
+  { id: 'description', name: 'Description', field: 'description', filterable: true },
+  { id: 'effort-driven', name: 'Effort Driven', field: 'effortDriven',
+    type: FieldType.boolean,
+    filterable: true,
+    filter: {
+       collection: [ { value: '', label: '' }, { value: true, label: 'true' }, { value: false, label: 'false' } ],
+       model: Filters.multipleSelect,
+       searchTerms: [true],
+   }
+];
+```
 
 ### How to add Translation?
 #### LabelKey
