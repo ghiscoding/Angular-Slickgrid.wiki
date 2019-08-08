@@ -58,7 +58,6 @@ this.columnDefinitions = [
     filter: {
        collection: [ { value: '', label: '' }, { value: true, label: 'true' }, { value: false, label: 'false' } ],
        model: Filters.multipleSelect,
-       searchTerms: [], // default selection
 
        // you can add "multiple-select" plugin options like styling the first row
        filterOptions: {
@@ -79,9 +78,10 @@ this.gridOptions = {
 
 ### Default Search Term(s)
 If you want to load the grid with certain default filter(s), you can use the following optional property:
-- `searchTerms` (array of values)
+- ~`searchTerms` (array of values)~
 
-It is preferable to use this property only when intending to have default search term(s) when loading the grid.
+#### Note
+This property will be deprecated in the near future in favor to the more powerful `presets` grid options, please refer to the [Grid State & Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#grid-presets) for more info.
 
 **NOTE**
 If you also have `presets` in the grid options, then your `searchTerms` will be ignored since `presets` have higher priority over `searchTerms`. See [Grid State & Grid Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset) from more info.
