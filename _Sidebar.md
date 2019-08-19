@@ -21,6 +21,7 @@
         * [Select Filter (dropdown)](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter)
         * [Compound Filters](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters)
         * [AutoComplete Filter](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter)
+        * [Range Filters](/ghiscoding/Angular-Slickgrid/wiki/Range-Filters)
         * [Custom Filter](/ghiscoding/Angular-Slickgrid/wiki/Custom-Filter)
         * [Styling Filled Filters](/ghiscoding/Angular-Slickgrid/wiki/Styling-Filled-Filters)
         * [Single Search Filter](/ghiscoding/Angular-Slickgrid/wiki/Single-Search-Filter)
