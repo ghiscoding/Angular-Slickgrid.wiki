@@ -1,4 +1,4 @@
-##### Requires at least version `2.13.x`
+##### Requires at least version `2.10.x`
 
 #### Index
 - [Using an Inclusive Range](/ghiscoding/Angular-Slickgrid/wiki/Range-Filters#using-an-inclusive-range-default-is-exclusive)
