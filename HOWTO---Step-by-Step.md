@@ -115,14 +115,10 @@ And finally use it your code, for example let's create a `grid-basic.component.h
 </div>
 ```
 
-### 5. Install/Setup `ngx-translate` for Localization
-Angular-Slickgrid requires `ngx-translate` since it is dependency and is **mandatory**. It is **required** to be installed and **setup** properly. Please read the [Wiki - Localization](/ghiscoding/Angular-Slickgrid/wiki/Localization).
-
-#### Important note about `ngx-translate`
-Depending on the Angular version you use, you might need to choose a different version, see more info [here](/ghiscoding/Angular-Slickgrid/wiki/HOWTO---Step-by-Step#important-note-about-ngx-translate)
-
-#### But I'm not using any locales, what then?
-You still need to do the minimal setup, which is described in the [Wiki - minimal setup](/ghiscoding/Angular-Slickgrid/wiki/Localization#minimal-installation-when-only-using-1-locale-like-english)
+### 5. Install/Setup `ngx-translate` for Localization (optional) 
+To provide locales other than English (default locale), you have 2 options that you can go with. If you only use English, there is nothing to do (you can still change some of the texts in the grid via option 1.) 
+1. Using [Custom Locale](/ghiscoding/Angular-Slickgrid/wiki/Localization-with-Custom-Locales), that is when you use **only 1** locale (other thank English)... this is a new feature starting from version `2.10.0` and up.
+2. Using [Localization with I18N](/ghiscoding/Angular-Slickgrid/wiki/Localization), that is when you want to use multiple locales dynamically. 
 
 ### 6. Create a basic grid
 and then configure the Column Definitions, Grid Options and pass a Dataset to the grid:
