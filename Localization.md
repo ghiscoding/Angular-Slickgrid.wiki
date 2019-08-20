@@ -19,9 +19,10 @@ npm install @ngx-translate/http-loader@2.0.0 # change to the version that works 
 ```
 
 ### Minimal installation (~even if you are not using any other locales~)
-Actually, this is no longer true, if you use only 1 locale, you can now disregard `ngx-translate` completely, head over to the new [Wiki - Providing Custom Locale](/ghiscoding/Angular-Slickgrid/wiki/Localization-with-Custom-Locales)
-#### If you are only using 1 locale, you still need to import/configure `ngx-translate` to use `Angular-Slickgrid`
-Since `ngx-translate` is now a dependency of `Angular-Slickgrid`, you will need to add `ngx-translate` to your bundle and import/configure it in your App Module. The minimum setup is the following:
+~#### If you are only using 1 locale, you still need to import/configure `ngx-translate` to use `Angular-Slickgrid`~
+~Since `ngx-translate` is now a dependency of `Angular-Slickgrid`, you will need to add `ngx-translate` to your bundle and import/configure it in your App Module. The minimum setup is the following:~
+
+Actually, this is no longer true, if you use only 1 locale, you can now disregard `ngx-translate` completely, head over to the new [Wiki - Providing Custom Locale](/ghiscoding/Angular-Slickgrid/wiki/Localization-with-Custom-Locales). But if you still wish to install the minimum installation to get `ngx-translate` then continue the reading.
 
 ##### Install NPM package
 ```javascript
