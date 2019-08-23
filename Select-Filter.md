@@ -351,6 +351,28 @@ this.columnDefinitions = [
 ];
 ```
 
+#### Using Async Load when Collection is inside an Object Property with `collectionInsideObjectProperty`
+What if my collection is not directly available in the response, but instead is inside a property of the response object? For that you can use `collectionInsideObjectProperty`
+
+```javascript
+this.columnDefinitions = [
+    {
+    id: 'prerequisites', name: 'Prerequisites', field: 'prerequisites',
+    filterable: true,
+    filter: {
+      model: Filters.multipleSelect,
+      
+      // this async call will return the collection inside the response object in this format
+      // { data: { myCollection: [ /*collection*/ ] } }
+      collectionAsync: this.http.get<{ value: string; label: string; }[]>('api/data/pre-requisites'),
+      collectionOptions: {
+        collectionInsideObjectProperty: 'data.myCollection' // with/without dot notation
+      }
+    }
+  }
+];
+```
+
 #### Modifying the collection afterward
 If you want to modify the `collection` afterward (can be `collection` or even `collectionAsync`), you will need to advise Angular-Slickgrid about the change via a `.next(newCollection)` call on a `Subject`. We need to do this because Filter(s) are shown at all time and we need to refresh them if the collection changes.
 
