@@ -1,3 +1,6 @@
+#### index
+- [Filter Types](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#types)
+
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/rowdetail) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-rowdetail.component.ts)
 
