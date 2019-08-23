@@ -148,8 +148,8 @@ export class GridBasicComponent implements OnInit {
 ##### Requires version `2.6.0+`
 If you want to add the autocomplete functionality but want the user to be able to input a new option, then follow the example below:
 
-```javascript
- {
+```ts
+  this.columnDefinitions = [{
         id: 'area',
         name: 'Area',
         field: 'area',
@@ -163,6 +163,7 @@ If you want to add the autocomplete functionality but want the user to be able t
           }
         }
       },
+  ];
 ```
 You can also use the `minLength` to limit the autocomplete text to `0` characters or more, the default number is `3`.
 
