@@ -1,5 +1,5 @@
 #### index
-- [Filter Types](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#types)
+- [Usage](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#usage)
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/rowdetail) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-rowdetail.component.ts)
@@ -7,7 +7,7 @@
 ### Description
 A Row Detail allows you to open a detail panel which can contain extra and/or more detailed information about about a row. For example, we have a user list but we want to display detailed information about this user (his full address, account info, last purchasers, ...) but we don't want to display this in the user grid (for performance and real estate reasons), so a Row Detail is perfect for this.
 
-### Usage
+## Usage
 
 ##### View
 ```html
