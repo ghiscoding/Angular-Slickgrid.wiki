@@ -1,6 +1,7 @@
 #### index
 - [Usage](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#usage)
 - [Changing Addon Options Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#changing-addon-options-dynamically)
+- [Calling Addon Methods Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#calling-addon-methods-dynamically)
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/rowdetail) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-rowdetail.component.ts)
@@ -119,7 +120,7 @@ changeDetailViewRowCount() {
 }
 ```
 
-### Changing Addon Methods Dynamically
+### Calling Addon Methods Dynamically
 Same as previous paragraph, after we get the SlickGrid addon instance, we can call any of the addon methods, for the complete list of methods available you can refer to the [addon Row Detail](https://github.com/6pac/SlickGrid/blob/master/plugins/slick.rowdetailview.js#L27) on the `6pac/SlickGrid` repo.
 
 #### Examples 
