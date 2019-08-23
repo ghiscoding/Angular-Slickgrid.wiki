@@ -1,5 +1,6 @@
 #### index
-- [Usage](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#usage)
+- [Usage](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#usage)
+- [Changing Addon Options Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#changing-addon-options-dynamically)
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/rowdetail) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-rowdetail.component.ts)
