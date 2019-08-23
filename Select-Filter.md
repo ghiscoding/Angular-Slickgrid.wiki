@@ -363,7 +363,7 @@ this.columnDefinitions = [
       model: Filters.multipleSelect,
       
       // this async call will return the collection inside the response object in this format
-      // { data: { myCollection: [ /*collection*/ ] } }
+      // { data: { myCollection: [ /*...*/ ] } }
       collectionAsync: this.http.get<{ value: string; label: string; }[]>('api/data/pre-requisites'),
       collectionOptions: {
         collectionInsideObjectProperty: 'data.myCollection' // with/without dot notation
