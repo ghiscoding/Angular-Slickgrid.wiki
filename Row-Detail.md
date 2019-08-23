@@ -2,8 +2,8 @@
 - [Usage](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#usage)
 - [Changing Addon Options Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#changing-addon-options-dynamically)
 - [Calling Addon Methods Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#calling-addon-methods-dynamically)
-- [Preload Component - Loading Spinner](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#row-detail---preload-component-loading-spinner)
-- [View Component](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#row-detail---view-component-loading-spinner)
+- [Row Detail - Preload Component - Loading Spinner](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#row-detail---preload-component-loading-spinner)
+- [Row Detail - View Component](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#row-detail---view-component)
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/rowdetail) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-rowdetail.component.ts)
