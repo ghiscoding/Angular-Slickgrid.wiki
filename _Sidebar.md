@@ -40,6 +40,7 @@
     * [Grid State & Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset)
     * [Grouping & Aggregators](/ghiscoding/Angular-Slickgrid/wiki/Grouping-&-Aggregators)
     * [Row Colspan](/ghiscoding/Angular-Slickgrid/wiki/Row-Colspan)
+    * [Row Detail](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail)
     * [Header Title Grouping](/ghiscoding/Angular-Slickgrid/wiki/Header-Title-Grouping)
     * SlickGrid Controls
       * [Column Picker](/ghiscoding/Angular-Slickgrid/wiki/Column-Picker)
