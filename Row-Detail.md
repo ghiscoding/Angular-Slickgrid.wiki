@@ -27,9 +27,9 @@ A Row Detail allows you to open a detail panel which can contain extra and/or mo
 ##### Component
 ```ts
 @Component({
-  templateUrl: './grid-grouping.component.html'
+  templateUrl: './grid-rowdetail.component.html'
 })
-export class GridGroupingComponent implements OnInit, OnDestroy {
+export class GridRowDetailComponent implements OnInit, OnDestroy {
   columnDefinitions: Column[];
   gridOptions: GridOption;
   dataviewObj: any;
