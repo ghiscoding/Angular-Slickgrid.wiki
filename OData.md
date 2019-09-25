@@ -103,6 +103,7 @@ export class MyComponent implements OnInit {
 
     this.dataset = response.items as Customer[];
   }
+}
 ```
 
 ### UI Sample of the OData demo
