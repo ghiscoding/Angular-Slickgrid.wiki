@@ -94,7 +94,15 @@ export class MyComponent implements OnInit {
   getCustomerApiCall(odataQuery) {
     return this.http.get(`/api/getCustomers?${odataQuery}`).toPromise();
   }
-}
+
+  getCustomerCallback(response) {
+    // totalItems property needs to be filled for pagination to work correctly
+    // however we need to force Angular to do a dirty check, doing a clone object will do just that
+    this.gridOptions.pagination.totalItems = response.totalRecordCount;
+    this.gridOptions = Object.assign({}, this.gridOptions);
+
+    this.dataset = response.items as Customer[];
+  }
 ```
 
 ### UI Sample of the OData demo
