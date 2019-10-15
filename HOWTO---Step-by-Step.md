@@ -29,25 +29,25 @@ Then modify your `angular.json` file with the following Styles and Scripts:
 
 ```json
 "styles": [
-    "../node_modules/bootstrap/dist/css/bootstrap.css",
-    "../node_modules/font-awesome/css/font-awesome.css",
-    "../node_modules/flatpickr/dist/flatpickr.css",
-    "../node_modules/angular-slickgrid/lib/multiple-select/multiple-select.css",
+    "node_modules/bootstrap/dist/css/bootstrap.css",
+    "node_modules/font-awesome/css/font-awesome.css",
+    "node_modules/flatpickr/dist/flatpickr.css",
+    "node_modules/angular-slickgrid/lib/multiple-select/multiple-select.css",
     "styles.css"
 ],
 "scripts": [
-    "../node_modules/jquery/dist/jquery.js",
-    "../node_modules/jquery-ui-dist/jquery-ui.min.js",
-    "../node_modules/slickgrid/lib/jquery.event.drag-2.3.0.js",
-    "../node_modules/bootstrap/dist/js/bootstrap.js",
-    "../node_modules/angular-slickgrid/lib/multiple-select/multiple-select.js"
+    "node_modules/jquery/dist/jquery.js",
+    "node_modules/jquery-ui-dist/jquery-ui.min.js",
+    "node_modules/slickgrid/lib/jquery.event.drag-2.3.0.js",
+    "node_modules/bootstrap/dist/js/bootstrap.js",
+    "node_modules/angular-slickgrid/lib/multiple-select/multiple-select.js"
 ],
 ```
 
 #### Bootstrap 4
 Bootstrap 4 doesn't require the `bootstrap.css` since it uses SASS, so you can remove that line. So from the previous code, just remove this line (as this is only for BS3)
 ```json
-"../node_modules/bootstrap/dist/css/bootstrap.css",
+"node_modules/bootstrap/dist/css/bootstrap.css",
 ```
 
 <a name="step3"></a>
@@ -61,10 +61,10 @@ Default compiled `css` (if you use the plain Bootstrap Theme CSS, you could simp
 
 ```json
 "styles": [
-    "../node_modules/bootstrap/dist/css/bootstrap.css",
-    "../node_modules/font-awesome/css/font-awesome.css",
+    "node_modules/bootstrap/dist/css/bootstrap.css",
+    "node_modules/font-awesome/css/font-awesome.css",
     "styles.css",
-    "../node_modules/angular-slickgrid/styles/css/slickgrid-theme-bootstrap.css"
+    "node_modules/angular-slickgrid/styles/css/slickgrid-theme-bootstrap.css"
 ],
 ```
 
