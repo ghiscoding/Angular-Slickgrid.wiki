@@ -17,7 +17,7 @@ npm install @ngx-translate/core@9.1.1 # change to the version that works for you
 npm install @ngx-translate/http-loader@2.0.0 # change to the version that works for you
 ```
 
-### 2. Modify the `angular.json` file 
+### 2. Modify the `angular.json` and `tsconfig.app.json` files 
 #### previous Angular versions were using `.angular-cli.json`
 Then modify your `angular.json` file with the following Styles and Scripts:
 
@@ -42,6 +42,17 @@ Then modify your `angular.json` file with the following Styles and Scripts:
     "node_modules/bootstrap/dist/js/bootstrap.js",
     "node_modules/angular-slickgrid/lib/multiple-select/multiple-select.js"
 ],
+```
+
+#### `tsconfig.app.json` change to include `jszip` path
+With the addition of Excel Export, you **need to modify** your `tsconfig.app.json` and add the following line. If you forget to do this then your Angular Build will fail with a `jszip` error. This lib is a used by the Excel Export and it seems that the Build has some problems finding the correct path unless we tell it where to find it.
+```js
+"compilerOptions": {
+    // ...
+    "paths": {
+      "jszip": ["../node_modules/jszip/dist/jszip.min.js"]
+    }
+  },
 ```
 
 #### Bootstrap 4
