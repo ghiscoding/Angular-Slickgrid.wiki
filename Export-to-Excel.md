@@ -8,6 +8,8 @@
 ### Description
 You can Export to Excel, it will create an Excel file with the `.xlsx` default extension (you can also change it to be `.xls`). If you wish to export to CSV or other delimiter like Tab Delimited, you can refer to the other [Wiki - Export to File](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Export-to-File).
 
+Side note, the idea of how to implement it comes from the AngularJS [UI-Grid Export to Excel](http://ui-grid.info/docs/#!/tutorial/Tutorial:%20410%20Exporting%20Data%20with%20Fonts,%20Colors%20and%20Header%20in%20Excel), so you might see familiar code if you use UI-Grid in the past.
+
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/localization) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
 
