@@ -21,7 +21,7 @@ The Grid Menu already has the "Export to CSV" ~enabled by default~ (the new defa
 - `hideExportTextDelimitedCommand` // true by default, so if you want it, you will need to enable it
 
 ### Grid Options
-You can set certain options for the entire grid, for example if you set `exportWithFormatter` it will evaluate the Formatter (when exist) output to export. The Grid Menu also has the "Export to CSV" enabled by default. 
+You can set certain options for the entire grid, for example if you set `exportWithFormatter` it will evaluate the Formatter (when exist) output to export. The Grid Menu also has the "Export to CSV" disabled by default. 
 ```javascript
 this.gridOptions = {
   // set at the grid option level, meaning all column will evaluate the Formatter (when it has a Formatter defined)
