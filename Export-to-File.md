@@ -10,7 +10,7 @@ You can Export to File in multiple formats, the following format are currently s
 - Export to Text file with a delimiter of your choice (Tab delimited is a good one to use)
 
 #### Note
-Export to CSV was the default prior to version `2.12.0`, the new default is [Wiki - Export to Excel](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel). All options are still available, you can just need to enable the proper flags described below.
+Export to CSV was the default prior to version `2.12.0`, the new default is [Export to Excel](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel). All options are still available, you can just need to enable the proper flags described below.
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/localization) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
