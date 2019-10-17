@@ -1,6 +1,7 @@
 #### index
 - [Grid Options](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#grid-options)
 - [Column Definition & Options](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#column-definition-and-options)
+- [Provide Custom Header Title](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#provide-a-custom-header-title)
 - [Export from Button Click](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#export-from-a-button-click-event)
 - [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#ui-sample)
 
