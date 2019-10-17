@@ -34,8 +34,8 @@ this.gridOptions = {
 #### Options
 Inside the column definition there are couple of flags you can set in `excelExportOptions` in your Grid Options. You can also see the [excelExportOption.interface](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/excelExportOption.interface.ts) in case the following list is not up to date.
 - `addGroupIndentation` flag, enabled by default will add indentation and collapsed/expanded symbols when using grouping feature
-   - `groupCollapsedSymbol` will let you choose a different group collapsed symbol, it must be a unicode string (for example '\u25B9' or '\u25B7')
-   - `groupExpandedSymbol` will let you choose a different group collapsed symbol, it must be a unicode string (for example '\u25BF' or '\u25BD')
+   - `groupCollapsedSymbol` will let you choose a different group collapsed symbol, it must be a unicode string (for example "\u25B9" or "\u25B7")
+   - `groupExpandedSymbol` will let you choose a different group collapsed symbol, it must be a unicode string (for example "\u25BF" or "\u25BD")
 - `excludeFromExport` flag, which as it's name suggest will skip that column from the export
 - `exportWithFormatter` flag (same as Grid Options but this flag defined in the Column Definition has higher priority). 
   - So basically, if `exportWithFormatter` is set to True in the `excelExportOptions` of the Grid Options, but is set to False in the Column Definition, then the result will be False and will not evaluate it's Formatter. 
