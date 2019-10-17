@@ -6,9 +6,7 @@
 - [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#ui-sample)
 
 ### Description
-You can Export to File in multiple formats, the following format are currently supported
-- Export to CSV format
-- Export to Text file with a delimiter of your choice (Tab delimited is a good one to use)
+You can Export to Excel, it will create an Excel file with the `.xlsx` default extension (you can also change it to be `.xls`). If you wish to export to CSV or other delimiter like Tab Delimited, you can refer to the other [Wiki - Export to File](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Export-to-File).
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/localization) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
@@ -128,14 +126,14 @@ You can use the export from the Grid Menu and/or you can simply create your own 
 #### View
 ```html
 <button class="btn btn-default btn-sm" (click)="exportToExcel()">
-   Download to CSV
+   Download to Excel
 </button>
 ```
 
 ##### Component
-The code below is just an example and it can be configured in many ways, the delimiter used can also be anything you want. 
+The code below is just an example and it can be configured in many ways, see the `excelExportOptions`. 
 ```javascript
-exportToFile(type = 'csv') {
+exportToFile() {
   this.excelExportService.exportToExcel({
     filename: 'myExport',
     format: FileType.xlsx
