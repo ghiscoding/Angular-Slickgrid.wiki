@@ -13,9 +13,9 @@ You can Export to File in multiple formats, the following format are currently s
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/localization) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
 
 ### Grid Menu (hamburger menu)
-The Grid Menu already has the "Export to CSV" enabled by default, so you will see it automatically in your Grid Menu. You still have the options to show or hide the 2 types of export
-- `showExportCsvCommand` true by default, so it's optional
-- `showExportTextDelimitedCommand` false by default, so if you want it, you will need to enable it
+The Grid Menu already has the "Export to CSV" ~enabled by default~ (the new default is [Export to Excel](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel)), so you will see it automatically in your Grid Menu. You still have the options to show or hide the 2 types of export
+- `hideExportCsvCommand`           // true by default, so if you want it, you will need to enable it
+- `hideExportTextDelimitedCommand` // true by default, so if you want it, you will need to enable it
 
 ### Grid Options
 You can set certain options for the entire grid, for example if you set `exportWithFormatter` it will evaluate the Formatter (when exist) output to export. The Grid Menu also has the "Export to CSV" enabled by default. 
@@ -26,8 +26,8 @@ this.gridOptions = {
     exportWithFormatter: true
   },
   gridMenu: {
-    showExportCsvCommand: true,           // true by default, so it's optional
-    showExportTextDelimitedCommand: true  // false by default, so if you want it, you will need to enable it
+    hideExportCsvCommand: false,           // true by default, so if you want it, you will need to enable it
+    hideExportTextDelimitedCommand: false, // true by default, so if you want it, you will need to enable it
   }
 };
 ```
