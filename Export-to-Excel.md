@@ -132,7 +132,6 @@ export class MyComponent implements OnInit {
   }
 ```
 
-
 ### Export from a Button Click Event
 You can use the export from the Grid Menu and/or you can simply create your own buttons to export. 
 #### View
@@ -150,6 +149,34 @@ exportToFile() {
     filename: 'myExport',
     format: FileType.xlsx
   });
+}
+```
+
+### Show Loading Process Spinner
+If you have lots of data, you might want to show a spinner telling the user that something is happening. You can use the Event Emitters `(onGridBeforeExportToExcel)` to start your spinner and then `(onGridAfterExportToExcel)` to stop the spinner once the process is done. 
+
+#### View
+```html
+<span [hidden]="!processing">
+   <i class="fa fa-refresh fa-spin fa-lg fa-fw"></i>
+</span>
+
+<angular-slickgrid gridId="grid2"
+                     [dataset]="dataset"
+                     [columnDefinitions]="columnDefinitions"
+                     [gridOptions]="gridOptions"
+                     (onGridBeforeExportToFile)="processing = true"
+                     (onGridAfterExportToFile)="processing = false"
+                     (onGridBeforeExportToExcel)="processing = true"
+                     (onGridAfterExportToExcel)="processing = false"
+                     (onAngularGridCreated)="angularGridReady($event)">
+</angular-slickgrid>
+```
+
+##### Component 
+```ts
+export class MyComponent() implements OnInit {
+  processing = false;
 }
 ```
 
