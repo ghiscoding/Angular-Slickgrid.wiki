@@ -108,6 +108,32 @@ exportToFile(type = 'csv') {
 }
 ```
 
+### Show Loading Process Spinner
+If you have lots of data, you might want to show a spinner telling the user that something is happening. You can use the Event Emitters `(onGridBeforeExportToFile)` to start your spinner and then `(onGridAfterExportToFile)` to stop the spinner once the process is done. 
+
+#### View
+```html
+<span [hidden]="!processing">
+   <i class="fa fa-refresh fa-spin fa-lg fa-fw"></i>
+</span>
+
+<angular-slickgrid gridId="grid2"
+                     [dataset]="dataset"
+                     [columnDefinitions]="columnDefinitions"
+                     [gridOptions]="gridOptions"
+                     (onGridBeforeExportToFile)="processing = true"
+                     (onGridAfterExportToFile)="processing = false"
+                     (onAngularGridCreated)="angularGridReady($event)">
+</angular-slickgrid>
+```
+
+##### Component 
+```ts
+export class MyComponent() implements OnInit {
+  processing = false;
+}
+```
+
 ### UI Sample
 The Export to File handles all characters well, from Latin, to Unicode, to even Unicorn emoji, it all works with all browsers (`Chrome`, `Firefox`, even `IE11`, I don't have access to other versions apart from that). Here's a demo 
 ![export-to-file](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/screenshots/export-to-file.png)
