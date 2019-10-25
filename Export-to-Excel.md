@@ -166,8 +166,6 @@ If you have lots of data, you might want to show a spinner telling the user that
                      [dataset]="dataset"
                      [columnDefinitions]="columnDefinitions"
                      [gridOptions]="gridOptions"
-                     (onGridBeforeExportToFile)="processing = true"
-                     (onGridAfterExportToFile)="processing = false"
                      (onGridBeforeExportToExcel)="processing = true"
                      (onGridAfterExportToExcel)="processing = false"
                      (onAngularGridCreated)="angularGridReady($event)">
