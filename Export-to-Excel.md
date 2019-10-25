@@ -3,6 +3,7 @@
 - [Column Definition & Options](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#column-definition-and-options)
 - [Provide Custom Header Title](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#provide-a-custom-header-title)
 - [Export from Button Click](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#export-from-a-button-click-event)
+- [Show Loading Process Spinner](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#show-loading-process-spinner)
 - [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#ui-sample)
 
 ### Description
