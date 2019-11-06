@@ -2,7 +2,7 @@
 - [Built-in Formatter](/ghiscoding/Angular-Slickgrid/wiki/Formatters#provided-formatters)
 - [Extra Params/Arguments](/ghiscoding/Angular-Slickgrid/wiki/Formatters#extra-argumentsparams)
 - [Custom Formatter](/ghiscoding/Angular-Slickgrid/wiki/Formatters#custom-formatter)
-- [Common Formatter Options](https://github.com/ghiscoding/aurelia-slickgrid/wiki/Formatters#common-formatter-options)
+- [Common Formatter Options](/ghiscoding/Angular-Slickgrid/wiki/Formatters#common-formatter-options)
 - [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Formatters#common-formatter-options)
 - [Using Angular Component with AsyncPostRenderer](/ghiscoding/Angular-Slickgrid/wiki/Formatters#using-angular-component-with-asyncpostrenderer)
 
