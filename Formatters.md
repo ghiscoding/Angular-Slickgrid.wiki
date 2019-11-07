@@ -132,19 +132,19 @@ loadGrid() {
       dateSeparator: '/', // can be any of '/' | '-' | '.' | ' '
 
       // Defaults to dot ".", separator to use as the decimal separator, example $123.55 or $123,55
-      decimalSeparator: ',', // can be any of '.' | ',';
+      decimalSeparator: ',', // can be any of '.' | ','
 
       // Defaults to false, option to display negative numbers wrapped in parentheses, example: -$12.50 becomes ($12.50)
       displayNegativeNumberWithParentheses: true,
 
       // Defaults to undefined, minimum number of decimals
-      minDecimal: 2;
+      minDecimal: 2,
 
       // Defaults to undefined, maximum number of decimals
-      maxDecimal: 4;
+      maxDecimal: 4,
 
       // Defaults to empty string, thousand separator on a number. Example: 12345678 becomes 12,345,678
-      thousandSeparator: '_', // can be any of ',' | '_' | ' ';
+      thousandSeparator: '_', // can be any of ',' | '_' | ' '
     },
   }
 }
