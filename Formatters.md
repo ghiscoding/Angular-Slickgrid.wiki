@@ -115,6 +115,7 @@ You can set some defined common Formatter options in your Grid Options through t
 ```ts
 loadGrid() {
   this.columnDefinitions = [ 
+    // through the column definition "params"
     { id: 'price', field: 'price', params: { thousandSeparator: ',' } },
   ];
 
