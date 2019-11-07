@@ -129,7 +129,7 @@ loadGrid() {
     // you customize the date separator through "formatterOptions"
     formatterOptions: {
       // What separator to use to display a Date, for example using "." it could be "2002.01.01"
-      dateSeparator: '/', // can be any of '/' | '-' | '.' | ' '
+      dateSeparator: '/', // can be any of '/' | '-' | '.' | ' ' | ''
 
       // Defaults to dot ".", separator to use as the decimal separator, example $123.55 or $123,55
       decimalSeparator: ',', // can be any of '.' | ','
@@ -144,7 +144,7 @@ loadGrid() {
       maxDecimal: 4,
 
       // Defaults to empty string, thousand separator on a number. Example: 12345678 becomes 12,345,678
-      thousandSeparator: '_', // can be any of ',' | '_' | ' '
+      thousandSeparator: '_', // can be any of ',' | '_' | ' ' | ''
     },
   }
 }
