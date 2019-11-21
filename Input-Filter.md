@@ -1,5 +1,6 @@
 #### Index
 - [Usage](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#ui-usage)
+- [Filtering with Localization](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filtering-with-localization-i18n)
 - [Update Filters Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#update-filters-dynamically)
 
 ### Description
