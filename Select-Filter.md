@@ -17,6 +17,7 @@
 - [Query against a different field](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#query-against-another-field-property)
 - [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#ui-sample-1)
 - [Filter Complex Object](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filter-complex-object)
+- [Update Filters Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#update-filters-dynamically)
 
 ### Description
 Multiple Select (dropdown) filter is useful when we want to filter the grid 1 or more search term value.
