@@ -1,3 +1,6 @@
+#### Index
+- [Usage](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#ui-usage)
+
 ### Description
 Input filter is the default filter when enabling filters.
 
@@ -108,4 +111,41 @@ this.columnDefinitions = [
     id: 'zip', name: 'ZIP', field: 'buyer.address.zip', filterable: true
    // id: 'street',  ...
 ];
+```
+
+### Update Filters Dynamically
+You can update/change the Filters dynamically (on the fly) via the `updateFilters` method from the `FilterService`. Note that calling this method will override all filters and replace them with the new array of filters provided. For example, you could update the filters on a button click
+
+##### View
+```html
+<button class="btn btn-default btn-sm" data-test="set-dynamic-sorting" (click)="setSortingDynamically()">
+    Set Sorting Dynamically
+</button>
+
+<angular-slickgrid gridId="grid1" 
+   [columnDefinitions]="columnDefinitions" 
+   [gridOptions]="gridOptions"
+   [dataset]="dataset"
+   (onAngularGridCreated)="angularGridReady($event)">
+</angular-slickgrid>
+```
+
+##### Component
+```ts
+export class Example {
+  angularGrid: AngularGridInstance;
+
+  angularGridReady(angularGrid: AngularGridInstance) {
+    this.angularGrid = angularGrid;
+  }
+
+  setFiltersDynamically() {
+    // we can Set Filters Dynamically (or different filters) afterward through the FilterService
+    this.angularGrid.filterService.updateFilters([
+      { columnId: 'duration', searchTerms: [2, 25, 48, 50] },
+      { columnId: 'complete', searchTerms: [95], operator: '<' },
+      { columnId: 'effort-driven', searchTerms: [true] },
+      { columnId: 'start', operator: '>=', searchTerms: ['2001-02-28'] },
+    ]);
+  }
 ```
