@@ -1,5 +1,6 @@
 #### Index
 - [Usage](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#ui-usage)
+- [Update Filters Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#update-filters-dynamically)
 
 ### Description
 Input filter is the default filter when enabling filters.
