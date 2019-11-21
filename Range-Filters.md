@@ -5,6 +5,7 @@
 - [Using 2 dots (..) notation](/ghiscoding/Angular-Slickgrid/wiki/Range-Filters#using-2-dots--notation)
 - [Using a Slider Range](/ghiscoding/Angular-Slickgrid/wiki/Range-Filters#using-a-slider-range-filter)
 - [Using a Date Range](/ghiscoding/Angular-Slickgrid/wiki/Range-Filters#using-a-date-range-filter)
+- [Update Filters Dynamically](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#update-filters-dynamically)
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/range) | [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-remote.component.ts)
