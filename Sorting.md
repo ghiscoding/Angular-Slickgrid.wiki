@@ -1,7 +1,11 @@
-Sorting on the client side is really easy, you simply need to enable `sortable` (if not provided, it is considered as disabled) on each columns you want to sort and it will sort as a type string. Oh but wait, sorting as string might not always be ideal, what if we want to sort by number or by date? The answer is to simply pass a `type` as shown below.
+#### Index
+- [Update Sorting Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Sorting#update-sorting-dynamically)
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
+
+### Description
+Sorting on the client side is really easy, you simply need to enable `sortable` (if not provided, it is considered as disabled) on each columns you want to sort and it will sort as a type string. Oh but wait, sorting as string might not always be ideal, what if we want to sort by number or by date? The answer is to simply pass a `type` as shown below.
 
 #### Usage
 To use any of them, you need to import `FieldType` from `Angular-Slickgrid` as shown below. Also please note that `FieldType.string` is the default and you don't necessarily need to define it, though you could if you wish to see it in your column definition.
