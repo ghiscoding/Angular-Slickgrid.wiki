@@ -156,6 +156,6 @@ export class Example {
 #### Extra Arguments
 The `updateFilters` method has 2 extra arguments:
 - 2nd argument, defaults to true, is to emit a filter changed event (the GridStateService uses this event) 
-  - defaults to true even when ommited `updateFilters([], true)`
+  - optional and defaults to true `updateFilters([], true)`
 - 3rd argument is to trigger a backend query (when using a Backend Service like OData/GraphQL), this could be useful when using updateFilters & updateSorting and you wish to only send the backend query once.
-  - defaults to true even when ommited `updateFilters([], true, true)`
+  - optional and defaults to true `updateFilters([], true, true)`
