@@ -47,3 +47,39 @@ this.columnDefinitions = [
    // id: 'street',  ...
 ];
 ```
+
+### Update Sorting Dynamically
+You can update/change the Sorting dynamically (on the fly) via the `updateSorting` method from the `SortService`. Note that calling this method will override all sorting (sorters) and replace them with the new array of sorters provided. For example, you could update the sorting from a button click
+
+##### View
+```html
+<button class="btn btn-default btn-sm" data-test="set-dynamic-sorting" (click)="setSortingDynamically()">
+    Set Sorting Dynamically
+</button>
+
+<angular-slickgrid gridId="grid1" 
+   [columnDefinitions]="columnDefinitions" 
+   [gridOptions]="gridOptions"
+   [dataset]="dataset"
+   (onAngularGridCreated)="angularGridReady($event)">
+</angular-slickgrid>
+```
+
+##### Component
+```ts
+export class Example {
+  angularGrid: AngularGridInstance;
+
+  angularGridReady(angularGrid: AngularGridInstance) {
+    this.angularGrid = angularGrid;
+  }
+
+  setSortingDynamically() {
+    this.angularGrid.sortService.updateSorting([
+      // orders matter, whichever is first in array will be the first sorted column
+      { columnId: 'duration', direction: 'ASC' },
+      { columnId: 'start', direction: 'DESC' },
+    ]);
+  }
+}
+```
