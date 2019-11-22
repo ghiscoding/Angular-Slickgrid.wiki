@@ -1,5 +1,6 @@
 #### Index
 - [Usage](/ghiscoding/Angular-Slickgrid/wiki/Sorting#usage)
+- [Sorting Complex Objects](/ghiscoding/Angular-Slickgrid/wiki/Sorting#how-to-sort-complex-objects)
 - [Update Sorting Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Sorting#update-sorting-dynamically)
 
 ### Demo
@@ -31,7 +32,7 @@ export class GridBasicComponent implements OnInit {
 }
 ```
 
-#### How to Sort Complex Objects?
+### How to Sort Complex Objects?
 You can sort complex objects using the dot (.) notation inside the `field` property defined in your Columns Definition. 
 
 For example, let say that we have this dataset
