@@ -69,9 +69,12 @@ export class GridBasicComponent implements OnInit {
 All the available options that can be provided as `filterOptions` to your column definitions can be found under this [AutocompleteOption interface](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/autocompleteOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the jQueryUI autocomplete library. 
 
 ```ts
-filterOptions: {
+filter: {
+  model: Filters.autoComplete,
+  filterOptions: {
     minLength: 3,
-} as AutocompleteOption
+  } as AutocompleteOption
+}
 ```
 
 ## Using External Remote API
