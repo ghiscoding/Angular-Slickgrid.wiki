@@ -3,7 +3,7 @@
 - [SASS Styling](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#sass-styling)
 - [Compound Input Filter](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#how-to-use-compoundinput-filter)
 - [Compound Date Filter](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#how-to-use-compounddate-filter)
-- [Filter Options (`FlatpickrOption` interface)](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#filter-options-flatpickroption-interface)
+  - [Filter Options (`FlatpickrOption` interface)](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#filter-options-flatpickroption-interface)
 - [Filter Complex Object](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filter-complex-object)
 - [Update Filters Dynamically](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#update-filters-dynamically)
 
@@ -121,11 +121,14 @@ this.gridOptions = {
 };
 ```
 
-### Filter Options (`FlatpickrOption` interface)
+#### Filter Options (`FlatpickrOption` interface)
 All the available options that can be provided as `filterOptions` to your column definitions can be found under this [FlatpickrOptioninterface](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/flatpickrOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the [Flatpickr](https://flatpickr.js.org/) library. 
 
 ```ts
-filterOptions: {
+filter: {
+  model: Filters.compoundDate,
+  filterOptions: {
     minDate: 'today'
-} as FlatpickrOption
+  } as FlatpickrOption
+}
 ```
