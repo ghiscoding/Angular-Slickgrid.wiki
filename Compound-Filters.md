@@ -1,6 +1,6 @@
 #### index
 - [Available Types](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#available-types)
-- [SASS Styling]()
+- [SASS Styling](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#sass-styling)
 - [CompoundInput Filter]()
 - [CompoundDate Filter]()
 - [Filter Options (`FlatpickrOption` interface)](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#filter-options-flatpickroption-interface)
