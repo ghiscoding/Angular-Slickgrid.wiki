@@ -8,6 +8,7 @@
 - [Event through Slick Grid object](/ghiscoding/Angular-Slickgrid/wiki/Editors#event-through-slick-grid-object)
 - [AutoComplete Editor](/ghiscoding/Angular-Slickgrid/wiki/Editors#autocomplete-editor)
 - [Select Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors#select-editors)
+  - [Editor Options (multipleSelectOption interface)](/ghiscoding/Angular-Slickgrid/wiki/Editors#editor-options-multipleselectoption-interface)
   - [Collection Async Load](/ghiscoding/Angular-Slickgrid/wiki/Editors#collection-async-load)
   - [Collection Label Prefix/Suffix](/ghiscoding/Angular-Slickgrid/wiki/Editors#collection-label-prefixsuffix)
   - [Collection Label Render HTML](/ghiscoding/Angular-Slickgrid/wiki/Editors#collection-label-render-html)
