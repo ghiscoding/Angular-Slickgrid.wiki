@@ -117,3 +117,12 @@ this.gridOptions = {
    enableFiltering: true
 };
 ```
+
+### Filter Options (`FlatpickrOption` interface)
+All the available options that can be provided as `filterOptions` to your column definitions can be found under this [FlatpickrOptioninterface](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/flatpickrOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the [Flatpickr](https://flatpickr.js.org/) library. 
+
+```ts
+filterOptions: {
+    maxHeight: 400
+} as FlatpickrOption
+```
