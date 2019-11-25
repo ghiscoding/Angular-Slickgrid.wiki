@@ -65,7 +65,7 @@ this.columnDefinitions = [
        filterOptions: {
           offsetLeft: 14,
           width: 100
-       },
+       } as MultipleSelectOption,
 
        // you can also add an optional placeholder
        placeholder: 'choose an option'
@@ -460,7 +460,7 @@ this.columnDefinitions = [
         // add any multiple-select.js options (from original or custom version)
         autoAdjustDropPosition: false, // by default set to True, but you can disable it
         position: 'top'
-      }
+      } as MultipleSelectOption
     }
   }
 ];
@@ -492,7 +492,7 @@ this.columnDefinitions = [
         // please note the Custom Structure with optionLabel defined 
         // or use "useSelectOptionLabelToHtml" to render HTML
         useSelectOptionLabel: true
-      }
+      } as MultipleSelectOption
     }
   }
 ];
