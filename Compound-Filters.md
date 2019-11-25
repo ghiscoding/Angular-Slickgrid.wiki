@@ -1,4 +1,9 @@
-##### updated doc to `1.x` version
+#### index
+- [Available Types]()
+- [SASS Styling]()
+- [CompoundInput Filter]()
+- [CompoundDate Filter]()
+- [Filter Options (`FlatpickrOption` interface)](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#filter-options-flatpickroption-interface)
 
 #### index
 - [Filter Complex Object](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filter-complex-object)
