@@ -4,7 +4,9 @@
 - [Using an Inclusive Range](/ghiscoding/Angular-Slickgrid/wiki/Range-Filters#using-an-inclusive-range-default-is-exclusive)
 - [Using 2 dots (..) notation](/ghiscoding/Angular-Slickgrid/wiki/Range-Filters#using-2-dots--notation)
 - [Using a Slider Range](/ghiscoding/Angular-Slickgrid/wiki/Range-Filters#using-a-slider-range-filter)
+  - [Filter Options (`JQueryUiSliderOption` interface)](/ghiscoding/Angular-Slickgrid/wiki/Range-Filters#filter-options-jqueryuislideroption-interface)
 - [Using a Date Range](/ghiscoding/Angular-Slickgrid/wiki/Range-Filters#using-a-date-range-filter)
+   - [Filter Options (`FlatpickrOption` interface)](/ghiscoding/Angular-Slickgrid/wiki/Range-Filters#filter-options-flatpickroption-interface)
 - [Update Filters Dynamically](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#update-filters-dynamically)
 
 ### Demo
