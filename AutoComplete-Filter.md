@@ -1,5 +1,6 @@
 #### Index
 - [Using `collection` or `collectionAsync`](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter#using-collection-or-collectionasync)
+- [Filter Options (`AutocompleteOption` interface)](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter#filter-options-autocompleteoption-interface)
 - [Using Remote API](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter#using-external-remote-api)
 - [Force User Input](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter#autocomplete---force-user-input)
 - [Update Filters Dynamically](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#update-filters-dynamically)
@@ -62,6 +63,15 @@ export class GridBasicComponent implements OnInit {
     }
   }
 }
+```
+
+### Filter Options (`AutocompleteOption` interface)
+All the available options that can be provided as `filterOptions` to your column definitions can be found under this [autocompleteOption interface](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/autocompleteOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the jQueryUI autocomplete library. 
+
+```ts
+filterOptions: {
+    maxHeight: 400
+} as AutocompleteOption
 ```
 
 ## Using External Remote API
