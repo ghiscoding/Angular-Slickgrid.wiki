@@ -1,5 +1,5 @@
 #### index
-- [Available Types]()
+- [Available Types](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#available-types)
 - [SASS Styling]()
 - [CompoundInput Filter]()
 - [CompoundDate Filter]()
