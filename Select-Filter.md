@@ -4,6 +4,7 @@
 - [Filter Types](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#types)
 - [SASS Styling](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#sass-styling)
 - [How to use Select Filters](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#how-to-use-select-filter)
+- [Filter Options (`MultipleSelectOption` interface)](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#filter-options-multipleselectoption-interface)
 - [Default Search Terms](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#default-search-terms)
 - [How to add Translation](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#how-to-add-translation)
 - [Collection Async Load](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-async-load)
@@ -75,6 +76,15 @@ this.columnDefinitions = [
 this.gridOptions = {
    enableFiltering: true
 };
+```
+
+### Filter Options (`MultipleSelectOption` interface)
+All the available options that can be provided as `filterOptions` to your column definitions can be found under this [multipleSelectOption interface](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/multipleSelectOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the `multiple-select.js` library. 
+
+```ts
+filterOptions: {
+    maxHeight: 400
+} as MultipleSelectOption
 ```
 
 ### Default Search Term(s)
