@@ -1,8 +1,8 @@
 #### index
 - [Available Types](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#available-types)
 - [SASS Styling](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#sass-styling)
-- [CompoundInput Filter](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#how-to-use-compoundinput-filter)
-- [CompoundDate Filter](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#how-to-use-compounddate-filter)
+- [Compound Input Filter](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#how-to-use-compoundinput-filter)
+- [Compound Date Filter](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#how-to-use-compounddate-filter)
 - [Filter Options (`FlatpickrOption` interface)](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#filter-options-flatpickroption-interface)
 - [Filter Complex Object](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filter-complex-object)
 - [Update Filters Dynamically](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#update-filters-dynamically)
