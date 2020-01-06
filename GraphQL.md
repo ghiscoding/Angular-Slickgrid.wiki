@@ -1,42 +1,47 @@
-##### updated doc to `1.x` version
+###### index
+- [Extra Query Arguments](/ghiscoding/Angular-Slickgrid/wiki/GraphQL#extra-query-arguments)
+- [Changing/Updating Options Dynamically](/ghiscoding/Angular-Slickgrid/wiki/GraphQL#changingupdating-options-dynamically)
+- [GraphQL without Pagination](/ghiscoding/Angular-Slickgrid/wiki/GraphQL#graphql-without-pagination)
+- [GraphQL Server Definitions](/ghiscoding/Angular-Slickgrid/wiki/GraphQL#graphql-server-definitions)
+  - [Pagination](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Pagination)
+  - [Sorting](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Sorting)
+  - [Filtering](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Filtering)
 
+#### Description
 GraphQL Backend Service (for Pagination purposes) to get data from a backend server with the help of GraphQL.
-
-### Note
-Use it when you need to support **Pagination** (that is when your dataset is rather large, more than 5k rows) with a GraphQL endpoint. If your dataset is small (less than 5k rows), then go with a [regular grid](https://ghiscoding.github.io/Angular-Slickgrid/#/basic) with the "dataset.bind" property. SlickGrid can easily handle million of rows using a DataView object, but personally when the dataset is known to be large, I usually use a backend service (OData or GraphQL) and when it's small I go with a [regular grid](https://ghiscoding.github.io/Angular-Slickgrid/#/basic). 
-
-## Implementation
-To connect a backend service into `Angular-Slickgrid`, you simply need to modify your `gridOptions` and add a declaration of `backendServiceApi` and pass it the service. See below for the signature and an example further down below.
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/gridgraphql) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-graphql.component.ts)
 
-### TypeScript BackendServiceApi Signature
-```typescript
+### Note
+You can use it when you need to support **Pagination** (though you could disable Pagination if you wish), that is when your dataset is rather large and has typically more than 5k rows, with a GraphQL endpoint. If your dataset is small (less than 5k rows), then you might be better off with [regular grid](https://ghiscoding.github.io/Angular-Slickgrid/#/basic) with the "dataset.bind" property. SlickGrid can easily handle million of rows using a DataView object, but personally when the dataset is known to be large, I usually use a backend service (OData or GraphQL) and when it's small I go with a [regular grid](https://ghiscoding.github.io/Angular-Slickgrid/#/basic). 
+
+## Implementation
+To connect a backend service into `Angular-Slickgrid`, you simply need to modify your `gridOptions` and add a declaration of `backendServiceApi` and pass it the service. See below for the signature and an example further down below.
+
+### TypeScript Signature
+```javascript
 backendServiceApi: {
-  // Backend Service instance (could be OData or GraphQL Service)
-  service: BackendService;
-
-  // add any options you might want to provide to the backend service
-  options: OdataOption | GraphqlServiceOption;
-
   // On init (or on page load), what action to perform?
-  onInit?: (query: string) => Promise<any> | Observable<any>;
+  onInit?: (query: string) => Promise<any>;
 
   // Before executing the query, what action to perform? For example, start a spinner
   preProcess?: () => void;
 
-  // On Processing, we get the query back from the service, and we need to provide a Promise/Observable. For example: this.http.get(myGraphqlUrl)
-  process: (query: string) => Promise<any> | Observable<any>;
+  // On Processing, we get the query back from the service, and we need to provide a Promise. For example: this.http.get(myGraphqlUrl)
+  process: (query: string) => Promise<any>;
 
   // After executing the query, what action to perform? For example, stop the spinner
   postProcess: (response: any) => void;
+
+  // Backend Service instance (could be OData or GraphQL Service)
+  service: BackendService;
 
   // Throttle the amount of requests sent to the backend. Default to 500ms
   filterTypingDebounce?: number;
 }
 ```
-As you can see, you mainly need to define which service to use (GridODataService or GraphQLService) and finally add the `process` callback all the rest are totally optional. 
+As you can see, you mainly need to define which service to use (GridODataService or GraphQLService) and finally add the `process` and `postProcess` callback, while all the rest are totally optional. 
 
 ### Typescript GraphQL Service Options 
 You can also pass certain options to the `backendServiceApi` through the `options` property. The list of options is the following
