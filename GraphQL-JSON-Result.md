@@ -21,6 +21,39 @@ export interface GraphqlPaginatedResult {
 }
 ```
 
+##### with Pagination and Cursor
+```ts
+export interface GraphqlPaginatedResult {
+  data: {
+    [datasetName: string]: {
+      /** resultset of data nodes */
+      nodes: any[];
+
+      /** Total count of items in the table (needed for the Pagination to work) */
+      totalCount: number; 
+
+      /** Edges information of the current cursor */
+      edges?: {
+        cursor: string;
+        node: any[];
+      }
+
+      /** Page information of the current cursor, do we have a next page and what is the end cursor? */
+      pageInfo?: {
+        /** Do we have a next page after this? */
+        hasNextPage: boolean;
+
+        /** Do we have a next page after this? */
+        endCursor: string;
+      };
+    }
+  };
+
+  /** Some metrics of the last executed query (startTime, endTime, executionTime, itemCount, totalItemCount) */
+  metrics?: Metrics;
+}
+```
+
 ##### without Pagination
 ```ts
 export interface GraphqlResult {
