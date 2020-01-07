@@ -1,19 +1,40 @@
-The GraphQL JSON result will always follow a certain structure where only the dataset name and the `nodes` array will change. As so if we look at the `GraphqlResult` TypeScript interface, the JSON result will always follow this structure:
+The GraphQL JSON result will always follow a certain structure where only the dataset name and the `nodes` array will change. With that in mind, if we look at the `GraphqlResult` TypeScript interface, the JSON result will mostly follow this structure (except when Pagination is disabled if so continue reading):
 
 #### `GraphqlResult` TypeScript interface
 The `datasetName` is the only dynamic portion of the structure and in our demo will be `users`.
-```javascript
-export interface GraphqlResult {
+
+##### with Pagination
+```ts
+export interface GraphqlPaginatedResult {
   data: {
     [datasetName: string]: {
-      nodes: any[],
-      totalCount: number
+      nodes: any[];
+      pageInfo: {
+        hasNextPage: boolean;
+      };
+      totalCount: number;
     }
-  }
+  };
+
+  /** Some metrics of the last executed query (startTime, endTime, executionTime, itemCount, totalItemCount) */
+  metrics?: Metrics;
 }
 ```
 
-#### Users demo
+##### without Pagination
+```ts
+export interface GraphqlResult {
+  data: {
+    [datasetName: string]: any[];
+  };
+
+  /** Some metrics of the last executed query (startTime, endTime, executionTime, itemCount, totalItemCount) */
+  metrics?: Metrics;
+}
+```
+
+### Result Set
+#### Users demo (with Pagination)
 If we consider that we defined a grid of Users and we provided the `datasetName: 'users'` with 3 defined columns (firstName, lastName, email). The JSON result could look like the following:
 
 ```javascript
@@ -36,6 +57,29 @@ If we consider that we defined a grid of Users and we provided the `datasetName:
         }
       ]
     }
+  }
+}
+```
+
+#### Users demo (**without** Pagination)
+
+```javascript
+{
+  "data": {
+    "users": [
+      {
+        "id": 0,
+        "firstName": "John",
+        "lastName": "Doe",
+        "email": "john@doe.com"
+      },
+      {
+        "id": 1,
+        "firstName": "Jane",
+        "lastName": "Doe",
+        "email": "john@doe.com"
+      }
+    ]
   }
 }
 ```
