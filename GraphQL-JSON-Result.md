@@ -8,41 +8,11 @@ The `datasetName` is the only dynamic portion of the structure and in our demo w
 export interface GraphqlPaginatedResult {
   data: {
     [datasetName: string]: {
-      /** resultset of data nodes */
+      /** result set of data objects (array of data) */
       nodes: any[];
 
       /** Total count of items in the table (needed for the Pagination to work) */
       totalCount: number; 
-    }
-  };
-
-  /** Some metrics of the last executed query (startTime, endTime, executionTime, itemCount, totalItemCount) */
-  metrics?: Metrics;
-}
-```
-
-##### with Pagination and Cursor
-```ts
-export interface GraphqlPaginatedResult {
-  data: {
-    [datasetName: string]: {
-      /** resultset of data nodes */
-      nodes: any[];
-
-      /** Total count of items in the table (needed for the Pagination to work) */
-      totalCount: number; 
-
-      /** Edges information of the current cursor */
-      edges?: {
-        cursor: string;
-        node: any[];
-      }
-
-      /** Page information of the current cursor, do we have a next page and what is the end cursor? */
-      pageInfo?: {
-        hasNextPage: boolean;
-        endCursor: string;
-      };
     }
   };
 
