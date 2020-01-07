@@ -40,10 +40,7 @@ export interface GraphqlPaginatedResult {
 
       /** Page information of the current cursor, do we have a next page and what is the end cursor? */
       pageInfo?: {
-        /** Do we have a next page after this? */
         hasNextPage: boolean;
-
-        /** Do we have a next page after this? */
         endCursor: string;
       };
     }
