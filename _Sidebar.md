@@ -1,7 +1,6 @@
 **Contents**    
     
 * [Angular-Slickgrid Wiki](/ghiscoding/angular-slickgrid/wiki)
-    * [Used by who?](/ghiscoding/Angular-Slickgrid/wiki/Used-by-Who%3F)
     * [Migration Guide to 1.x](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x)
 * Installation
     * [HOWTO - Step by Step](/ghiscoding/angular-slickgrid/wiki/HOWTO---Step-by-Step)
