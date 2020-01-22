@@ -133,6 +133,16 @@ To provide locales other than English (default locale), you have 2 options that 
 1. Using [Custom Locale](/ghiscoding/Angular-Slickgrid/wiki/Localization-with-Custom-Locales), that is when you use **only 1** locale (other thank English)... this is a new feature starting from version `2.10.0` and up.
 2. Using [Localization with I18N](/ghiscoding/Angular-Slickgrid/wiki/Localization), that is when you want to use multiple locales dynamically. 
 
+##### Translation Keys 
+Also note that every time you want to use a translation key, you simply have to use a property with the `Key` suffix. For example if you wish to have a column definition `name` with a translation, just use the `nameKey: 'TRANSLATE_KEY'`. Here's a list of keys that can be used in the lib
+| without Translate | with Translate |
+| ----------------- | -------------- |
+| name             | nameKey |
+| label | labelKey |
+| title | titleKey |
+| columnGroup | columnGroupKey |
+| optionTitle | optionTitleKey |
+
 ### 6. Create a basic grid
 and then configure the Column Definitions, Grid Options and pass a Dataset to the grid:
 ```ts
