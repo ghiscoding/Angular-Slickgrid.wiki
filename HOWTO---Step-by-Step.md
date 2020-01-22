@@ -135,6 +135,7 @@ To provide locales other than English (default locale), you have 2 options that 
 
 ##### Translation Keys 
 Also note that every time you want to use a translation key, you simply have to use a property with the `Key` suffix. For example if you wish to have a column definition `name` with a translation, just use the `nameKey: 'TRANSLATE_KEY'`. Here's a list of keys that can be used in the lib
+
 | without Translate | with Translate |
 | ----------------- | -------------- |
 | name             | nameKey |
