@@ -60,26 +60,26 @@ Inside the column definition there are couple of flags you can set in `excelExpo
 - `customExcelHeader` is a callback method that can be used to provide a custom Header Title to your Excel File
 
 #### Behaviors
-- If you have a `headerKey` defined (for Translate (i18n)), it will use the translated value as the Header Title
+- If you have a `nameKey` defined (for Translate (i18n)), it will use the translated value as the Header Title
 
 ```javascript
 this.columnDefinitions = [
   { id: 'id', name: 'ID', field: 'id', 
     excludeFromExport: true // skip the "id" column from the export
   },
-  { id: 'title', name: 'Title', field: 'id', headerKey: 'TITLE',
+  { id: 'title', name: 'Title', field: 'id', nameKey: 'TITLE',
     formatter: myCustomTitleFormatter,
     exportWithFormatter: false // this Formatter will not be evaluated 
   },
   { id: 'start', name: 'Start', field: 'start', 
-    headerKey: 'START', 
+    nameKey: 'START', 
     formatter: Formatters.dateIso // this formatter will be used for the export
   },
   { id: 'finish', name: 'Finish', field: 'start', 
-    headerKey: 'FINISH', 
+    nameKey: 'FINISH', 
     formatter: Formatters.dateIso // this formatter will be used for the export
   },
-  { id: 'completed', name: 'Completed', field: 'completed', headerKey: 'COMPLETED', 
+  { id: 'completed', name: 'Completed', field: 'completed', nameKey: 'COMPLETED', 
     formatter: Formatters.checkmark,              // will display a checkmark icon in the UI
     customFormatter: Formatters.translateBoolean, // will export a translated value, e.g. in French, True would show as 'Vrai'
   }

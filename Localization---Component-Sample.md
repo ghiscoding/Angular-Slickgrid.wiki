@@ -1,13 +1,13 @@
 ##### updated doc to `1.x` version
 
 #### Class sample
-You need to add a translation key via the property `headerKey` to each column definition, for example: `headerKey: 'TITLE'`
+You need to add a translation key via the property `nameKey` to each column definition, for example: `nameKey: 'TITLE'`
 
 ##### Translation Files
 If you want to manually re-create the translation in your own files, the list of translations that you will need are displayed in the [asset i18n](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/assets/i18n) translation folder (from that file, you need all translations shown before the translation 'BILLING', the next few ones are for the demo page only). If you need more information on how to import translations, please review the other [Wiki](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Localization#locales) page.
 
 ##### Note
-For the `Select` Filter, you will use `labelKey` instead of `label`. Anytime a translation key will come in play, we will add the word `key` to the end (hence `headerKey`, `labelKey`, more to come...)
+For the `Select` Filter, you will use `labelKey` instead of `label`. Anytime a translation key will come in play, we will add the word `key` to the end (hence `nameKey`, `labelKey`, more to come...)
 ```javascript
 import { Component, OnInit, Injectable } from '@angular/core';
 import { Column, Editors, FieldType, Formatter, Formatters, GridExtraService, GridExtraUtils, GridOption, OnEventArgs, ResizerService } from './../modules/angular-slickgrid';
@@ -28,16 +28,16 @@ export class Example implements OnInit {
   }
 
   // Define grid Options and Columns
-  // provide a headerKey for each column and enableTranslate to True in GridOption
+  // provide a nameKey for each column and enableTranslate to True in GridOption
   defineGrid() {
     this.columnDefinitions = [
-      { id: 'title', name: 'Title', field: 'title', headerKey: 'TITLE', formatter: this.taskTranslateFormatter, sortable: true, minWidth: 100 },
-      { id: 'duration', name: 'Duration (days)', field: 'duration', headerKey: 'DURATION', sortable: true, minWidth: 100 },
-      { id: 'start', name: 'Start', field: 'start', headerKey: 'START', formatter: Formatters.dateIso, minWidth: 100 },
-      { id: 'finish', name: 'Finish', field: 'finish', headerKey: 'FINISH', formatter: Formatters.dateIso, minWidth: 100 },
-      { id: 'completed', name: 'Completed', field: 'completed', headerKey: 'COMPLETED', formatter: Formatters.translate, sortable: true, minWidth: 100 }
+      { id: 'title', name: 'Title', field: 'title', nameKey: 'TITLE', formatter: this.taskTranslateFormatter, sortable: true, minWidth: 100 },
+      { id: 'duration', name: 'Duration (days)', field: 'duration', nameKey: 'DURATION', sortable: true, minWidth: 100 },
+      { id: 'start', name: 'Start', field: 'start', nameKey: 'START', formatter: Formatters.dateIso, minWidth: 100 },
+      { id: 'finish', name: 'Finish', field: 'finish', nameKey: 'FINISH', formatter: Formatters.dateIso, minWidth: 100 },
+      { id: 'completed', name: 'Completed', field: 'completed', nameKey: 'COMPLETED', formatter: Formatters.translate, sortable: true, minWidth: 100 }
       // OR via your own custom translate formatter
-      // { id: 'completed', name: 'Completed', field: 'completed', headerKey: 'COMPLETED', formatter: translateFormatter, sortable: true, minWidth: 100 }
+      // { id: 'completed', name: 'Completed', field: 'completed', nameKey: 'COMPLETED', formatter: translateFormatter, sortable: true, minWidth: 100 }
     ];
     this.gridOptions = {
       autoResize: {
@@ -77,7 +77,7 @@ this.columnDefinitions = [
     id: 'title', 
     name: 'Title', 
     field: 'title', 
-    headerKey: 'TITLE', 
+    nameKey: 'TITLE', 
     formatter: Formatters.translate
   }
 ];

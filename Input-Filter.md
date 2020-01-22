@@ -49,7 +49,7 @@ When using a regular grid with a JSON dataset (that is without using Backend Ser
 // define you columns, in this demo Effort Driven will use a Select Filter
 this.columnDefinitions = [      
   { id: 'title', name: 'Title', field: 'id', 
-    headerKey: 'TITLE', 
+    nameKey: 'TITLE', 
     formatter: this.taskTranslateFormatter,  // <-- this could be a custom Formatter or the built-in translateFormatter
     filterable: true, 
     params: { useFormatterOuputToFilter: true } // <-- set this flag to True
