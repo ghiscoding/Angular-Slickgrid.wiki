@@ -102,7 +102,7 @@ import { AngularSlickgridModule } from 'angular-slickgrid';
 
 @NgModule({
   declarations: [AppComponent],
-  imports: [ AngularSlickgridModule.forRoot() ],
+  imports: [ AngularSlickgridModule.forRoot() ], // forRoot() is required, it won't work without it
   bootstrap: [AppComponent]
 })
 export class AppModule { }
@@ -129,6 +129,7 @@ And finally use it your code, for example let's create a `grid-basic.component.h
 ```
 
 ### 5. Install/Setup `ngx-translate` for Localization (optional) 
+#### If you don't want to use any Translate Service and use only 1 Locale then take a look at this [demo](https://github.com/ghiscoding/angular-slickgrid-demos/tree/master/bootstrap3-demo-with-locales)
 To provide locales other than English (default locale), you have 2 options that you can go with. If you only use English, there is nothing to do (you can still change some of the texts in the grid via option 1.) 
 1. Using [Custom Locale](/ghiscoding/Angular-Slickgrid/wiki/Localization-with-Custom-Locales), that is when you use **only 1** locale (other thank English)... this is a new feature starting from version `2.10.0` and up.
 2. Using [Localization with I18N](/ghiscoding/Angular-Slickgrid/wiki/Localization), that is when you want to use multiple locales dynamically. 
