@@ -78,6 +78,9 @@ export class GridRowDetailComponent implements OnInit, OnDestroy {
 
         // ViewModel Template to load when row detail data is ready
         viewComponent: RowDetailViewComponent,
+
+        // Optionally pass your Parent Component reference to your Child Component (row detail component)
+        parent: this
       }
     };
   }
