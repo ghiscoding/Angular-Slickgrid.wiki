@@ -4,6 +4,7 @@
 - [Calling Addon Methods Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#calling-addon-methods-dynamically)
 - [Row Detail - Preload Component - Loading Spinner](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#row-detail---preload-component-loading-spinner)
 - [Row Detail - View Component](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#row-detail---view-component)
+- [Access Parent Component (grid) from the Child Component (row detail)](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#access-parent-component-grid-from-the-child-component-row-detail)
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/rowdetail) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-rowdetail.component.ts)
