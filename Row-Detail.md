@@ -242,7 +242,7 @@ this.gridOptions = {
     viewComponent: RowDetailViewComponent,
 
     // Optionally pass your Parent Component reference to your Child Component (row detail component)
-    parent: this  <-- THIS REFERENCE
+    parent: this  // <-- THIS REFERENCE
   }
 
   // a Parent Method that we want to access
@@ -319,6 +319,7 @@ export class RowDetailViewComponent {
       // then you can delete the item from the dataView
       this.dataView.deleteItem(model.id);
 
+      // and perhaps display a flash message by calling a method on the Parent Component 
       this.parent.showFlashMessage(`Deleted row with ${model.title}`, 'danger');
     }
   }
