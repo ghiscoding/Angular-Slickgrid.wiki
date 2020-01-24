@@ -88,6 +88,7 @@ User can pause the resizer at any time and later resume the auto-resize. This mi
 ##### Component
 ```ts
 export class MyComponent {
+  angularGrid: AngularGridInstance;
   resizerPaused = false;
 
   angularGridReady(angularGrid: AngularGridInstance) {
@@ -97,6 +98,25 @@ export class MyComponent {
   togglePauseResizer() {
     this.resizerPaused = !this.resizerPaused;
     this.angularGrid.resizerService.pauseResizer(this.resizerPaused);
+  }
+}
+```
+
+### Resize the Grid with fixed Dimensions
+You can call `resizeGrid()` method at any point in time by passing dimensions as the 2nd argument of that method, that would in terms bypass the auto-resize (if enabled that is). 
+
+##### Component
+```ts
+export class MyComponent {
+  angularGrid: AngularGridInstance;
+
+  angularGridReady(angularGrid: AngularGridInstance) {
+    this.angularGrid = angularGrid;
+  }
+
+  togglePauseResizer() {
+    const delay = 0;
+    this.angularGrid.resizerService.gridResize(delay, { height: 800: width: 600 });
   }
 }
 ```
