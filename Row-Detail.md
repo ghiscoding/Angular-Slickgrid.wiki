@@ -4,13 +4,13 @@
 - [Calling Addon Methods Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#calling-addon-methods-dynamically)
 - [Row Detail - Preload Component - Loading Spinner](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#row-detail---preload-component-loading-spinner)
 - [Row Detail - View Component](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#row-detail---view-component)
-- [Access Parent Component (grid) from the Child Component (row detail)](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#access-parent-component-grid-from-the-child-component-row-detail)
+- [Access Parent Component (grid) from the Child Component (row detail)](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#access-parent-component-grid-from-the-child-component-row-detail)
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/rowdetail) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-rowdetail.component.ts)
 
 ### Description
-A Row Detail allows you to open a detail panel which can contain extra and/or more detailed information about about a row. For example, we have a user list but we want to display detailed information about this user (his full address, account info, last purchasers, ...) but we don't want to display this in the user grid (for performance and real estate reasons), so a Row Detail is perfect for this.
+A Row Detail allows you to open a detail panel which can contain extra and/or more detailed information about a row. For example, we have a user list but we want to display detailed information about this user (his full address, account info, last purchasers, ...) but we don't want to display this in the user grid (for performance and real estate reasons), so a Row Detail is perfect for this.
 
 ## Usage
 
