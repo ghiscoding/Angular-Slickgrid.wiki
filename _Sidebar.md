@@ -50,7 +50,7 @@
       * [Row Selection](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection)
     * [Pinning (frozen) of Columns/Rows](/ghiscoding/Angular-Slickgrid/wiki/Pinned-(aka-Frozen)-Columns-Rows)
 * [SlickGrid & DataView objects](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-&-DataView-Objects)
-* Pagination Backend Services
+* Backend Services
     * [OData](/ghiscoding/Angular-Slickgrid/wiki/OData)
     * [GraphQL](/ghiscoding/Angular-Slickgrid/wiki/GraphQL)
       * [JSON Result Structure](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-JSON-Result)
