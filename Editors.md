@@ -311,6 +311,16 @@ this.columnDefinitions = [
 ];
 ```
 
+## Custom Editor with Angular Components
+You can see them in [Example 22](https://ghiscoding.github.io/Angular-Slickgrid/#/angular-components) which have both Custom Editors & Filters which uses Angular Components. The 2nd column "Assignee" is the column that uses both (it uses `ng-select` 3rd party lib wrapped in an Angular Components [here](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/editor-ng-select.component.ts)) and you need to create a Custom Editor like [here](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/custom-angularComponentEditor.ts) and use that Custom Editor in your column definition like [here](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-angular.component.ts#L123).
+
+Personally I don't find this very straightforward and I don't recommend using Angular Components for Editors/Filters as it adds a lot of boilerplate (compare to 1 step with a jQuery Custom Editor) but if you really wish to go that route, it's now possible following the steps shown below. 
+
+The steps to use an Angular Component as a Custom Editor are the following:
+1. Create a Custom Editor that will handle the creation or compilation of the Angular Component into a SlickGrid Editors. For that you can take a look at this [Custom Editor](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/custom-angularComponentEditor.ts)
+2. Define your Angular Component, for example take a look at this simple [ng-select Editor](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/editor-ng-select.component.ts)
+3. Use the Custom Editor inside your Column Definitions, for that you can see previous paragraph [here](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Editors#use-it-in-your-column-definition)
+
 ### OnClick Editor (icon click)
 Instead of an inline editor, you might want to simply click on an edit icon that could call a modal window, or a redirect URL, or whatever you wish to do. For that you can use the inline `onCellClick` event and define a callback function for the action (you could also create your [Custom Formatter](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Formatters)). 
 - The `Formatters.editIcon` will give you a pen icon, while a `Formatters.deleteIcon` is an "x" icon
