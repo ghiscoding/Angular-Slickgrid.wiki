@@ -113,4 +113,4 @@ Personally I don't find this very straightforward and I don't recommend using An
 The steps to use an Angular Component as a Custom Filter are the following:
 1. Create a Custom Filter that will handle the creation or compilation of the Angular Component into a SlickGrid Editors. For that you can take a look at this [Custom Filter](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/custom-angularComponentFilter.ts)
 2. Define your Angular Component, for example take a look at this simple [ng-select Filter](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/filter-ng-select.component.ts)
-3. Use the Custom Filter inside your Column Definitions, for that you can see previous paragraph [here](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Editors#use-it-in-your-column-definition)
+3. Use the Custom Filter inside your Column Definitions, for that you can see previous paragraph [here](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Custom-Filter#how-to-use-custom-filter)
