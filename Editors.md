@@ -4,6 +4,7 @@
 - [Inline Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors#inline-editors)
   - [Select (single/multi) Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors#select-editors)
   - [Custom Editor](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-inline-editor)
+  - [Custom Editor with Angular Components](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-editor-with-angular-components)
 - [onClick Editor (icon click)](/ghiscoding/Angular-Slickgrid/wiki/Editors#onclick-editor-icon-click)
 - [Event through Slick Grid object](/ghiscoding/Angular-Slickgrid/wiki/Editors#event-through-slick-grid-object)
 - [AutoComplete Editor](/ghiscoding/Angular-Slickgrid/wiki/Editors#autocomplete-editor)
