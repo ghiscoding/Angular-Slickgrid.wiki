@@ -1,6 +1,7 @@
 #### index
 - [Filter Complex Object](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filter-complex-object)
 - [Update Filters Dynamically](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#update-filters-dynamically)
+- [Custom Filter with Angular Components](/ghiscoding/Angular-Slickgrid/wiki/Custom-Filter#custom-filter-with-angular-components)
 
 ### Demo
 ##### with plain javascript/jQuery
