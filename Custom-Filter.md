@@ -104,3 +104,13 @@ this.columnDef.filter.collection.forEach((option: SelectOption) => {
   options += `<option value="${option[valueName]}">${textLabel}</option>`;
 });
 ```
+
+## Custom Filter with Angular Components
+You can see them in [Example 22](https://ghiscoding.github.io/Angular-Slickgrid/#/angular-components) which have both Custom Editors & Filters which uses Angular Components. The 2nd column "Assignee" is the column that uses both (it uses `ng-select` 3rd party lib wrapped in an Angular Components [here](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/filter-ng-select.component.ts)) and you need to create a Custom Filter like [here](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/custom-angularComponentFilter.ts) and use that Custom Filter in your column definition like [here](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-angular.component.ts#L109).
+
+Personally I don't find this very straightforward and I don't recommend using Angular Components for Editors/Filters as it adds a lot of boilerplate (compare to 1 step with a jQuery Custom Filter) but if you really wish to go that route, it's now possible following the steps shown below. 
+
+The steps to use an Angular Component as a Custom Filter are the following:
+1. Create a Custom Filter that will handle the creation or compilation of the Angular Component into a SlickGrid Editors. For that you can take a look at this [Custom Filter](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/custom-angularComponentFilter.ts)
+2. Define your Angular Component, for example take a look at this simple [ng-select Filter](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/filter-ng-select.component.ts)
+3. Use the Custom Filter inside your Column Definitions, for that you can see previous paragraph [here](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Editors#use-it-in-your-column-definition)
