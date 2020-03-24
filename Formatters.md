@@ -99,7 +99,7 @@ export interface FormatterResultObject {
 }
 ```
 
-### Example of a Custom Formatter
+### Example of a Custom Formatter with string output
 For example, we will use `Font-Awesome` with a `boolean` as input data, and display a (fire) icon when `True` or a (snowflake) when `False`. This custom formatter is actually display in the [UI sample](/ghiscoding/Angular-Slickgrid/wiki/Formatters#ui-sample) shown below.
 ```ts
 // create a custom Formatter with the Formatter type
