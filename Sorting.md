@@ -54,6 +54,16 @@ this.columnDefinitions = [
 ];
 ```
 
+### Custom Sort Comparer
+If the builtin sort comparer methods are not sufficient for your use case, you could add your own custom Sort Comparer in your Column Definitions as shown below. Note that we are only showing a simple numeric sort, just adjust it to your needs.
+```ts
+this.columnDefinitions = [{ 
+  id: 'myField', name: 'My Field',
+  sorter: (x, y) => x > y ? 1 : -1,
+  formatter: myCustomFormatter
+}];
+```
+
 ### Update Sorting Dynamically
 You can update/change the Sorting dynamically (on the fly) via the `updateSorting` method from the `SortService`. Note that calling this method will override all sorting (sorters) and replace them with the new array of sorters provided. For example, you could update the sorting from a button click or a select dropdown list with predefined filter set.
 
