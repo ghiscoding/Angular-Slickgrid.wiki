@@ -60,7 +60,7 @@ If the builtin sort comparer methods are not sufficient for your use case, you c
 ```ts
 this.columnDefinitions = [{ 
   id: 'myField', name: 'My Field',
-  sorter: (x, y) => x > y ? 1 : -1,
+  sorter: (a, b) => a > b ? 1 : -1,
   formatter: myCustomFormatter
 }];
 ```
