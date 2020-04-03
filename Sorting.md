@@ -1,6 +1,7 @@
 #### Index
 - [Usage](/ghiscoding/Angular-Slickgrid/wiki/Sorting#usage)
 - [Sorting Complex Objects](/ghiscoding/Angular-Slickgrid/wiki/Sorting#how-to-sort-complex-objects)
+- [Custom Sort Comparer](/ghiscoding/Angular-Slickgrid/wiki/Sorting#custom-sort-comparer)
 - [Update Sorting Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Sorting#update-sorting-dynamically)
 
 ### Demo
