@@ -1,5 +1,9 @@
-##### updated doc to `1.x` version
+##### index
+- [TypeScript signature](/ghiscoding/Angular-Slickgrid/wiki/OData#typescript-signature)
+- [Usage](/ghiscoding/Angular-Slickgrid/wiki/OData#grid-definition--call-of-backendserviceapi)
+- [OData v4](/ghiscoding/Angular-Slickgrid/wiki/OData#odata-v4)
 
+### Description
 OData Backend Service (for Pagination purposes) to get data from a backend server with the help of OData.
 
 ### Note
@@ -104,6 +108,27 @@ export class MyComponent implements OnInit {
     this.dataset = response.items as Customer[];
   }
 }
+```
+
+### OData v4
+By default the OData version is set to 2 because it was implemented with that version. If you wish to use version 4, then just change the `version: 4` 
+
+```ts
+this.gridOptions = {      
+  backendServiceApi: {
+    service: new GridOdataService(),
+      options: {
+        enableCount: true, // add the count in the OData query, which will return a property named "odata.count" (v2) or "@odata.count" (v4)
+        version: 4        // defaults to 2, the query string is slightly different between OData 2 and 4
+      },
+      process: (query) => this.getCustomerApiCall(query),
+      postProcess: (response) => {
+        this.metrics = response.metrics;
+        this.displaySpinner(false);
+        this.getCustomerCallback(response);
+      }
+  } as OdataServiceApi
+};
 ```
 
 ### UI Sample of the OData demo
