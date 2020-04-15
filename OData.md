@@ -111,7 +111,7 @@ export class MyComponent implements OnInit {
 ```
 
 ### OData v4
-By default the OData version is set to 2 because it was implemented with that version. If you wish to use version 4, then just change the `version: 4` 
+By default the OData version is set to 2 because it was implemented with that version. If you wish to use version 4, then just change the `version: 4`, there are subtle differences.
 
 ```ts
 this.gridOptions = {      
