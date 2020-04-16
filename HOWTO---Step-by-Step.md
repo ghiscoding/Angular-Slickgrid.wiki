@@ -1,5 +1,6 @@
 ### 1. Install NPM Package
-Install the `Angular-Slickgrid`, `Slickgrid`, `Bootstrap 3.x` (or `4.x`), `Font-Awesome` and `jQuery 3.x` NPM packages with
+Install the `Angular-Slickgrid`, `Bootstrap 3.x` (or `4.x`), `Font-Awesome` and `jQuery 3.x` NPM packages with
+(Bootstrap, Font-Awesome are optional, you can choose other lib if you wish)
 ```bash
 npm install --save angular-slickgrid jquery bootstrap font-awesome
 # or with yarn add
@@ -148,7 +149,7 @@ Also note that every time you want to use a translation key, you simply have to 
 ### 6. Create a basic grid
 and then configure the Column Definitions, Grid Options and pass a Dataset to the grid:
 ```ts
-import { Column, GridOption } from 'aurelia-slickgrid';
+import { Column, GridOption } from 'angular-slickgrid';
 
 export class GridBasicComponent {
   columnDefinitions: Column[] = [];
