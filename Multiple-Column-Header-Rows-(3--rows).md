@@ -5,7 +5,7 @@ Angular-Slickgrid by default will use 2 rows to display each Column Headers, in 
 If you use SASS, you can simply change the `$header-row-count` variable and you're good to go. However, please note that this affects **all** your grids. If that is not what you want then keep reading.
 
 Example:
-```sass
+```scss
 $header-row-count: 2;
 @import '../node_modules/angular-slickgrid/styles/sass/slickgrid-theme-bootstrap.scss';
 ```
@@ -25,7 +25,7 @@ For example, let say your grid as the `gridId` of `mygrid`, with the following c
 
 You have to copy the id `mygrid` into the SASS code shown below (replace `mygrid` to your need). You also need to adjust the height in pixels, for 3 rows `55px` seems to be a good number to use. You can also move the sort indicators as shown below.
 
-```sass
+```scss
 #slickGridContainer-mygrid {
     .slickgrid-container .slick-header-columns {
         .slick-header-column {
