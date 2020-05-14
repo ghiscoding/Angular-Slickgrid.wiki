@@ -36,7 +36,7 @@
     * [Dynamically Change Row CSS Classes](/ghiscoding/Angular-Slickgrid/wiki/Dynamically-Add-CSS-Classes-to-Item-Rows)
     * [Excel Copy Buffer](/ghiscoding/Angular-Slickgrid/wiki/Excel-Copy-Buffer-Plugin)
     * [Export to Excel](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel)
-    * [Export to File (CSV/Tab)](/ghiscoding/Angular-Slickgrid/wiki/Export-to-File)
+    * [Export to File (CSV/Txt)](/ghiscoding/Angular-Slickgrid/wiki/Export-to-File)
     * [Grid State & Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset)
     * [Grouping & Aggregators](/ghiscoding/Angular-Slickgrid/wiki/Grouping-&-Aggregators)
     * [Row Colspan](/ghiscoding/Angular-Slickgrid/wiki/Row-Colspan)
