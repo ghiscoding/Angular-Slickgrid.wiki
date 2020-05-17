@@ -1,5 +1,6 @@
-##### index
+#### index
 - [Using built-in Themes](/ghiscoding/Angular-Slickgrid/wiki/SVG-Icons#using-built-in-themes)
+- [Using SVG with SASS](/ghiscoding/Angular-Slickgrid/wiki/SVG-Icons#using-custom-svgs-with-sass)
 
 
 ### Description
