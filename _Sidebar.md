@@ -5,6 +5,7 @@
 * Installation
     * [HOWTO - Step by Step](/ghiscoding/angular-slickgrid/wiki/HOWTO---Step-by-Step)
     * [NPM Package](/ghiscoding/angular-slickgrid/wiki/Download-and-Install-it)
+* Styling
     * [CSS / SASS Styling](/ghiscoding/Angular-Slickgrid/wiki/Styling)
        * [Display Column Header in 3+ Rows](/ghiscoding/Angular-Slickgrid/wiki/Multiple-Column-Header-Rows-(3--rows))
     * [IE11 - Polyfills](/ghiscoding/Angular-Slickgrid/wiki/Internet-Explorer-11---Polyfills)
