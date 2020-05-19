@@ -9,6 +9,7 @@
     * [CSS / SASS Styling](/ghiscoding/Angular-Slickgrid/wiki/Styling)
        * [Display Column Header in 3+ Rows](/ghiscoding/Angular-Slickgrid/wiki/Multiple-Column-Header-Rows-(3--rows))
     * [IE11 - Polyfills](/ghiscoding/Angular-Slickgrid/wiki/Internet-Explorer-11---Polyfills)
+    * [SVG Icons](/ghiscoding/Angular-Slickgrid/wiki/SVG-Icons)
 * Interfaces/Models
     * [Column](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/column.interface.ts)
     * [Grid Options](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/gridOption.interface.ts)
