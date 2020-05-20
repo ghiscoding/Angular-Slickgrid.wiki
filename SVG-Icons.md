@@ -23,7 +23,7 @@ The Material & Salesforce Themes are now using SVGs for the icons used by the gr
 
 ##### with SASS
 ```scss
-/* change any SASS variables */
+/* change any SASS variables before loading the theme */
 $primary-color: green;
 
 /* style.scss */
