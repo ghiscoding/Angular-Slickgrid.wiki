@@ -18,11 +18,14 @@ The Material & Salesforce Themes are now using SVGs for the icons used by the gr
 ##### with CSS
 ```css
 /* style.css */
-@import 'angular-slickgrid/styles/sass/slickgrid-theme-bootstrap.scss';
+@import 'angular-slickgrid/styles/sass/slickgrid-theme-bootstrap.css';
 ```
 
 ##### with SASS
 ```scss
+/* change any SASS variables */
+$primary-color: green;
+
 /* style.scss */
 @import 'angular-slickgrid/styles/sass/slickgrid-theme-bootstrap.scss';
 ```
