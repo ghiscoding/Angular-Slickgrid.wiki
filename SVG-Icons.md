@@ -19,6 +19,10 @@ The Material & Salesforce Themes are now using SVGs for the icons used by the gr
 ```css
 /* style.css */
 @import 'angular-slickgrid/styles/css/slickgrid-theme-bootstrap.css';
+
+// or other Themes
+// @import 'angular-slickgrid/styles/css/slickgrid-theme-material.css';
+// @import 'angular-slickgrid/styles/css/slickgrid-theme-salesforce.css';
 ```
 
 ##### with SASS
@@ -28,6 +32,10 @@ $primary-color: green;
 
 /* style.scss */
 @import 'angular-slickgrid/styles/sass/slickgrid-theme-bootstrap.scss';
+
+// or other Themes
+// @import 'angular-slickgrid/styles/sass/slickgrid-theme-material.scss';
+// @import 'angular-slickgrid/styles/sass/slickgrid-theme-salesforce.scss';
 ```
 
 ### Using Custom SVGs with SASS
