@@ -4,8 +4,8 @@ One of the best javascript datagrid [SlickGrid](https://github.com/mleibman/Slic
 ### SlickGrid Source
 We will be using [6pac - SlickGrid fork](https://github.com/6pac/SlickGrid/) (the most active fork with over 800+ stars, since the original repo of @mleibman is now inactive by it's author for personal reasons).
 
-### Goal
-The goal is of course to be able to run SlickGrid within Angular 4+ but also to incorporate as much as possible the entire list of functionalities that SlickGrid offers (you can see a vast list of samples on the [6pac SlickGrid examples](https://github.com/6pac/SlickGrid/wiki/Examples) website) and more extras... 
+### Like it? :star: it
+You like and use this great library `Angular-Slickgrid`? Be sure to upvote :star: and feel free to contribute. :construction_worker:
 
 ### Demo page
 [Demo page](https://ghiscoding.github.io/Angular-Slickgrid) includes sample for most of the features and it keeps growing (so you might want to consult it whenever a new version comes out).
