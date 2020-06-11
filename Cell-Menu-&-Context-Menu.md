@@ -1,6 +1,9 @@
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/context) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-contextmenu.component.ts)
 
+### Description
+The Cell Menu and Context Menu are very similar, they have roughly the same structure except that a Cell Menu (commonly used as an Action Menu) is set on a Column Definition and there could be 1 or more Cell Menus. While on the other hand, a Context Menu is defined in the Grid Options and there can be only 1 per grid. The other difference is that a Cell Menu is triggered by a cell click, while the Context Menu is triggered by a mouse right+click. The Context Menu also has couple of built-in commands like the "Copy" (to copy cell content) and the "Export ..." (Excel or Text depending on which one you have enabled) and finally all the Grouping commands when using a grid with Grouping, these built-in commands could be disabled is you wish.
+
 ## Cell Menu Usage
 
 ##### View
