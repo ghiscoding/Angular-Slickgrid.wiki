@@ -14,7 +14,7 @@
     * [Column](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/column.interface.ts)
     * [Grid Options](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/gridOption.interface.ts)
 * Column Functionalities
-    * [Cell Menu (e.g. Action Menu)](/ghiscoding/Angular-Slickgrid/wiki/Cell-Menu-&-Context-Menu)
+    * [Cell Menu (Action Menu)](/ghiscoding/Angular-Slickgrid/wiki/Cell-Menu-&-Context-Menu)
     * [Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors)
     * [Formatters](/ghiscoding/Angular-Slickgrid/wiki/Formatters)
     * [Sorting](/ghiscoding/Angular-Slickgrid/wiki/Sorting)
