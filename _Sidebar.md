@@ -14,6 +14,7 @@
     * [Column](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/column.interface.ts)
     * [Grid Options](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/gridOption.interface.ts)
 * Column Functionalities
+    * [Cell Menu (e.g. Action Menu)](/ghiscoding/Angular-Slickgrid/wiki/Cell-Menu-&-Context-Menu)
     * [Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors)
     * [Formatters](/ghiscoding/Angular-Slickgrid/wiki/Formatters)
     * [Sorting](/ghiscoding/Angular-Slickgrid/wiki/Sorting)
@@ -33,6 +34,7 @@
        * [Component Sample](/ghiscoding/Angular-Slickgrid/wiki/Localization---Component-Sample)
 * Grid Functionalities
     * [Auto-Resize / Resizer Service](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize)
+    * [Cell Menu & Context Menu](/ghiscoding/Angular-Slickgrid/wiki/Cell-Menu-&-Context-Menu)
     * [On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
     * [Add/Delete/Update or Highlight item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item)
     * [Dynamically Change Row CSS Classes](/ghiscoding/Angular-Slickgrid/wiki/Dynamically-Add-CSS-Classes-to-Item-Rows)
