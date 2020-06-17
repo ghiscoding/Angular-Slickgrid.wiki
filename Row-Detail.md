@@ -166,6 +166,7 @@ Same concept as the preload, we pass an Angular Component to the `viewComponent`
         //  ... row detail options
 
         // View Component to load when row detail data is ready
+        // also make sure that it's part of your App Module `entryComponents` array
         viewComponent: RowDetailViewComponent,
       }
     };
@@ -228,6 +229,20 @@ export class RowDetailViewComponent {
   }
 }
 ```
+###### App Module 
+Also make sure that it's part of your App Module `entryComponents` array since this will be a dynamically created component.
+
+```ts
+@NgModule({
+  declarations: [ /**...*/ ],
+
+  // dynamically created components
+  entryComponents: [
+    RowDetailViewComponent,
+  ],
+}
+```
+
 
 ### Access Parent Component (grid) from the Child Component (row detail)
 The Row Detail provides you access to the following references (SlickGrid, DataView, Parent Component and the Addon (3rd party plugin)), however please note that all of these references are available from the start **except** the Parent Component instance, for that one you need to reference it inside your Row Detail Grid Options like so:
