@@ -164,6 +164,8 @@ First of... Why can't we use Angular Component with Customer Formatters? Because
 
 Also note that the limitation that a Custom Formatters only accepts String comes from the core lib (SlickGrid) and there's nothing Angular-Slickgrid can change about that (or if you know how to overcome this issue then please create a PR), the only alternative, like I said earlier, is to use `asyncPostRender` with it's drawback (it's slightly slower to render). 
 
+A **Better Solution** is to use Custom Formatters **as much as possible** because using an Angular Components with `asyncPostRender` are **SLOW**. They are slow because they require a full cycle, cannot be cached and are rendered **after** (because of their asynchronous nature) the entire row, while Custom Formatters are rendered at the same time as the row itself since they are synchronous in nature. 
+
 ##### Examples
 - [Example 22](https://ghiscoding.github.io/Angular-Slickgrid/#/angular-components) | [Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-angular.component.ts#L155) | [animated gif](https://user-images.githubusercontent.com/643976/53061045-87346580-348a-11e9-95f3-dfe33be6e966.gif)
 
