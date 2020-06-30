@@ -5,6 +5,7 @@
 - [Common Formatter Options](/ghiscoding/Angular-Slickgrid/wiki/Formatters#common-formatter-options)
 - [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Formatters#common-formatter-options)
 - [Using Angular Component with AsyncPostRenderer](/ghiscoding/Angular-Slickgrid/wiki/Formatters#using-angular-component-with-asyncpostrenderer)
+  - they are **slower** by nature, you should always focus on using Custom Formatters instead
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/formatter) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-formatter.component.ts)
