@@ -1,6 +1,7 @@
 ### Index
 - [Built-in Formatter](/ghiscoding/Angular-Slickgrid/wiki/Formatters#provided-formatters)
 - [Extra Params/Arguments](/ghiscoding/Angular-Slickgrid/wiki/Formatters#extra-argumentsparams)
+- [Using Multiple Formatters](/ghiscoding/Angular-Slickgrid/wiki/Formatters#using-multiple-formatters)
 - [Custom Formatter](/ghiscoding/Angular-Slickgrid/wiki/Formatters#custom-formatter)
 - [Common Formatter Options](/ghiscoding/Angular-Slickgrid/wiki/Formatters#common-formatter-options)
 - [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Formatters#common-formatter-options)
