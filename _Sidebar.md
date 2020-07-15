@@ -55,6 +55,7 @@
     * [Pinning (frozen) of Columns/Rows](/ghiscoding/Angular-Slickgrid/wiki/Pinned-(aka-Frozen)-Columns-Rows)
 * [SlickGrid & DataView objects](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-&-DataView-Objects)
 * Backend Services
+    * [Custom Backend Service](/ghiscoding/Angular-Slickgrid/wiki/Custom-Backend-Service)
     * [OData](/ghiscoding/Angular-Slickgrid/wiki/OData)
     * [GraphQL](/ghiscoding/Angular-Slickgrid/wiki/GraphQL)
       * [JSON Result Structure](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-JSON-Result)
