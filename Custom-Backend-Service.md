@@ -8,6 +8,8 @@ Yes you can add a different Custom Backend Service and Pagination as it is shown
 
 To create your own Custom Backend Service, I suggest you take the code of the [GraphqlService](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/services/graphql.service.ts) and rewrite the internal of each methods. The thing to remember is that you have to implement the `BackendService` as defined in the GraphqlService (`export class GraphqlService implements BackendService`). 
 
+_Note that the main differences between the OData and GraphQL is that GraphQL requires the list of all fields the will be returned while OData doesn't need it at all and will by default return every fields._
+
 You typically want to implement your service following these TypeScript interfaces
 - [backendService.interface.ts](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/backendService.interface.ts)
 - [backendServiceApi.interface.ts](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/backendServiceApi.interface.ts)
