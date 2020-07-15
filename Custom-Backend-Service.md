@@ -1,7 +1,7 @@
 Topic and question discussed in this [issue #524](https://github.com/ghiscoding/Angular-Slickgrid/issues/524)
 
 ### Intro
-The lib currently supports OData and GraphQL, if you want to use and create a different Backend Service, then follow the steps below.
+The lib currently supports OData and GraphQL with built-in Services, if you want to use and create a different and Custom Backend Service, then follow the steps below.
 
 ### Instructions
 Yes you can add a different Custom Backend Service and Pagination as it is shown in this [Example](https://ghiscoding.github.io/Angular-Slickgrid/#/swt) that was created by another user (for an Oracle DB if I remember correctly). The code for that example all have the `swt` prefix and I think this [swt-common-grid.component.ts](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/swt-common-grid.component.ts) is the Backend Service one.
