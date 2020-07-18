@@ -2,6 +2,7 @@
 
 ### Index
 - [Inline Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors#inline-editors)
+  - [Editor `outputType` and `saveOutputType`](/ghiscoding/Angular-Slickgrid/wiki/Editors#editor-output-type--save-output-type)
   - [Select (single/multi) Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors#select-editors)
   - [Custom Editor](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-inline-editor)
   - [Custom Editor with Angular Components](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-editor-with-angular-components)
