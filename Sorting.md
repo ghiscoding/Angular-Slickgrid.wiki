@@ -3,6 +3,7 @@
 - [Sorting Complex Objects](/ghiscoding/Angular-Slickgrid/wiki/Sorting#how-to-sort-complex-objects)
 - [Custom Sort Comparer](/ghiscoding/Angular-Slickgrid/wiki/Sorting#custom-sort-comparer)
 - [Update Sorting Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Sorting#update-sorting-dynamically)
+- [Dynamic Query Field](/ghiscoding/Angular-Slickgrid/wiki/Sorting#dynamic-query-field)
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
