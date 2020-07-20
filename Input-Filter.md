@@ -3,6 +3,7 @@
 - [Filtering with Localization](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filtering-with-localization-i18n)
 - [Filter Complex Object](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filter-complex-object)
 - [Update Filters Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#update-filters-dynamically)
+- [Dynamic Query Field](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#dynamic-query-field)
 
 ### Description
 Input filter is the default filter when enabling filters.
