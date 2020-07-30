@@ -5,7 +5,7 @@ SlickGrid, the core library, has multiple controls and plugins that can be added
 ### How to get the Addon instance?
 Sometime you maybe want to use some function of the addon, for example if we use the Row Detail in Angular-Slickgrid, we enable the flag `enableRowDetailView: true` (which internally will call `new Slick.Plugins.RowDetail()`) and we pass a few options through the `rowDetailView` grid options... but what if we want to collapse all the rows? Angular-Slickgrid doesn't expose that directly but what you can do is get the addon instance and call the `collapseAll()` from it. 
 
-We can get the addon instance in 3 different ways, you choose whichever is easier for you (we'll demo with the Row Detail addon)
+We can get the addon instance in 3 different ways, you choose whichever is easier for you (we'll demo with the Row Detail addon). The Option 1 or Option 3 are probably the best way of getting the instance.
 
 1. use `onExtensionRegistered` from the `rowDetailView` grid options
 2. use the `(onAngularGridCreated)` and then use `getSlickgridAddonInstance()`
@@ -55,6 +55,7 @@ export class MyComponent {
 
   angularGridReady(angularGrid: AngularGridInstance) {
     this.angularGrid = angularGrid;
+    this.rowDetailInstance = angularGrid.extensionService.getSlickgridAddonInstance(ExtensionName.rowDetailView);
   }
 
   initGrid() {
@@ -74,35 +75,9 @@ export class MyComponent {
 }
 ```
 
-
-  /** Change dynamically `autoEdit` grid options */
-  setAutoEdit(isAutoEdit) {
-    this.isAutoEdit = isAutoEdit;
-    this.gridObj.setOptions({ autoEdit: isAutoEdit }); // change the grid option dynamically
-    return true;
-  }
-
-  collapseAllGroups() {
-    this.dataviewObj.collapseAllGroups();
-  }
-
-  expandAllGroups() {
-    this.dataviewObj.expandAllGroups();
-  }
-}
-```
-
+#### Option 3. `(onAngularGridCreated)` with `extensions.[addonName].instance`
 ##### View
 ```html
-<span id="radioAutoEdit">
-    <label class="radio-inline control-label" for="radioTrue">
-        <input type="radio" name="inlineRadioOptions" id="radioTrue" checked [value]="isAutoEdit" (change)="setAutoEdit(true)"> ON (single-click)
-    </label>
-    <label class="radio-inline control-label" for="radioFalse">
-        <input type="radio" name="inlineRadioOptions" id="radioFalse" [value]="isAutoEdit" (change)="setAutoEdit(false)"> OFF (double-click)
-    </label>
-</span>
-
 <angular-slickgrid gridId="grid2"
           [columnDefinitions]="columnDefinitions"
           [gridOptions]="gridOptions"
@@ -110,40 +85,31 @@ export class MyComponent {
           (onAngularGridCreated)="angularGridReady($event)">
 </angular-slickgrid>
 ```
-
 ##### Component
-```javascript
-import { AngularGridInstance, Column, GridOption } from 'angular-slickgrid';
-
-export class MyApp {
+```ts
+export class MyComponent {
+  rowDetailInstance: any;
   angularGrid: AngularGridInstance;
   columnDefinitions: Column[];
-  gridOptions: GridOption;
-  dataset: any[];
-  isAutoEdit = true;
-  gridObj: any;
-  dataViewObj: any;
-
 
   angularGridReady(angularGrid: AngularGridInstance) {
     this.angularGrid = angularGrid;
-    this.gridObj = angularGrid.slickGrid;
-    this.dataViewObj = angularGrid.dataView;
+    this.rowDetailInstance = angularGrid.extensions.rowDetailView.instance;
   }
 
-  /** Change dynamically `autoEdit` grid options */
-  setAutoEdit(isAutoEdit) {
-    this.isAutoEdit = isAutoEdit;
-    this.gridObj.setOptions({ autoEdit: isAutoEdit }); // change the grid option dynamically
-    return true;
+  initGrid() {
+    this.gridOptions = {
+      enableRowDetailView: true,
+      rowDetailView: {
+        // ... other options
+      }
+    };
   }
 
-  collapseAllGroups() {
-    this.dataviewObj.collapseAllGroups();
-  }
-
-  expandAllGroups() {
-    this.dataviewObj.expandAllGroups();
+  closeAllRowDetail() {
+    if (this.rowDetailInstance) {
+      this.rowDetailInstance.collapseAll();
+    }
   }
 }
 ```
