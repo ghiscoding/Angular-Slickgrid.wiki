@@ -20,10 +20,13 @@
 - [Disabling specific cell Edit](/ghiscoding/Angular-Slickgrid/wiki/Editors#disabling-specific-cell-edit)
 - [Editors on Mobile Phone](/ghiscoding/Angular-Slickgrid/wiki/Editors#editors-on-mobile-phone)
 
-## Inline Editors
+## Description
 `Angular-Slickgrid` ships with a few default inline editors (checkbox, dateEditor, float, integer, text, longText, slider). You can see the full list [here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors). 
 
 **Note:** For the Float Editor, you can provide decimal places with your column definition, defaults to 0 decimal places (e.g. `editor: { params: { decimalPlaces: 2 }}`)
+
+### Required Grid Option
+Editors won't work without the flag `enableCellNavigation: true` set in your Grid Options, so make sure to always add that enabled.
 
 ### Demo
 ##### with plain javascript/jQuery
@@ -54,6 +57,11 @@ this.columnDefinitions = [
     type: FieldType.number, editor: { model: Editors.checkbox } 
   }
 ];
+
+this.gridOptions {
+  enableCellNavigation: true, // <<-- VERY IMPORTANT, it won't work without this flag enabled
+  editable: true,
+};
 ```
 
 #### Editor Output Type & Save Output Type
