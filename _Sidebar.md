@@ -12,6 +12,7 @@
     * [SVG Icons](/ghiscoding/Angular-Slickgrid/wiki/SVG-Icons)
 * Interfaces/Models
     * [Column](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/column.interface.ts)
+    * [Field Type](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/fieldType.enum.ts)
     * [Grid Options](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/gridOption.interface.ts)
 * Column Functionalities
     * [Cell Menu (Action Menu)](/ghiscoding/Angular-Slickgrid/wiki/Cell-Menu)
