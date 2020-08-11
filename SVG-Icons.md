@@ -96,3 +96,6 @@ There is also a SASS Mixin to convert the color using only SASS as posted [here]
   @include recolor(#ff0000, 0.8);
 }
 ```
+Note that even though the code is smaller and more human readable, in reality the code will still produce the necessary `filter`
+
+`@include recolor(#ff0000, 0.8);` will in fact be replaced by `filter: invert(32%) sepia(96%) saturate(7466%) hue-rotate(356deg) brightness(97%) contrast(120%);`
