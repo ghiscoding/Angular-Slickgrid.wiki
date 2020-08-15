@@ -4,7 +4,6 @@
 - [How to change SVG color?](/ghiscoding/Angular-Slickgrid/wiki/SVG-Icons#how-to-change-svg-color)
 - [SVG Colors CSS Classes](/ghiscoding/Angular-Slickgrid/wiki/SVG-Icons#svg-colors-css-classes)
 
-
 ### Description
 Angular-Slickgrid was built with a Font set, mainly Font-Awesome 4, and if you use SASS it was easy enough to replace Font-Awesome to any other Font based set. The question is how do we use SVG instead of a Font? Most frameworks are switching to SVGs instead of Fonts (for smaller size and also efficiency). Angular-Slickgrid now has 2/3 Styling Themes that support SVGs which are Material Design & Salesforce Themes. These 2 new Themes use a subset of [Material Design Icons](https://materialdesignicons.com/) SVGs (even a portion of the Salesforce theme). There are no Font-Awesome 5, I wouldn't mind adding a new Theme for that and if you wish to contribute then please open a new issue.
 
@@ -106,7 +105,23 @@ To help with all of this, we added a few colors (basically took the same colors 
 
 **NOTE:** You can use these colors on Text and/or Icon **but** remember that we are using CSS `filter`, that is not the same as using CSS `color` or `background-color`, so don't expect to see the `color` in your CSS but instead look at the `filter`.
  
-![image](https://user-images.githubusercontent.com/643976/90322904-fd067980-df27-11ea-9855-e26f1bdab24f.png)
+```scss
+// SASS colors 
+$color-primary: $primary-color;
+$color-secondary: #6c757d;
+$color-success: #28a745;
+$color-danger: #dc3545;
+$color-warning: #ffc107;
+$color-info: #17a2b8;
+$color-light: #f8f9fa;
+$color-dark: #343a40;
+$color-body: #212529;
+$color-muted: #6c757d;
+$color-white: #ffffff;
+```
+![image](https://user-images.githubusercontent.com/643976/90323119-d4cc4a00-df2a-11ea-8a30-802b4dc5e0c4.png)
+
+
 
 ##### HTML Color Test
 ```html
@@ -146,9 +161,17 @@ To help with all of this, we added a few colors (basically took the same colors 
   <span class="color-body-dark">color-body-dark <i class="mdi mdi-help-circle"></i></span>
 </div>
 <div>
+  <span class="color-muted">color-muted <i class="mdi mdi-help-circle"></i></span> -
+  <span class="color-muted-light">color-muted-light <i class="mdi mdi-help-circle"></i></span> -
+  <span class="color-muted-dark">color-muted-dark <i class="mdi mdi-help-circle"></i></span>
+</div>
+<div>
   <span class="color-dark">color-dark <i class="mdi mdi-help-circle"></i></span>
 </div>
 <div style="background-color: rgb(34, 34, 34)">
   <span class="color-light">color-light <i class="mdi mdi-help-circle"></i></span>
+</div>
+<div style="background-color: rgb(34, 34, 34)">
+  <span class="color-white">color-white <i class="mdi mdi-help-circle"></i></span>
 </div>
 ```
