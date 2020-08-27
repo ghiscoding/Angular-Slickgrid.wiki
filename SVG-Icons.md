@@ -3,6 +3,7 @@
 - [Using SVG with SASS](/ghiscoding/Angular-Slickgrid/wiki/SVG-Icons#using-custom-svgs-with-sass)
 - [How to change SVG color?](/ghiscoding/Angular-Slickgrid/wiki/SVG-Icons#how-to-change-svg-color)
 - [List of included Material SVG Icons](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/material-svg-icons.scss)
+  - We only include a small subset, about 60 out of the 4000 icons
 - [SVG Colors CSS Classes](/ghiscoding/Angular-Slickgrid/wiki/SVG-Icons#svg-colors-css-classes)
 
 ### Description
