@@ -17,6 +17,7 @@
 * Column Functionalities
     * [Cell Menu (Action Menu)](/ghiscoding/Angular-Slickgrid/wiki/Cell-Menu)
     * [Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors)
+      * [AutoComplete](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Editor)
     * [Formatters](/ghiscoding/Angular-Slickgrid/wiki/Formatters)
     * [Sorting](/ghiscoding/Angular-Slickgrid/wiki/Sorting)
     * Filters
