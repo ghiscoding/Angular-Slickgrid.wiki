@@ -8,6 +8,7 @@
 - [How to add Translation](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#how-to-add-translation)
 - Collection Options
    - [Add Blank Entry](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-add-blank-entry)
+   - [Add Custom Entry at Beginning/End of Collection](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-add-custom-entry-at-the-beginningend-of-the-collection)
    - [Collection Async Load](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-async-load)
    - [Custom Structure](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#custom-structure-keylabel-pair)
    - [Custom Structure with Translation](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#custom-structure-with-translation)
