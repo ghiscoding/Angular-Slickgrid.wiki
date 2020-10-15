@@ -1,5 +1,3 @@
-##### updated doc to `1.x` version
-
 #### index
 - [Single Row Selection](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#single-row-selection)
 - [Multiple Row Selections](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#multiple-row-selections)
