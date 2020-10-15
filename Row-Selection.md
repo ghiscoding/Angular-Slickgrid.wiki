@@ -16,7 +16,7 @@ For row selection, you can simply play with couple of grid options (see below) a
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/selection) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-rowselection.component.ts)
 
 ## Single Row Selection
-For a single row selection, you need to `enableCellNavigation` and `enableRowSelection` to `True` and as describe earlier, subscribe to `onSelectedRowsChanged` (for that you need to bind to `(gridChanged)`). 
+For a single row selection, you need to have `enableCellNavigation: true`, `enableRowSelection: true` and `multiSelect: false` and as described earlier, subscribe to `onSelectedRowsChanged` (for that you need to bind to `(gridChanged)`). 
 
 **Note:** if you want to change from Multiple Selections to Single Selection (and vice-versa), you could use the grid options `enableCellNavigation` flag, however this is not possible when using Inline Editors since this flag is required. However, there is no other known ways of toggling dynamically.
 
@@ -31,12 +31,13 @@ For a single row selection, you need to `enableCellNavigation` and `enableRowSel
 ```
 
 #### Component
-```javascript
+```ts
 this.gridOptions = {
   enableAutoResize: true,
   enableCellNavigation: true,
   enableCheckboxSelector: true,
-  enableRowSelection: true
+  enableRowSelection: true,
+  multiSelect: false,
 }
 
 onSelectedRowsChanged(e, args) {
