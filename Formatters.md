@@ -22,6 +22,8 @@ For a [UI sample](/ghiscoding/Angular-Slickgrid/wiki/Formatters#ui-sample), scro
 `Angular-Slickgrid` ships with a few `Formatters` by default which helps with common fields, you can see the [entire list here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/formatters). 
 
 #### List of provided `Formatters`
+- `alignCenter`: Align cell value to the center (alias to `Formatters.center`)
+- `alignRight`: Align cell value to the right
 - `arrayObjectToCsv`: Takes an array of complex objects converts it to a comma delimited string.
 - `arrayToCsv` : takes an array of text and returns it as CSV string
 - `bold`: show value in bold font weight
