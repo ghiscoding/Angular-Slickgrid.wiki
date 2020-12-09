@@ -1,14 +1,14 @@
 #### index
-  - [Editor Options (multipleSelectOption interface)](/ghiscoding/slickgrid-universal/wiki/Select-Dropdown-Editor-(single-multiple)#editor-options-multipleselectoption-interface)
-  - [Complex Object](/ghiscoding/slickgrid-universal/wiki/Select-Dropdown-Editor-(single-multiple)#complex-object)
-  - [Collection Async Load](/ghiscoding/slickgrid-universal/wiki/Select-Dropdown-Editor-(single-multiple)#collection-async-load)
-  - [Collection Label Prefix/Suffix](/ghiscoding/slickgrid-universal/wiki/Select-Dropdown-Editor-(single-multiple)#collection-label-prefixsuffix)
-  - [Collection Label Render HTML](/ghiscoding/slickgrid-universal/wiki/Select-Dropdown-Editor-(single-multiple)#collection-label-render-html)
-  - [`multiple-select.js` Options](/ghiscoding/slickgrid-universal/wiki/Select-Dropdown-Editor-(single-multiple)#multiple-selectjs-options)
-  - See the [Editors - Wiki](https://github.com/ghiscoding/slickgrid-universal/wiki/Editors) for more general info about Editors (validators, event handlers, ...)
+  - [Editor Options (multipleSelectOption interface)](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple)#editor-options-multipleselectoption-interface)
+  - [Complex Object](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple)#complex-object)
+  - [Collection Async Load](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple)#collection-async-load)
+  - [Collection Label Prefix/Suffix](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple)#collection-label-prefixsuffix)
+  - [Collection Label Render HTML](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple)#collection-label-render-html)
+  - [`multiple-select.js` Options](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple)#multiple-selectjs-options)
+  - See the [Editors - Wiki](/ghiscoding/Angular-Slickgrid/wiki/Editors) for more general info about Editors (validators, event handlers, ...)
 
 ## Select Editors
-The library ships with two select editors: `singleSelectEditor` and the `multipleSelectEditor`. Both support the [multiple-select](https://github.com/ghiscoding/multiple-select-adapted/blob/master/src/multiple-select.js) library, but fallback to the bootstrap form-control style if you decide to exclude this library from your build. These editors will work with a list of foreign key values (custom structure not supported) and can be displayed properly with the [collectionFormatter](/ghiscoding/slickgrid-universal/blob/master/packages/common/src/formatters/collectionFormatter.ts). 
+The library ships with two select editors: [singleSelectEditor](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/editors/singleSelectEditor.ts) and the [multipleSelectEditor](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/editors/multipleSelectEditor.ts). Both support the [multiple-select](/ghiscoding/Angular-Slickgrid/tree/master/src/assets/lib/multiple-select) library, but fallback to the bootstrap form-control style if you decide to exclude this library from your build. These editors will work with a list of foreign key values (custom structure not supported) and can be displayed properly with the [collectionFormatter](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/formatters/collectionFormatter.ts). [example 3](https://ghiscoding.github.io/Angular-Slickgrid/#/editor) has all the details for you to get started with these editors.
 
 Here's an example with a `collection`, `collectionFilterBy` and `collectionSortBy`
 
@@ -34,7 +34,7 @@ this.columnDefinitions = [
 ```
 
 ### Editor Options (`MultipleSelectOption` interface)
-All the available options that can be provided as `editorOptions` to your column definitions can be found under this [multipleSelectOption interface](https://github.com/ghiscoding/slickgrid-universal/blob/master/packages/common/src/interfaces/multipleSelectOption.interface.ts) and you should cast your `editorOptions` to that interface to make sure that you use only valid options of the `multiple-select.js` library. 
+All the available options that can be provided as `editorOptions` to your column definitions can be found under this [multipleSelectOption interface](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/multipleSelectOption.interface.ts) and you should cast your `editorOptions` to that interface to make sure that you use only valid options of the `multiple-select.js` library. 
 
 ```ts
 editor: {
@@ -133,9 +133,9 @@ this.columnDefinitions = [
 ```
 
 ### `multiple-select.js` Options
-You can use any options from [Multiple-Select.js](http://wenzhixin.net.cn/p/multiple-select) and add them to your `filterOptions` property. However please note that this is a customized version of the original (all original [lib options](http://wenzhixin.net.cn/p/multiple-select/docs/) are available so you can still consult the original site for all options).
+You can use any options from [Multiple-Select.js](http://wenzhixin.net.cn/p/multiple-select) and add them to your `filterOptions` property. However please note that this is a customized version of the original (all original [lib options](http://wenzhixin.net.cn/p/multiple-select/docs/) are available so you can still consult the original site for all options). 
 
-Couple of small options were added to suit SlickGrid-Universal needs, which is why it points to `slickgrid-universal/lib` folder (which is our customized version of the original). This lib is required if you plan to use `multipleSelect` or `singleSelect` Filters. What was customized to (compare to the original) is the following:
+Couple of small options were added to suit Angular-SlickGrid needs, which is why it points to `angular-slickgrid/lib` folder (which is our customized version of the original). This lib is required if you plan to use `multipleSelect` or `singleSelect` Filters. What was customized to (compare to the original) is the following:
 - `okButton` option was added to add an OK button for simpler closing of the dropdown after selecting multiple options.
   - `okButtonText` was also added for locale (i18n)
 - `offsetLeft` option was added to make it possible to offset the dropdown. By default it is set to 0 and is aligned to the left of the select element. This option is particularly helpful when used as the last right column, not to fall off the screen.
