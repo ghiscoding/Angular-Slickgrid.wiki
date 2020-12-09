@@ -9,7 +9,7 @@
 - [onClick Editor (icon click)](/ghiscoding/Angular-Slickgrid/wiki/Editors#onclick-editor-icon-click)
 - [Event through Slick Grid object](/ghiscoding/Angular-Slickgrid/wiki/Editors#event-through-slick-grid-object)
 - [AutoComplete Editor](/ghiscoding/Angular-Slickgrid/wiki/Editors#autocomplete-editor)
-- [Select Editors](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple))
+- [Select Editors (single/multiple)](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple))
 - [Validators](/ghiscoding/Angular-Slickgrid/wiki/Editors#validators)
    - [Custom Validator](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-validator)
 - [Disabling specific cell Edit](/ghiscoding/Angular-Slickgrid/wiki/Editors#disabling-specific-cell-edit)
