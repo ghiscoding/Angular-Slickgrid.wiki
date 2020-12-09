@@ -1,6 +1,6 @@
 ##### index
-- [Editor Options](/ghiscoding/slickgrid-universal/wiki/LongText-Editor-(textarea)#editor-options) 
-- [Custom Validator](/ghiscoding/slickgrid-universal/wiki/LongText-Editor-(textarea)#custom-validator) 
+- [Editor Options](/ghiscoding/Angular-Slickgrid/wiki/LongText-Editor-(textarea)#editor-options) 
+- [Custom Validator](/ghiscoding/Angular-Slickgrid/wiki/LongText-Editor-(textarea)#custom-validator) 
 - See the [Editors - Wiki](https://github.com/ghiscoding/slickgrid-universal/wiki/Editors) for more general info about Editors (validators, event handlers, ...)
 
 ### Demo
