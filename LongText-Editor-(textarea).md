@@ -1,15 +1,15 @@
 ##### index
 - [Editor Options](/ghiscoding/Angular-Slickgrid/wiki/LongText-Editor-(textarea)#editor-options) 
 - [Custom Validator](/ghiscoding/Angular-Slickgrid/wiki/LongText-Editor-(textarea)#custom-validator) 
-- See the [Editors - Wiki](https://github.com/ghiscoding/slickgrid-universal/wiki/Editors) for more general info about Editors (validators, event handlers, ...)
+- See the [Editors - Wiki](/ghiscoding/Angular-Slickgrid/wiki/Editors) for more general info about Editors (validators, event handlers, ...)
 
 ### Demo
-[Demo Page](https://ghiscoding.github.io/slickgrid-universal/#/example12) | [Demo Component](/ghiscoding/slickgrid-universal/blob/master/examples/webpack-demo-vanilla-bundle/src/examples/example12.ts) - ("Title" column to be more specific)
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/editor) | [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-editor.component.ts) - ("Title" column to be more specific)
 
 ### Editor Options
 You can change button texts, textarea size (cols, rows) and also change position of the textarea (auto is the default which will try to automatically find best place to position the textarea).
 
-#### [LongTextEditorOption](/ghiscoding/slickgrid-universal/blob/master/packages/common/src/interfaces/longTextEditorOption.interface.ts) Interface.
+#### [LongTextEditorOption](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/longTextEditorOption.interface.ts) Interface.
 
 ```ts
 initializeGrid() {
