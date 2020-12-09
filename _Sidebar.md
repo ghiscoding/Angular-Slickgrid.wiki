@@ -18,6 +18,8 @@
     * [Cell Menu (Action Menu)](/ghiscoding/Angular-Slickgrid/wiki/Cell-Menu)
     * [Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors)
       * [AutoComplete](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Editor)
+      * [LongText (textarea)](/ghiscoding/Angular-Slickgrid/wiki/LongText-Editor-(textarea))
+      * [Select Dropdown Editor (single/multiple)](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple))
     * [Formatters](/ghiscoding/Angular-Slickgrid/wiki/Formatters)
     * [Sorting](/ghiscoding/Angular-Slickgrid/wiki/Sorting)
     * Filters
