@@ -380,7 +380,7 @@ You can also load the collection asynchronously, but for that you will have to u
 
 #### Load the collection through an Http call
 
-```javascript
+```ts
 this.columnDefinitions = [
     {
     id: 'prerequisites', name: 'Prerequisites', field: 'prerequisites',
@@ -396,7 +396,7 @@ this.columnDefinitions = [
 #### Using Async Load when Collection is inside an Object Property
 What if my collection is nested under the response object? For that you can use `collectionInsideObjectProperty` to let the filter know how to get the collection.
 
-```javascript
+```ts
 this.columnDefinitions = [
     {
     id: 'prerequisites', name: 'Prerequisites', field: 'prerequisites',
@@ -421,7 +421,7 @@ If you want to modify the `collection` afterward (can be `collection` or even `c
 For conveniences, we will use the `collectionAsync` property for that behavior (every Filter that support `collection` automatically have this `Subject` assigned as `collectionAsync`). So you will need to find the associated `column` which has the `collectionAsync` attached to it. 
 
 For example
-```javascript
+```ts
   addItem() {
     const lastRowIndex = this.dataset.length;
     const newRows = this.mockData(1, lastRowIndex);
