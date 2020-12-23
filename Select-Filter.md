@@ -420,6 +420,8 @@ If you want to modify the `collection` afterward (can be `collection` or even `c
 
 For conveniences, we will use the `collectionAsync` property for that behavior (every Filter that support `collection` automatically have this `Subject` assigned as `collectionAsync`). So you will need to find the associated `column` which has the `collectionAsync` attached to it. 
 
+_For a live demo, visit [Example 3](https://ghiscoding.github.io/Angular-Slickgrid/#/editor) and click on "Add Item" button, then open the "Prerequisites" Filter and you will see the collection includes the newly added Task._
+
 For example
 ```ts
   addItem() {
