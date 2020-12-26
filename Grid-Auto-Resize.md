@@ -3,7 +3,8 @@
 - [Delay a Grid Resize](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#delay-a-grid-resize)
 - [Last Resize Dimension](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#last-resize-dimensions)
 - [Pause Resizer](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#pause-the-resizer-when-auto-resize-is-enabled)
-- [Add some Padding to the Calculation](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#add-some-padding-to-the-calculation)
+- [Add Grid Min/Max Height/Width](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#add-grid-minmax-heightwidth)
+- [Add some Padding to the Calculation](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#add-some-padding-to-the-calculation)
 - [Calculate Size by Container or Window Element](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#calculate-size-by-container-or-window-element)
 - [Resize Grid with Fixed Dimensions](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#resize-the-grid-with-fixed-dimensions)
 - [Troubleshooting](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#troubleshooting)
@@ -101,6 +102,21 @@ export class MyComponent {
   togglePauseResizer() {
     this.resizerPaused = !this.resizerPaused;
     this.angularGrid.resizerService.pauseResizer(this.resizerPaused);
+  }
+}
+```
+
+### Add Grid Min/Max Height/Width 
+You can set some values for minimum, maximum grid height and width that will be analyzed while executing the calculate available space for the grid.
+
+```ts
+this.gridOptions = {
+  enableAutoResize: true,
+  autoResize: {
+    maxHeight: 600,
+    minHeight: 250,
+    maxWidth: 800,
+    minWidth: 200;
   }
 }
 ```
