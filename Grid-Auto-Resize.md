@@ -104,6 +104,19 @@ export class MyComponent {
 }
 ```
 
+### Add some Padding to the Calculation
+Sometime the resizer is very close to the perfect size but you can just want to remove a bit more pixels for the total calculation, you can do that by simply adding paddings as shown below
+
+```ts
+this.gridOptions = {
+  enableAutoResize: true,
+  autoResize: {
+    sidePadding: 20,  // note that there's no left option since we don't control the grid position
+    bottomPadding: 25, // a good example of this usage is when the user adds Pagination, it adds a bottomPadding of about 30px 
+  }
+}
+```
+
 ### Calculate Size by Container or Window Element
 The default way of calculating the available size is by the window element but in some rare case you might need to calculate by the container element.
 So if you do want to calculate the size by the container, then you can write it as shown below (for more info, see issue [#175](https://github.com/ghiscoding/Angular-Slickgrid/issues/175))
