@@ -3,7 +3,7 @@
 - [Delay a Grid Resize](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#delay-a-grid-resize)
 - [Last Resize Dimension](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#last-resize-dimensions)
 - [Pause Resizer](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#pause-the-resizer-when-auto-resize-is-enabled)
-- [Calculate Size by Container or Window](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#calculate-size-by-container-or-window-element)
+- [Calculate Size by Container or Window Element](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#calculate-size-by-container-or-window-element)
 - [Resize Grid with Fixed Dimensions](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#resize-the-grid-with-fixed-dimensions)
 - [Troubleshooting](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#troubleshooting)
 
