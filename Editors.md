@@ -9,6 +9,8 @@
 - [onClick Editor (icon click)](/ghiscoding/Angular-Slickgrid/wiki/Editors#onclick-editor-icon-click)
 - [Event through Slick Grid object](/ghiscoding/Angular-Slickgrid/wiki/Editors#event-through-slick-grid-object)
 - [AutoComplete Editor](/ghiscoding/Angular-Slickgrid/wiki/Editors#autocomplete-editor)
+- Date Editor
+   - [Flatpickr Localization](/ghiscoding/Angular-Slickgrid/wiki/Editors#date-picker---flatpickr-localization)
 - [Select Editors (single/multiple)](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple))
 - [Validators](/ghiscoding/Angular-Slickgrid/wiki/Editors#validators)
    - [Custom Validator](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-validator)
