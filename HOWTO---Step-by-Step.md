@@ -146,6 +146,9 @@ Also note that every time you want to use a translation key, you simply have to 
 | columnGroup | columnGroupKey |
 | optionTitle | optionTitleKey |
 
+##### Date Picker - Flatpickr Localization
+If you use multiple locale, you will also need to import necessary Flatpickr Locale, for more info see this [Flatpickr Localization Wiki](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#date-picker---flatpickr-localization)
+
 ### 6. Create a basic grid
 and then configure the Column Definitions, Grid Options and pass a Dataset to the grid:
 ```ts
