@@ -1,7 +1,7 @@
 #### index
   - [Editor Options (multipleSelectOption interface)](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple)#editor-options-multipleselectoption-interface)
   - [Complex Object](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple)#complex-object)
-  - [Collection Async Load](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple)#collection-async-load)
+  - [Collection Async Load (same as Select Filter)](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-async-load)
   - [Collection Override](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple)#collection-override)
   - [Collection Label Prefix/Suffix](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple)#collection-label-prefixsuffix)
   - [Collection Label Render HTML](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple)#collection-label-render-html)
