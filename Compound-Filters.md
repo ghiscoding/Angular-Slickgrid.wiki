@@ -135,7 +135,7 @@ filter: {
 ```
 
 ### Date Picker - Flatpickr Localization
-In order to use different locale, you will have to import whichever Flatpickr locale you need. The best place to do these imports is in your App Module so it's global and you do it only once.
+In order to use different locale, you will have to import whichever Flatpickr locale you need. The best place to do these imports is in your App Module so it's global and you do it only once. In some rare cases it might not be sufficient, you move the import into your first entry component, typically the App Component
 
 ```ts
 import { AngularSlickgridModule } from 'angular-slickgrid';
@@ -155,4 +155,19 @@ import 'flatpickr/dist/l10n/fr';
   bootstrap: [AppComponent]
 })
 export class AppModule { }
+```
+
+or in the App Component
+```ts
+import { Component } from '@angular/core';
+import 'flatpickr/dist/l10n/fr';
+
+@Component({
+  selector: 'app-root',
+  templateUrl: './app.component.html',
+  styleUrls: ['./app.component.scss']
+})
+export class AppComponent {
+  title = 'Angular SlickGrid Demo';
+}
 ```
