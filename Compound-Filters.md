@@ -4,7 +4,7 @@
 - [Compound Input Filter](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#how-to-use-compoundinput-filter)
 - [Compound Date Filter](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#how-to-use-compounddate-filter)
   - [Filter Options (`FlatpickrOption` interface)](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#filter-options-flatpickroption-interface)
-  - [Flatpickr Localization](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#date-picker---flatpickr-localization)
+  - [Flatpickr Localization (date picker)](/ghiscoding/Angular-Slickgrid/wiki/Compound-Filters#date-picker---flatpickr-localization)
 - [Filter Complex Object](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filter-complex-object)
 - [Update Filters Dynamically](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#update-filters-dynamically)
 
