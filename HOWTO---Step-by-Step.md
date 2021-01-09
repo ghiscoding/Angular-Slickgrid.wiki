@@ -8,15 +8,15 @@ npm install --save angular-slickgrid jquery bootstrap font-awesome
 #### Important note about `ngx-translate`
 #### Now optional
 `ngx-translate` is now optional as of version `2.10.0`, see more info below at [step 5](/ghiscoding/Angular-Slickgrid/wiki/HOWTO---Step-by-Step#5-installsetup-ngx-translate-for-localization-optional)
-##### Angular 7
-Angular 7 should be fine with current dependencies in the lib, they are set at `@ngx-translate/core` version `11.x` and `@ngx-translate/http-loader` at version `4.x`
 
-##### Angular 4-5-6
-Use `@ngx-translate/core` version `9.x` for Angular 4-5 and version `10.x` for Angular 6. While `@ngx-translate/http-loader` has version `2.x` for Angular 4-5 and version `3.x` for Angular 6.
-```
-npm install @ngx-translate/core@9.1.1 # change to the version that works for you
-npm install @ngx-translate/http-loader@2.0.0 # change to the version that works for you
-```
+If you are facing any issue with `ngx-translate` library while building your Angular Project. You need to make sure `@ngx-translate/core` is part of your dependencies, even if you just use 1 Locale, because it is a `peerDependency` of Angular-Slickgrid (we use `@Optional() TranslateService` in the lib and for that to work, we still need it to be installed, but don't worry it should be removed by tree shaking process after a running a build). See their version compatibility table below
+
+| Angular Version | @ngx-translate/core |
+|-----------------|---------------------|
+|        10       |        13.x+        |
+|        9        |        12.x+        |
+|        8        |        12.x+        |
+|        7        |        11.x+        |
 
 ### 2. Modify the `angular.json` and `tsconfig.app.json` files 
 #### previous Angular versions were using `.angular-cli.json`
