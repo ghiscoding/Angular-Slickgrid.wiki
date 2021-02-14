@@ -1,6 +1,5 @@
 ### Index
 - [Built-in Formatter](/ghiscoding/Angular-Slickgrid/wiki/Formatters#provided-formatters)
-- [Multiple Formatters](/ghiscoding/Angular-Slickgrid/wiki/Formatters#multiple-formatters)
 - [Extra Params/Arguments](/ghiscoding/Angular-Slickgrid/wiki/Formatters#extra-argumentsparams)
 - [Using Multiple Formatters](/ghiscoding/Angular-Slickgrid/wiki/Formatters#using-multiple-formatters)
 - [Custom Formatter](/ghiscoding/Angular-Slickgrid/wiki/Formatters#custom-formatter)
@@ -100,28 +99,6 @@ export class GridBasicComponent implements OnInit {
 }
 ```
 
-### Multiple Formatters
-You might want to add multiple Formatters but there's a slight problem, SlickGrid only accepts 1 Formatter per column definition. For that we can simply trick SlickGrid by using the `Formatters.multiple`, it's basically a Formatter that will loop through an array of Formatters and that array must be saved into the generic `params` property of your column definition.
-
-**NOTE** there is an important note here, the order of your Formatters into the array **does matter**, they are read in the sequence they are entered, so for example if you have `formatters: [Formatters.lowercase, Formatters.uppercase]` the output text will be in uppercase because that is the last formatter read.
-
-```ts
-    this.columnDefinitions = [
-      { 
-        id: 'firstName', name: 'First Name', field: 'user.firstName', 
-
-        // use the multiple Formatter
-        formatter: Formatters.multiple, 
-        // then provide your array of Formatters via the `params` property     
-        params: { formatters: [Formatters.complexObject, Formatters.center] }
-      },
-      { 
-        id: 'lastName', name: 'Last Name', field: 'user.lastName',
-        formatter: Formatters.multiple, params: { formatters: [Formatters.complexObject, Formatters.uppercase] } // output: JOHN
-      },
-    ];
-```
-
 ### Extra Arguments/Params
 What if you want to pass extra arguments that you want to use within the Formatter? You can use `params` for that. For example, let say you have a custom formatter to build a select list (dropdown), you could do it this way:
 ```ts
@@ -140,7 +117,7 @@ SlickGrid only has 1 `formatter` property but if you want to use more than 1 For
 
 **Note:** please note that combining multiple Formatters has the side effect of cascading the formatted `value` output to the next Formatter. So for example if you use the `complexObject` and `dollar` Formatters, you want to make sure to define them in the correct order in your `formatters: []` array as shown below.
 - what if you want to avoid overwriting the `value` with a Custom Formatter? 
-   - in this case you can have your Formatter return a [FormatterResultObject](/ghiscoding/Angular-Slickgrid/wiki/Formatters#formatterresultobject), see below.
+   - in that case you can have your Formatter return a [FormatterResultObject](/ghiscoding/Angular-Slickgrid/wiki/Formatters#formatterresultobject), see below.
 
 ```ts
 // Data Example:: 
@@ -167,7 +144,8 @@ export type Formatter = (row: number, cell: number, value: any, columnDef: Colum
 ```
 
 ### FormatterResultObject
-The most common return result of a Formatter is a `string` but you could also use the `FormatterResultObject` which is an object with the following signature
+The most common return result of a Formatter is a `string` but you could also use the `FormatterResultObject` which is an object with the interface signature shown below. The main difference is that it will allow to add CSS classes directly to the cell container instead of having to create an extra `<div>` container and since that is the main cell container, you can add multiple Formatters to add/remove multiple CSS classes on that same container.
+
 ```ts
 export interface FormatterResultObject {
   addClasses?: string;
