@@ -40,8 +40,8 @@ You can sort complex objects using the dot (.) notation inside the `field` prope
 For example, let say that we have this dataset
 ```typescript
 const dataset = [
- { item: 'HP Desktop', buyer: { id: 1234, address: { street: '123 belleville', zip: 123456 }},
- { item: 'Lenovo Mouse', buyer: { id: 456, address: { street: '456 hollywood blvd', zip: 789123 }}
+ { item: 'HP Desktop', buyer: { id: 1234, address: { street: '123 Belleville', zip: 123456 }},
+ { item: 'Lenovo Mouse', buyer: { id: 456, address: { street: '456 Hollywood blvd', zip: 789123 }}
 ];
 ```
 
@@ -63,6 +63,15 @@ this.columnDefinitions = [{
   id: 'myField', name: 'My Field',
   sorter: (a, b) => a > b ? 1 : -1,
   formatter: myCustomFormatter
+}];
+```
+similarly with a complex object
+```ts
+// data = { user: { firstName: 'John', lastName: 'Doe', fullName: 'John Doe' }, address: { zip: 123456 } }};
+
+this.columnDefinitions = [{ 
+  id: 'firstName', name: 'First Name', field: 'user.firstName',
+  sorter: (a, b) => a.fullName > b.fullName ? 1 : -1,
 }];
 ```
 
