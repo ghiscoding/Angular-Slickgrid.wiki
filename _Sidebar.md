@@ -20,8 +20,6 @@
       * [AutoComplete](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Editor)
       * [LongText (textarea)](/ghiscoding/Angular-Slickgrid/wiki/LongText-Editor-(textarea))
       * [Select Dropdown Editor (single/multiple)](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple))
-    * [Formatters](/ghiscoding/Angular-Slickgrid/wiki/Formatters)
-    * [Sorting](/ghiscoding/Angular-Slickgrid/wiki/Sorting)
     * Filters
         * [Input Filter (default)](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter)
         * [Select Filter (dropdown)](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter)
@@ -31,6 +29,8 @@
         * [Custom Filter](/ghiscoding/Angular-Slickgrid/wiki/Custom-Filter)
         * [Styling Filled Filters](/ghiscoding/Angular-Slickgrid/wiki/Styling-Filled-Filters)
         * [Single Search Filter](/ghiscoding/Angular-Slickgrid/wiki/Single-Search-Filter)
+    * [Formatters](/ghiscoding/Angular-Slickgrid/wiki/Formatters)
+    * [Sorting](/ghiscoding/Angular-Slickgrid/wiki/Sorting)
 * [Global Grid Options](/ghiscoding/Angular-Slickgrid/wiki/Global-Options)
 * Localization
     * [with Custom Locales](/ghiscoding/Angular-Slickgrid/wiki/Localization-with-Custom-Locales)
