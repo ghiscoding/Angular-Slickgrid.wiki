@@ -206,8 +206,6 @@ The best way to get started is to clone the [Angular-Slickgrid-demos](https://gi
 What if `Angular-Slickgrid` is missing feature(s) versus the original `SlickGrid`? Fear not and directly use the `SlickGrid` and `DataView` objects that are expose from the start through Event Emitters. For more info continue reading on [Wiki - SlickGrid & DataView objects](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-&-DataView-Objects) and [Wiki - Grid & DataView Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
 
 ### 11. Build Errors/Warnings
-If you get build error, it might be because you have strict mode enabled and that might be a problem with SlickGrid since it's a jQuery lib, just change it in your `tsconfig.json` to `"strict": false`.
-
 You might also get warnings about SlickGrid while doing a production build, most of them are fine and the best way to fix them, is to simply remove/ignore the warnings, all you have to do is to add a file named `ngcc.config.js` in your project root (same location as the `angular.json` file) with the following content (you can also see this [commit](https://github.com/ghiscoding/angular-slickgrid-demos/commit/1fe8092bcd2e99ede5ab048f4a7ebe6254e4bee0) which fixes the Angular-Slickgrid-Demos prod build):
 ```js
 module.exports = {
