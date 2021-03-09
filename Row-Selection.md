@@ -4,6 +4,7 @@
 - [Change Dynamically Single/Multiple Selections](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#changing-dynamically-from-single-to-multiple-selections-and-vice-versa)
 - [Mixing Single & Multiple Row Selections](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#mixing-multiple-row-selections--single-row-selection)
 - [Disable Custom Rows Selections via `selectableOverride`](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#disable-custom-rows-selections-via-selectableoverride)
+- [Clear Row Selection](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#clear-row-selection)
 
 ### Description
 For row selection, you can simply play with couple of grid options (see below) and subscribe to `onSelectedRowsChanged` (a SlickGrid Event that is, it's not an Observable). However please note that `onSelectedRowsChanged` is a function available on the `Grid` object and you will need bind to `(gridChanged)` to get the object when grid is ready. There are 2 types of row selection(s) which you can do.
