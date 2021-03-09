@@ -144,3 +144,30 @@ export class Example1 implements OnInit {
   }
 }
 ```
+
+### Clear Row Selection 
+You can clear the row selection by simply calling the SlickGrid object with `setSelectedRows` with an empty array
+
+```html
+<angular-slickgrid gridId="grid2"
+          [columnDefinitions]="columnDefinitions"
+          [gridOptions]="gridOptions"
+          [dataset]="dataset"
+          (onAngularGridCreated)="angularGridReady($event)">
+</angular-slickgrid>
+```
+
+```ts
+export class Example1 {
+  angularGrid: AngularGridInstance;
+
+  angularGridReady(angularGrid: AngularGridInstance) {
+    this.angularGrid = angularGrid;
+    this.gridObj = angularGrid.slickGrid;
+  }
+
+  clearRowSelection() {
+    this.angularGrid.slickGrid.setSelectedRows([]); // empty array will clear the row selection
+  }
+}
+```
