@@ -2,6 +2,7 @@
 
 ### Index
 - [Inline Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors#inline-editors)
+  - [Demo with Float Editor & Dollar Formatter](/ghiscoding/Angular-Slickgrid/wiki/Editors#demo-with-float-editor-and-dollar-currency-formatter)
   - [Editor `outputType` and `saveOutputType`](/ghiscoding/Angular-Slickgrid/wiki/Editors#editor-output-type--save-output-type)
   - [Select (single/multi) Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors#select-editors)
   - [Custom Editor](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-inline-editor)
@@ -59,6 +60,23 @@ this.gridOptions {
   enableCellNavigation: true, // <<-- VERY IMPORTANT, it won't work without this flag enabled
   editable: true,
 };
+```
+
+### Demo with Float Editor and Dollar Currency Formatter
+This probably comes often, so here's all the setting you would need for displaying & editing a dollar currency value with 2 decimal places.
+```ts
+this.columnDefinitions = [
+  { 
+    id: 'cost', name: 'Cost', field: 'cost', 
+    type: FieldType.float, 
+    formatter: Formatters.dollar, // the Dollar Formatter will default to 2 decimals unless you provide a minDecimal/maxDecimal
+    // params: { minDecimal: 2, maxDecimal: 4, }, // optionally provide different decimal places
+
+    // the float editor has its own settings, `decimal` that will be used only in the editor 
+    // note: that it has nothing to do with the Dollar Formatter
+    editor: { model: Editors.float, decimal: 2 },
+  },
+];
 ```
 
 #### Editor Output Type & Save Output Type
