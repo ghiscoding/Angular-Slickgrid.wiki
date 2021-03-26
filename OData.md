@@ -114,6 +114,16 @@ export class MyComponent implements OnInit {
 }
 ```
 
+### Passing Extra Arguments to the Query
+You might need to pass extra arguments to your OData query, for example passing a `userId`, you can do that simply by modifying the query you sent to your `process` callback method. For example
+```ts
+  // Web API call
+  getCustomerApiCall(odataQuery) { with Fetch Client
+    const finalQuery = `${odataQuery}$filter=(userId eq 12345)`;
+    return this.http.get(`/api/getCustomers?${finalQuery}`);
+  }
+```
+
 ### OData v4
 By default the OData version is set to 2 because it was implemented with that version. If you wish to use version 4, then just change the `version: 4`, there are subtle differences.
 
