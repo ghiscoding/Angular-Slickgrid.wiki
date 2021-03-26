@@ -16,6 +16,14 @@ To connect a backend service into `Angular-Slickgrid`, you simply need to modify
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/odata) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-odata.component.ts)
 
+### IMPORTANT NOTE
+All the code below assumes that your Backend Server (probably in C#) will return the data into an `items` property. You could return the array directly **but it is strongly discouraged to do that** because that will conflict with the `metrics` that you will see in the code below. The best approach is to return your data into a property, like `items` or any property name you wish to use, on your backend server side. Your result should have this kind of structure
+```ts
+{ 
+  items: [ /* your data */ ]
+}
+```
+
 ### TypeScript Signature
 ```javascript
 backendServiceApi: {
