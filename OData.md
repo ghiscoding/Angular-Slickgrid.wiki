@@ -101,7 +101,7 @@ export class MyComponent implements OnInit {
 
   // Web API call
   getCustomerApiCall(odataQuery) {
-    return this.http.get(`/api/getCustomers?${odataQuery}`).toPromise();
+    return this.http.get(`/api/getCustomers?${odataQuery}`);
   }
 
   getCustomerCallback(response) {
