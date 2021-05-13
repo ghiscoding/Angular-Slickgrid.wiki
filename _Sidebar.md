@@ -57,6 +57,7 @@
     * [SlickGrid Plugins](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-Plugins)
       * [Row Selection](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection)
     * [Pinning (frozen) of Columns/Rows](/ghiscoding/Angular-Slickgrid/wiki/Pinned-(aka-Frozen)-Columns-Rows)
+    * [Tree Data Grid](/ghiscoding/Angular-Slickgrid/wiki/Tree-Data-Grid)
 * [SlickGrid & DataView objects](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-&-DataView-Objects)
 * [Addons (controls/plugins)](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Addons,-Extensions-(SlickGrid-controls,plugins))
 * Backend Services
