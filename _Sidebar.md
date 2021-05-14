@@ -38,6 +38,7 @@
        * [Component Sample](/ghiscoding/Angular-Slickgrid/wiki/Localization---Component-Sample)
 * Grid Functionalities
     * [Auto-Resize / Resizer Service](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize)
+    * [Resize by Cell Content](/ghiscoding/Angular-Slickgrid/wiki/Resize-by-Cell-Content)
     * [Context Menu](/ghiscoding/Angular-Slickgrid/wiki/Context-Menu)
     * [On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
     * [Add/Delete/Update or Highlight item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item)
