@@ -27,7 +27,7 @@ $selected-hover-color: lightgreen;
 ```
 
 ### Bootstrap support
-The creation of `Angular-Slickgrid` started with `Bootstrap 3` support and `Bootstrap 4` is now supported as well since version `1.2.0`. 
+The creation of `Angular-Slickgrid` started with `Bootstrap 3` and now it's up to `Bootstrap 5` as [Bootstrap](https://getbootstrap.com/) library keeps evolving.
 - [Bootstrap 4 demo](https://ghiscoding.github.io/angular-slickgrid-bs4-demo) / [examples repo](https://github.com/ghiscoding/angular-slickgrid-bs4-demo/tree/master/src/app/examples)
 - [Bootstrap 5 demo](https://ghiscoding.github.io/Angular-Slickgrid) / [examples repo](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/examples)
 
