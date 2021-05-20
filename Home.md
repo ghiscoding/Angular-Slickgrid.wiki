@@ -17,9 +17,9 @@ You might notice that all demos are made with mock dataset right from the exampl
 [Aurelia-Slickgrid on NPM](https://www.npmjs.com/package/angular-slickgrid)
 
 ### Bootstrap support
-The creation of `Angular-Slickgrid` started with `Bootstrap 3` support and `Bootstrap 4` is now supported as well since version `1.2.0`
-- [Bootstrap 3 demo](https://ghiscoding.github.io/Angular-Slickgrid) / [examples repo](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/examples)
-- [Bootstrap 4 demo](https://ghiscoding.github.io/angular-slickgrid-bs4-demo) / [examples repo](https://github.com/ghiscoding/angular-slickgrid-bs4-demo/tree/master/src/app/examples)
+`Angular-Slickgrid` works with `Bootstrap 4` and event the last `Bootstrap 5`
+- [Bootstrap 4 demo](https://ghiscoding.github.io/angular-slickgrid-demos/) / [examples repo](/ghiscoding/angular-slickgrid-demos/tree/master/bootstrap4-demo-with-translate)
+- [Bootstrap 5 demo](https://ghiscoding.github.io/Angular-Slickgrid) / [examples repo](/ghiscoding/angular-slickgrid-demos/tree/master/bootstrap5-demo-with-translate)
 
 ## Main features
 You can see some screenshots below and the instructions down below.
