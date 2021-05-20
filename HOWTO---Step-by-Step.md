@@ -1,5 +1,5 @@
 ### 1. Install NPM Package
-Install the `Angular-Slickgrid`, `Bootstrap 3.x` (or `4.x`), `Font-Awesome` and `jQuery 3.x` NPM packages with
+Install the `Angular-Slickgrid`, `jQuery 3.x`, `Bootstrap` and `Font-Awesome` NPM packages with
 (Bootstrap, Font-Awesome are optional, you can choose other lib if you wish)
 ```bash
 npm install --save angular-slickgrid jquery bootstrap font-awesome
@@ -130,7 +130,7 @@ And finally use it your code, for example let's create a `grid-basic.component.h
 ```
 
 ### 5. Install/Setup `ngx-translate` for Localization (optional) 
-#### If you don't want to use any Translate Service and use only 1 Locale then take a look at this [demo](https://github.com/ghiscoding/angular-slickgrid-demos/tree/master/bootstrap3-demo-with-locales)
+#### If you don't want to use any Translate Service and use only 1 Locale then take a look at this [demo](https://github.com/ghiscoding/angular-slickgrid-demos/tree/master/bootstrap4-demo-with-locales)
 To provide locales other than English (default locale), you have 2 options that you can go with. If you only use English, there is nothing to do (you can still change some of the texts in the grid via option 1.) 
 1. Using [Custom Locale](/ghiscoding/Angular-Slickgrid/wiki/Localization-with-Custom-Locales), that is when you use **only 1** locale (other thank English)... this is a new feature starting from version `2.10.0` and up.
 2. Using [Localization with I18N](/ghiscoding/Angular-Slickgrid/wiki/Localization), that is when you want to use multiple locales dynamically. 
@@ -197,9 +197,8 @@ You might notice that all demos are made with mocked dataset that are embedded i
 
 ### 9. Get Started
 The best way to get started is to clone the [Angular-Slickgrid-demos](https://github.com/ghiscoding/angular-slickgrid-demos), it has multiple examples and it is also updated frequently since it is used for the GitHub Bootstrap 4 demo page. `Angular-Slickgrid` has 3 `Bootstrap` repos, you can see a demo of each ones below.
-- [Bootstrap 3 demo](https://ghiscoding.github.io/Angular-Slickgrid) / [examples repo](https://github.com/ghiscoding/angular-slickgrid-demos/tree/master/bootstrap3-demo-with-translate) (with `ngx-translate`)
-  - [Bootstrap 3 - examples repo](https://github.com/ghiscoding/angular-slickgrid-demos/tree/master/bootstrap3-demo-with-locales) (without `ngx-translate`)
 - [Bootstrap 4 demo](https://ghiscoding.github.io/angular-slickgrid-bs4-demo) / [examples repo](https://github.com/ghiscoding/angular-slickgrid-demos/tree/master/bootstrap4-demo-with-translate) (with `ngx-translate`)
+  - [Bootstrap 4 - examples repo](https://github.com/ghiscoding/angular-slickgrid-demos/tree/master/bootstrap4-demo-with-locales) (without `ngx-translate`)
 - [Bootstrap 5 repo (no live demo)](https://github.com/ghiscoding/angular-slickgrid-demos/tree/master/bootstrap5-demo-with-translate)
 
 ### 10. Missing Features? (fear not)
