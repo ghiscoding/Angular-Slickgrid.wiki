@@ -28,8 +28,8 @@ $selected-hover-color: lightgreen;
 
 ### Bootstrap support
 The creation of `Angular-Slickgrid` started with `Bootstrap 3` and now it's up to `Bootstrap 5` as the [Bootstrap](https://getbootstrap.com/) library keeps evolving.
-- [Bootstrap 4 demo](https://ghiscoding.github.io/angular-slickgrid-bs4-demo) / [examples repo](/ghiscoding/angular-slickgrid-bs4-demo/tree/master/src/app/examples)
-- [Bootstrap 5 demo](https://ghiscoding.github.io/Angular-Slickgrid) / [examples repo](/ghiscoding/angular-slickgrid-bs5-demo/tree/master/src/app/examples)
+- [Bootstrap 4 demo](https://ghiscoding.github.io/angular-slickgrid-bs4-demo) / [examples repo](https://github.com/ghiscoding/angular-slickgrid-demos/tree/master/bootstrap4-demo-with-translate)
+- [Bootstrap 5 demo](https://ghiscoding.github.io/Angular-Slickgrid) / [examples repo](https://github.com/ghiscoding/angular-slickgrid-demos/tree/master/bootstrap5-demo-with-translate)
 
 ### Other UI frameworks
 Note that Bootstrap is totally optional, you could use any other UI framework, also 2 new themes were added in version `2.18.x`, first is a Material Design Theme and also a Salesforce Theme.
