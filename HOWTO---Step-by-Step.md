@@ -225,3 +225,32 @@ You should also add `Angular-Slickgrid` as an allowed CommonJS dependency to you
   "allowedCommonJsDependencies": ["angular-slickgrid"]
 }
 ```
+
+### 12. Angular 12 with WebPack 5 - how to fix polyfill error
+Since Angular 12 switched to WebPack 5, you might get some new errors and you will need to add some polyfills manually to get the Excel Builder (Excel Export) to work.
+
+#### The error you might get
+
+```shell
+BREAKING CHANGE: webpack < 5 used to include polyfills for node.js core modules by default.
+This is no longer the case. Verify if you need this module and configure a polyfill for it.
+```
+
+#### Steps to fix it
+1. `npm install stream-browserify`
+2. Add a path mapping in `tsconfig.json`:
+```
+{
+  ...
+  "compilerOptions": {
+    "paths": {
+      "stream": [ "./node_modules/stream-browserify" ]
+    },
+```
+3. Add `stream` to `allowedCommonJsDependencies` in `angular.json`:
+```
+  "options": {
+    "allowedCommonJsDependencies": [
+      "angular-slickgrid", "stream"
+    ],
+```
