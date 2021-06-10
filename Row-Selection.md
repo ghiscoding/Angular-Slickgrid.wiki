@@ -4,6 +4,7 @@
 - [Change Dynamically Single/Multiple Selections](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#changing-dynamically-from-single-to-multiple-selections-and-vice-versa)
 - [Mixing Single & Multiple Row Selections](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#mixing-multiple-row-selections--single-row-selection)
 - [Disable Custom Rows Selections via `selectableOverride`](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#disable-custom-rows-selections-via-selectableoverride)
+- [Disable External Button when having Empty Selection](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#disable-external-button-when-having-empty-selection)
 - [Clear Row Selection](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#clear-row-selection)
 
 ### Description
@@ -142,6 +143,45 @@ export class Example1 implements OnInit {
         selectActiveRow: true,
       },
     };
+  }
+}
+```
+
+### Disable External Button when having Empty Selection
+When having an external button that you want to work only when there's row selection, there are 2 ways of doing this.
+1. use the `onSelectedRowsChanged` event (via your View in HTML or via ViewModel)
+```html
+<button disabled.bind="isMyButtonDisabled">My Button</button>
+<angular-slickgrid gridId="grid2"
+          [columnDefinitions]="columnDefinitions"
+          [gridOptions]="gridOptions"
+          [dataset]="dataset"
+          (sgOnSelectedRowsChanged)="handleOnSelectedRowsChanged($event.detail.args)">
+</angular-slickgrid>
+```
+```ts
+isMyButtonDisabled = false;
+
+handleOnSelectedRowsChanged(args) {
+  this.isMyButtonDisabled = args?.rows?.length === 0;
+}
+```
+2. use the `onGridStateChanged` event (see [Grid State & Presets](/ghiscoding/slickgrid-universal/wiki/Grid-State-&-Preset) Wiki)
+```html
+<button disabled.bind="isMyButtonDisabled">My Button</button>
+<angular-slickgrid gridId="grid2"
+          [columnDefinitions]="columnDefinitions"
+          [gridOptions]="gridOptions"
+          [dataset]="dataset"
+          (onGridStateServiceChanged)="handleOngridStateChanged($event.detail.args)">
+</angular-slickgrid>
+```
+```ts
+isMyButtonDisabled = false;
+
+handleOngridStateChanged(gridState) {
+  if (Array.isArray(gridState?.rowSelection.dataContextIds)) {
+    this.isMassSelectionDisabled = gridState.rowSelection.dataContextIds.length === 0;
   }
 }
 ```
