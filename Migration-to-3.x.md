@@ -4,8 +4,11 @@ Before you start, make sure that you don't have any console log warnings (most o
 1. Export to File & Export to Excel are now decoupled and opt-in (see [Export Services](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#export-services))
    - since both exports are opt-in, they are now also both disabled by default 
 2. Backend Service APIs are now decoupled and opt-in (see [Backend Service API](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#backend-service-apis))
-3. Remove `sg` event name prefix (in other words `sgOnBeforeEditCell` becomes `onBeforeEditCell`)
+3. Remove `sg` event name prefix (in other words `(sgOnBeforeEditCell)` becomes `(onBeforeEditCell)`)
    - You can however put them back, in your grid options, to avoid having to do too many refactoring (see [Grid Events](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#grid-events))
+   - also note that data arguments are now passed as Custom Event Detail and must be pulled via ($event.detail)
+4. Event Emitters are replaced with Custom Events
+   - the optional data must now be accessed via `($event.detail)` instead of previously `($event)`
 4. Styling (css/sass) main files are now under the `@slickgrid-universal/common` monorepo (see [Stylings](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#stylings))
 
 ### @deprecated Code (removed)
@@ -81,17 +84,15 @@ If you use RequireJS it might not autodetect properly the new Slickgrid-Universa
 - Take a look at the config of Aurelia-Slickgrid-Demos with RequireJS [aurelia.json](https://github.com/ghiscoding/aurelia-slickgrid-demos/blob/master/cli-requirejs-demo/aurelia_project/aurelia.json#L99) config file.
 
 ### Grid Events
-Changed grid events prefixes SlickGrid (`sg`). 
+Removed grid events prefixes SlickGrid (`sg`). 
 **However** please note that you can always add them back to avoid having to refactor all your grids at once, the main changes are in the global grid options:
 ```diff
 export const GlobalGridOptions: Partial<GridOption> = {
--  defaultSlickgridEventPrefix: 'sg',
 +  defaultAngularEventPrefix: '',
-+  defaultSlickgridEventPrefix: '',
-+  eventNamingStyle: EventNamingStyle.kebabCase,
++  eventNamingStyle: EventNamingStyle.camelCase,
 }
 ```
-So if you wish to keep `asg` and `sg` prefixes, then just add them back in your grid options:
+So if you wish to keep `sg` prefix, then just add them back in your grid options with:
 ```ts
 this.gridOptions = {
   defaultSlickgridEventPrefix: 'sg',
@@ -99,10 +100,18 @@ this.gridOptions = {
 }
 ```
 
-#### Event Naming Convention (defaults to kebab case)
+#### Event Emitters are replaced with Custom Events (event data accessibility also changes)
+Every events available from Angular-Slickgrid are no longer exported as Event Emitter, they are instead available as Custom Event so that all Events (regardless or where they come from, the lib, SlickGrid or the DataView) are **all** exported as Custom Events and this also means that the optional data is now accessed the same way across all events. So you will need to change some of your events
+```diff
+- (onAngularGridCreated)="angularGridReady($event)"
++ (onAngularGridCreated)="angularGridReady($event.detail)"
+```
+
+
+#### Event Naming Convention (defaults to camel case)
 You might have notice the `eventNamingStyle` grid option, it is indeed a new option and with it you can change the names of the events following a defined naming convention. The default is kebab case (separated by hyphens) but you could also use the lower case option (which is an acceptable ES6 syntax), if you take that for example that would become:
 
-So the **default is camel case** event naming:
+So the **default is camelCase** event naming:
 ```ts
 <angular-slickgrid (onClick)="handleOnClick($event.detail)">
 ```
@@ -119,7 +128,7 @@ That would result in all lower case names
 +  (onclick)="handleOnClick($event.detail)">
 ```
 
-_Again note that all the documentation is written with event names following the default kebab case format (`on-click`)._
+_Again note that the entire documentation is written with event names following the default camel case format (`onClick`)._
 
 ### Grid Options
 - Grid Height/Width should now be passed through the Grid Options instead of the View, for example:
