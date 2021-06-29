@@ -1,12 +1,12 @@
 Before you start, make sure that you don't have any console log warnings (most of the deprecated code from `2.x` were already displaying some console warnings to advise you of what's being removed). So it will be easier to fix the console warnings first, then move on to the list of changes below.
 
 ## Biggest Breaking Changes
-1. Export to File & Export to Excel are now decoupled and opt-in (see [Export Services](/ghiscoding/aurelia-slickgrid/wiki/Migration-to-3.x#export-services))
+1. Export to File & Export to Excel are now decoupled and opt-in (see [Export Services](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#export-services))
    - since both exports are opt-in, they are now also both disabled by default 
-2. Backend Service APIs are now decoupled and opt-in (see [Backend Service API](/ghiscoding/aurelia-slickgrid/wiki/Migration-to-3.x#backend-service-apis))
-3. Remove event name prefixes `asg`, `sg` (in other words `asg-on-aurelia-grid-created` becomes `on-aurelia-grid-created`)
-   - You can however put them back, in your grid options, to avoid having to do too many refactoring (see [Grid Events](https://github.com/ghiscoding/aurelia-slickgrid/wiki/Migration-to-3.x#grid-events))
-4. Styling (css/sass) main files are now under the `@slickgrid-universal/common` monorepo (see [Stylings](https://github.com/ghiscoding/aurelia-slickgrid/wiki/Migration-to-3.x#stylings))
+2. Backend Service APIs are now decoupled and opt-in (see [Backend Service API](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#backend-service-apis))
+3. Remove `sg` event name prefix (in other words `sgOnBeforeEditCell` becomes `onBeforeEditCell`)
+   - You can however put them back, in your grid options, to avoid having to do too many refactoring (see [Grid Events](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#grid-events))
+4. Styling (css/sass) main files are now under the `@slickgrid-universal/common` monorepo (see [Stylings](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#stylings))
 
 ### @deprecated Code (removed)
 _note: most of the deprecated code already sends you console warnings, so check your console first._
@@ -24,7 +24,7 @@ _note: most of the deprecated code already sends you console warnings, so check 
 ## Changes
 
 ### 3rd Party Libs
-The 3rd party lib named `multiple-select.js` is no longer included within Aurelia-Slickgrid, it is now a separate npm package named [multiple-select-modified](https://www.npmjs.com/package/multiple-select-modified)
+The 3rd party lib named `multiple-select.js` is no longer included within Angular-Slickgrid, it is now a separate npm package named [multiple-select-modified](https://www.npmjs.com/package/multiple-select-modified)
 
 You might have referenced this library in your `main.ts` or `index.html`, you will need to adjust the path to the library
 ```diff
@@ -71,7 +71,7 @@ export function configure(aurelia: Aurelia) {
 - renamed `Sorters` to `SortComparers` (often used when using the Grouping feature)
 
 #### Backend Service APIs
-Note that the `BackendServiceApi` is no longer exposed in the `AureliaGridInstance`, so if you wish to reference it (for example when you want to use it with an external export button), then create a reference while instantiating it or get it via the grid option `this.gridOptions.backendServiceApi.service`
+Note that the `BackendServiceApi` is no longer exposed in the `AngularGridInstance`, so if you wish to reference it (for example when you want to use it with an external export button), then create a reference while instantiating it or get it via the grid option `this.gridOptions.backendServiceApi.service`
 
 ### Column Definitions
 - `headerKey` was replaced by `nameKey` (to align with SlickGrid `name` property when using I18N with translations)
@@ -81,13 +81,12 @@ If you use RequireJS it might not autodetect properly the new Slickgrid-Universa
 - Take a look at the config of Aurelia-Slickgrid-Demos with RequireJS [aurelia.json](https://github.com/ghiscoding/aurelia-slickgrid-demos/blob/master/cli-requirejs-demo/aurelia_project/aurelia.json#L99) config file.
 
 ### Grid Events
-Changed grid events prefixes Aurelia-Slickgrid (`asg`) and SlickGrid (`sg`). 
+Changed grid events prefixes SlickGrid (`sg`). 
 **However** please note that you can always add them back to avoid having to refactor all your grids at once, the main changes are in the global grid options:
 ```diff
 export const GlobalGridOptions: Partial<GridOption> = {
--  defaultAureliaEventPrefix: 'asg',
 -  defaultSlickgridEventPrefix: 'sg',
-+  defaultAureliaEventPrefix: '',
++  defaultAngularEventPrefix: '',
 +  defaultSlickgridEventPrefix: '',
 +  eventNamingStyle: EventNamingStyle.kebabCase,
 }
@@ -95,7 +94,6 @@ export const GlobalGridOptions: Partial<GridOption> = {
 So if you wish to keep `asg` and `sg` prefixes, then just add them back in your grid options:
 ```ts
 this.gridOptions = {
-  defaultAureliaEventPrefix: 'asg',
   defaultSlickgridEventPrefix: 'sg',
   // ...
 }
@@ -104,9 +102,9 @@ this.gridOptions = {
 #### Event Naming Convention (defaults to kebab case)
 You might have notice the `eventNamingStyle` grid option, it is indeed a new option and with it you can change the names of the events following a defined naming convention. The default is kebab case (separated by hyphens) but you could also use the lower case option (which is an acceptable ES6 syntax), if you take that for example that would become:
 
-So the **default is kebab case** event naming:
+So the **default is camel case** event naming:
 ```ts
-<aurelia-slickgrid on-click.delegate="handleOnClick($event.detail)">
+<angular-slickgrid (onClick)="handleOnClick($event.detail)">
 ```
 But if you wish to use all lower case, you can change your grid options with
 ```diff
@@ -116,9 +114,9 @@ this.gridOptions {
 ```
 That would result in all lower case names
 ```diff
-<aurelia-slickgrid 
--  on-click.delegate="handleOnClick($event.detail)">
-+  onclick.delegate="handleOnClick($event.detail)">
+<angular-slickgrid 
+-  (onClick)="handleOnClick($event.detail)">
++  (onclick)="handleOnClick($event.detail)">
 ```
 
 _Again note that all the documentation is written with event names following the default kebab case format (`on-click`)._
@@ -126,10 +124,10 @@ _Again note that all the documentation is written with event names following the
 ### Grid Options
 - Grid Height/Width should now be passed through the Grid Options instead of the View, for example:
 ```diff
-<aurelia-slickgrid grid-id="grid1" column-definitions.bind="columnDefinitions" grid-options.bind="gridOptions" dataset.bind="dataset"
--                   grid-height="225"
--                   grid-width="800">
-</aurelia-slickgrid>
+<angular-slickgrid gridId="grid1" [columnDefinitions]="columnDefinitions" [gridOptions]="gridOptions" [dataset]="dataset"
+-                   gridHeight="225"
+-                   gridWidth="800">
+</angular-slickgrid>
 ```
 were moved to the Grid Options in the ViewModel
 ```diff
@@ -171,9 +169,9 @@ or with CSS in the `index.html` file
 - `updateItem()` will no longer highlight the row by default (to get back this behavior add the option `highlightRow: true`)
 
 #### OData Service
-The `GridOdataService` is now an opt-in Service and is no longer exposed in the `AureliaGridInstance`, you need create a reference while instantiating it or get it via the grid option `this.gridOptions.backendServiceApi.service`
+The `GridOdataService` is now an opt-in Service and is no longer exposed in the `AngularGridInstance`, you need create a reference while instantiating it or get it via the grid option `this.gridOptions.backendServiceApi.service`
 ```diff
-- import { GridOdataService, OdataServiceApi, OdataOption } from 'aurelia-slickgrid';
+- import { GridOdataService, OdataServiceApi, OdataOption } from 'angular-slickgrid';
 + import { GridOdataService, OdataServiceApi, OdataOption } from '@slickgrid-universal/odata';
 
 export class MyExample {
@@ -189,9 +187,9 @@ export class MyExample {
 ```
 
 #### GraphQL Service
-The `GraphqlService` is now an opt-in Service and is no longer exposed in the `AureliaGridInstance`, you need create a reference while instantiating it or get it via the grid option `this.gridOptions.backendServiceApi.service`
+The `GraphqlService` is now an opt-in Service and is no longer exposed in the `AngularGridInstance`, you need create a reference while instantiating it or get it via the grid option `this.gridOptions.backendServiceApi.service`
 ```diff
-- import { GraphqlService, GraphqlPaginatedResult, GraphqlServiceApi, } from 'aurelia-slickgrid';
+- import { GraphqlService, GraphqlPaginatedResult, GraphqlServiceApi, } from 'angular-slickgrid';
 + import { GraphqlService, GraphqlPaginatedResult, GraphqlServiceApi, } from '@slickgrid-universal/graphql';
 
 export class MyExample {
@@ -208,7 +206,7 @@ export class MyExample {
 
 ### Export Services
 #### Text File Export Service
-Export Service was renamed to `TextExportService` (export extensions are `.txt`, `.csv`) and is now an opt-in Servicem it is also no longer exposed in the `AureliaGridInstance`. You need to use the new `@slickgrid-universal/text-export` packages and register the service(s) in your grid options as shown below. 
+Export Service was renamed to `TextExportService` (export extensions are `.txt`, `.csv`) and is now an opt-in Servicem it is also no longer exposed in the `AngularGridInstance`. You need to use the new `@slickgrid-universal/text-export` packages and register the service(s) in your grid options as shown below. 
 
 Also note that Text Export Service grid options changed as well, a few options got deprecated and renamed to have the word "textExport" instead of just "export". Also to be clear, it's deprecated but still exist, this will give you time to refactor your code. Here's the list
 - deprecate `exportOptions` and renamed to `textExportOptions` 
@@ -217,7 +215,7 @@ Also note that Text Export Service grid options changed as well, a few options g
    - in the View that would equal to `asg-on-before-export-to-text-file` and `asg-on-after-export-to-text-file`
 
 ```diff
-import { Column, GridOption } from 'aurelia-slickgrid';
+import { Column, GridOption } from 'angular-slickgrid';
 + import { ExcelExportService } from '@slickgrid-universal/excel-export';
 + import { TextExportService } from '@slickgrid-universal/text-export';
 
@@ -240,9 +238,9 @@ export class MyExample {
 ```
 
 #### Excel Export Service
-The `ExcelExportService` is also an opt-in Service and is no longer exposed in the `AureliaGridInstance`, so if you wish to reference it (for example when you want to use it with an external export button), then create a reference while instantiating it (the `excelExportOptions` are the same as before).
+The `ExcelExportService` is also an opt-in Service and is no longer exposed in the `AngularGridInstance`, so if you wish to reference it (for example when you want to use it with an external export button), then create a reference while instantiating it (the `excelExportOptions` are the same as before).
 ```diff
-import { Column, GridOption } from 'aurelia-slickgrid';
+import { Column, GridOption } from 'angular-slickgrid';
 + import { ExcelExportService } from '@slickgrid-universal/excel-export';
 
 export class MyExample {
@@ -258,7 +256,7 @@ export class MyExample {
   }
 
   exportToExcel() {
--    this.aureliaGrid.excelExportService.exportToExcel({ filename: 'Export', format: FileType.xlsx });
+-    this.angularGrid.excelExportService.exportToExcel({ filename: 'Export', format: FileType.xlsx });
 +    this.excelExportService.exportToExcel({ filename: 'export', format: FileType.xlsx });
   }
 }
