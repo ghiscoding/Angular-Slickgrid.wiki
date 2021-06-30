@@ -75,7 +75,7 @@ Every events available from Angular-Slickgrid are no longer exported as Event Em
 
 
 #### Event Naming Convention (defaults to camel case)
-You might have notice the `eventNamingStyle` grid option, it is indeed a new option and with it you can change the names of the events following a defined naming convention. The default is kebab case (separated by hyphens) but you could also use the lower case option (which is an acceptable ES6 syntax), if you take that for example that would become:
+You might have notice the `eventNamingStyle` grid option, it is indeed a new option and with it you can change the names of the events following a defined naming convention. The default is camel case but you could also use the all lower case option (which is an acceptable ES6 syntax), if you take that for example that would become:
 
 So the **default is camelCase** event naming:
 ```ts
