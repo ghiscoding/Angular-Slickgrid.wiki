@@ -31,8 +31,8 @@ The 3rd party lib named `multiple-select.js` is no longer included within Angula
 You might have referenced this library in your `main.ts` or `index.html`, you will need to adjust the path to the library
 ```diff
 # main.ts
-- import 'aurelia-slickgrid/dist/lib/multiple-select/multiple-select.css';
-- import 'aurelia-slickgrid/dist/lib/multiple-select/multiple-select.js';
+- import 'angular-slickgrid/lib/multiple-select/multiple-select.css';
+- import 'angular-slickgrid/lib/multiple-select/multiple-select.js';
 + import 'multiple-select-modified/src/multiple-select.css';
 + import 'multiple-select-modified/src/multiple-select.js';
 ```
@@ -48,10 +48,6 @@ Note that the `BackendServiceApi` is no longer exposed in the `AngularGridInstan
 
 ### Column Definitions
 - `headerKey` was replaced by `nameKey` (to align with SlickGrid `name` property when using I18N with translations)
-
-### Aurelia CLI with RequireJS
-If you use RequireJS it might not autodetect properly the new Slickgrid-Universal packages (this might be fixed in the future) and so you will need to modify your `aurelia-json` file to properly run. 
-- Take a look at the config of Aurelia-Slickgrid-Demos with RequireJS [aurelia.json](https://github.com/ghiscoding/aurelia-slickgrid-demos/blob/master/cli-requirejs-demo/aurelia_project/aurelia.json#L99) config file.
 
 ### Grid Events
 Removed grid events prefixes SlickGrid (`sg`). 
@@ -123,11 +119,11 @@ this.gridOptions = {
 The CSS/SASS Stylings now come from the `@slickgrid-universal/common` monorepo package, you need to adjust your imports
 ```diff
 # with CSS (main.ts)
-- import 'aurelia-slickgrid/dist/styles/css/slickgrid-theme-bootstrap.css';
+- import 'angular-slickgrid/styles/css/slickgrid-theme-bootstrap.css';
 + import '@slickgrid-universal/common/dist/styles/css/slickgrid-theme-bootstrap.css';
 
 # with SASS 
-- @import 'aurelia-slickgrid/dist/styles/sass/slickgrid-theme-bootstrap.scss';
+- @import 'angular-slickgrid/styles/sass/slickgrid-theme-bootstrap.scss';
 + @import '@slickgrid-universal/common/dist/styles/sass/slickgrid-theme-bootstrap.scss';
 ```
 
