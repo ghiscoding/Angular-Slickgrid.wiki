@@ -37,30 +37,6 @@ You might have referenced this library in your `main.ts` or `index.html`, you wi
 + import 'multiple-select-modified/src/multiple-select.js';
 ```
 
-#### Flatpickr Localization (date picker)
-If you use multiple locales, you will need to import Flatpickr Locale yourself and **after** Aurelia-Slickgrid is ready in your `main.ts` file with WebPack or in your App template with RequireJS. The reason we now have to do this, is to avoid bundling all the Flatpickr Locales (60+) in your prod build (the previous Aurelia-Slickgrid version was actually doing just that since I found that out recently).
-
-##### with WebPack
-```diff
-// main.ts
-import { Aurelia } from 'aurelia-framework';
-import { GridOption } from 'aurelia-slickgrid';
-
-export function configure(aurelia: Aurelia) {
-  aurelia.use.plugin(PLATFORM.moduleName('aurelia-slickgrid'), (config: { options: GridOption }) => {
-+    // load necessary Flatpickr Locale(s), but make sure it's imported AFTER loading Aurelia-Slickgrid plugin
-+    import('flatpickr/dist/l10n/fr');
-  });
-```
-
-##### with RequireJS
-```diff
-<template>
-  <require from="bootstrap/css/bootstrap.css"></require>
-+ <require from="https://npmcdn.com/flatpickr/dist/l10n/fr.js"></require>
-</template>
-```
-
 ### Interfaces
 - renamed `CheckboxSelector` interface to `CheckboxSelectorOption`
 - renamed `EditorValidatorOutput` interface to `EditorValidationResult`
