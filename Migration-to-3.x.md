@@ -108,7 +108,7 @@ were moved to the Grid Options in the ViewModel
 ```diff
 this.gridOptions = {
 +   gridHeight: 225,
-+   gridWidth: 800
++   gridWidth: 800 // or as a string like '100%'
 };
 ```
 
