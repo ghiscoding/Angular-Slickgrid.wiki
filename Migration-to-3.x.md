@@ -36,11 +36,6 @@ You might have referenced this library in your `main.ts` or `index.html`, you wi
 + import 'multiple-select-modified/src/multiple-select.css';
 + import 'multiple-select-modified/src/multiple-select.js';
 ```
-or in the View (with RequireJS)
-```diff
-- <link rel="stylesheet" type="text/css" href="../node_modules/aurelia-slickgrid/dist/lib/multiple-select/multiple-select.css">
-+ <link rel="stylesheet" type="text/css" href="../node_modules/multiple-select-modified/src/multiple-select.css">
-```
 
 #### Flatpickr Localization (date picker)
 If you use multiple locales, you will need to import Flatpickr Locale yourself and **after** Aurelia-Slickgrid is ready in your `main.ts` file with WebPack or in your App template with RequireJS. The reason we now have to do this, is to avoid bundling all the Flatpickr Locales (60+) in your prod build (the previous Aurelia-Slickgrid version was actually doing just that since I found that out recently).
