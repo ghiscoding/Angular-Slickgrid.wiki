@@ -199,13 +199,13 @@ export class MyExample {
     this.gridOptions = {
       enableExcelExport: true,
       excelExportOptions: { sanitizeDataExport: true },
--      enableExport: true,
--      exportOptions: { sanitizeDataExport: true },
-+      enableTextExport: true,
-+      textExportOptions: { sanitizeDataExport: true },
+-     enableExport: true,
+-     exportOptions: { sanitizeDataExport: true },
++     enableTextExport: true,
++     textExportOptions: { sanitizeDataExport: true },
 
-       // add 2x Export Services (you can add a single or both export services, it should always be an array
-+      registerExternalResources: [new ExcelExportService(), new TextExportService()], 
+      // add 2x Export Services (you can add a single or both export services, it should always be an array
++     registerExternalResources: [new ExcelExportService(), new TextExportService()], 
     }
   }
 }
@@ -225,7 +225,7 @@ export class MyExample {
     this.gridOptions = {
       enableExcelExport: true,
       excelExportOptions: { sanitizeDataExport: true },
-+      registerExternalResources: [this.excelExportService],
++     registerExternalResources: [this.excelExportService],
     }
   }
 
