@@ -54,11 +54,10 @@ Removed grid events prefixes SlickGrid (`sg`).
 **However** please note that you can always add them back to avoid having to refactor all your grids at once, the main changes are in the global grid options:
 ```diff
 export const GlobalGridOptions: Partial<GridOption> = {
-+  defaultAngularEventPrefix: '',
 +  eventNamingStyle: EventNamingStyle.camelCase,
 }
 ```
-So if you wish to keep `sg` prefix, then just add them back in your grid options with:
+So if you wish to keep `sg` prefix (only for SlickGrid/DataView events), then just add them back in your grid options with:
 ```ts
 this.gridOptions = {
   defaultSlickgridEventPrefix: 'sg',
