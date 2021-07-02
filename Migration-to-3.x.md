@@ -186,7 +186,7 @@ Also note that Text Export Service grid options changed as well, a few options g
 - deprecate `exportOptions` and renamed to `textExportOptions` 
 - deprecate `enableExport` flag and renamed to `enableTextExport`
 - the onBefore/onAfter events got renamed as well to `onBeforeExportToTextFile` and `onAfterExportToTextFile`
-   - in the View that would equal to `asg-on-before-export-to-text-file` and `asg-on-after-export-to-text-file`
+   - in the View that would equal to `onBeforeExportToTextFile` and `onAfterExportToTextFile`
 
 ```diff
 import { Column, GridOption } from 'angular-slickgrid';
