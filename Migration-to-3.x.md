@@ -3,12 +3,12 @@ Before you start, make sure that you don't have any console log warnings (most o
 ## Biggest Breaking Changes
 1. Export to File & Export to Excel are now decoupled and opt-in (see [Export Services](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#export-services))
    - since both exports are opt-in, they are now also both disabled by default 
-2. Backend Service APIs are now decoupled and opt-in (see [Backend Service API](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#backend-service-apis))
+2. Backend Service APIs are now decoupled and opt-in (see [Backend Service API](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#backend-service-apis) below)
 3. Remove `sg` event name prefix (in other words `(sgOnBeforeEditCell)` becomes `(onBeforeEditCell)`)
-   - You can however put them back, in your grid options, to avoid having to do too many refactoring (see [Grid Events](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#grid-events))
-4. Event Emitters are replaced with Custom Events (see [Event Emitters](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#event-emitters-are-replaced-with-custom-events-event-data-accessibility-also-changes))
+   - You can however put them back, in your grid options, to avoid having to do too many refactoring (see [Grid Events](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#grid-events) below)
+4. Event Emitters are replaced with Custom Events (see [Event Emitters](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#event-emitters-are-replaced-with-custom-events-event-data-accessibility-also-changes) below)
    - the optional data, when provided, must now be accessed via `($event.detail)` instead of previously `($event)`
-4. Styling (css/sass) main files are now under the `@slickgrid-universal/common` monorepo (see [Stylings](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#stylings))
+4. Styling (css/sass) main files are now under the `@slickgrid-universal/common` monorepo (see [Stylings](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#stylings) below)
 
 ### @deprecated Code (removed)
 _note: most of the deprecated code already sends you console warnings, so check your console first._
