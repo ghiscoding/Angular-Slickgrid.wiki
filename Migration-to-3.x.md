@@ -235,3 +235,14 @@ export class MyExample {
   }
 }
 ```
+
+#### Custom Footer
+The Custom Footer component is now an external reusable component coming from Slickgrid-Universal and the `dateFormat` changed, it is now using the MomentJS date format (which is the same as all other Date Formatter) instead of the previous Angular date format. The changes in the global grid options is shown below, if you had it defined in your own grid options then make sure to use the correct format
+
+```diff
+customFooterOptions: {
+-  dateFormat: 'yyyy-MM-dd, hh:mm aaaaa\'m\'',
++  dateFormat: 'YYYY-MM-DD, hh:mm a',
+   // ...
+}
+```
