@@ -1,7 +1,7 @@
 Before you start, make sure that you don't have any console log warnings (most of the deprecated code from `2.x` were already displaying some console warnings to advise you of what's being removed). So it will be easier to fix the console warnings first, then move on to the list of changes below.
 
 ## Biggest Breaking Changes
-1. Export to File & Export to Excel are now decoupled and opt-in (see [Export Services](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#export-services))
+1. Export to File & Export to Excel are now decoupled and opt-in (see [Export Services](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#export-services) below)
    - since both exports are opt-in, they are now also both disabled by default 
 2. Backend Service APIs are now decoupled and opt-in (see [Backend Service API](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#backend-service-apis) below)
 3. Remove `sg` event name prefix (in other words `(sgOnBeforeEditCell)` becomes `(onBeforeEditCell)`)
