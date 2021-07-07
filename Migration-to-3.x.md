@@ -133,8 +133,8 @@ The CSS/SASS Stylings now come from the `@slickgrid-universal/common` monorepo p
 "styles": [
     "node_modules/flatpickr/dist/flatpickr.css",
 -   "node_modules/angular-slickgrid/lib/multiple-select/multiple-select.css",
+-   "node_modules/node_modules/angular-slickgrid/styles/css/slickgrid-theme-bootstrap.css",
 +   "node_modules/multiple-select-modified/src/multiple-select.css",
--   "node_modules/angular-slickgrid/lib/multiple-select/multiple-select.css",
 +   "node_modules/@slickgrid-universal/common/dist/styles/css/slickgrid-theme-bootstrap.css",
 ],
 ```
