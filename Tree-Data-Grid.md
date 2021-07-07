@@ -23,6 +23,16 @@ This is the most common Tree Data to use, we only use that one in our projects, 
 
 For example, we can see below is that we have a regular flat dataset with items that have a `parentId` property which defines the relation between the parent and child.
 
+###### View
+```html
+  <angular-slickgrid gridId="grid1"
+                     [columnDefinitions]="columnDefinitions"
+                     [gridOptions]="gridOptions"
+                     [dataset]="dataset"
+                     (onAngularGridCreated)="angularGridReady($event)">
+  </angular-slickgrid>
+```
+
 ###### dataset sample
 ```ts
 const dataset = [
@@ -77,6 +87,16 @@ This is when your dataset is already in hierarchical (tree) structure, for examp
 For example, we can see below the children are in the `files` array and the entire dataset is already in a hierarchical (tree) structure.
 
 _For the full list of options, refer to the [treeDataOptions](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/treeDataOption.interface.ts) interface_
+
+###### View
+```html
+  <angular-slickgrid gridId="grid1"
+                     [columnDefinitions]="columnDefinitions"
+                     [gridOptions]="gridOptions"
+                     [datasetHierarchical]="datasetHierarchical"
+                     (onAngularGridCreated)="angularGridReady($event)">
+  </angular-slickgrid>
+```
 
 ###### dataset sample
 ```ts
