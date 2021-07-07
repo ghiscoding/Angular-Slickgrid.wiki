@@ -29,12 +29,23 @@ _note: most of the deprecated code already sends you console warnings, so check 
 The 3rd party lib named `multiple-select.js` is no longer included within Angular-Slickgrid, it is now a separate npm package named [multiple-select-modified](https://www.npmjs.com/package/multiple-select-modified)
 
 You might have referenced this library in your `main.ts` or `index.html`, you will need to adjust the path to the library
+##### `angular.json`
 ```diff
-# main.ts
-- import 'angular-slickgrid/lib/multiple-select/multiple-select.css';
-- import 'angular-slickgrid/lib/multiple-select/multiple-select.js';
-+ import 'multiple-select-modified/src/multiple-select.css';
-+ import 'multiple-select-modified/src/multiple-select.js';
+"styles": [
+    "node_modules/flatpickr/dist/flatpickr.css",
+-   "node_modules/angular-slickgrid/lib/multiple-select/multiple-select.css",
++   "node_modules/multiple-select-modified/src/multiple-select.css",
+-   "node_modules/angular-slickgrid/lib/multiple-select/multiple-select.css",
++   "node_modules/@slickgrid-universal/common/dist/styles/css/slickgrid-theme-bootstrap.css",
+],
+"scripts": [
+    "node_modules/jquery/dist/jquery.js",
+    "node_modules/jquery-ui-dist/jquery-ui.min.js",
+    "node_modules/slickgrid/lib/jquery.event.drag-2.3.0.js",
+    "node_modules/bootstrap/dist/js/bootstrap.js",
+-   "node_modules/angular-slickgrid/lib/multiple-select/multiple-select.js"
++   "node_modules/multiple-select-modified/src/multiple-select.js",
+],
 ```
 
 ### Interfaces
@@ -116,25 +127,23 @@ this.gridOptions = {
 
 ### Stylings
 The CSS/SASS Stylings now come from the `@slickgrid-universal/common` monorepo package, you need to adjust your imports
-```diff
-# with CSS (main.ts)
-- import 'angular-slickgrid/styles/css/slickgrid-theme-bootstrap.css';
-+ import '@slickgrid-universal/common/dist/styles/css/slickgrid-theme-bootstrap.css';
 
+##### with CSS (`angular.json`)
+```diff
+"styles": [
+    "node_modules/flatpickr/dist/flatpickr.css",
+-    "node_modules/angular-slickgrid/lib/multiple-select/multiple-select.css",
++    "node_modules/multiple-select-modified/src/multiple-select.css",
+-    "node_modules/angular-slickgrid/lib/multiple-select/multiple-select.css",
++    "node_modules/@slickgrid-universal/common/dist/styles/css/slickgrid-theme-bootstrap.css",
+],
+```
+
+##### with SASS `.scss` (`styles.scss`)
+```diff
 # with SASS 
 - @import 'angular-slickgrid/styles/sass/slickgrid-theme-bootstrap.scss';
 + @import '@slickgrid-universal/common/dist/styles/sass/slickgrid-theme-bootstrap.scss';
-```
-
-or with CSS in the `index.html` file
-```html
-<head>
-  <link rel="stylesheet" type="text/css" href="../node_modules/multiple-select-modified/src/multiple-select.css">
-
-  <!-- Slickgrid Bootstrap theme -->
-  <link rel="stylesheet" type="text/css"
-        href="../node_modules/@slickgrid-universal/common/dist/styles/css/slickgrid-theme-bootstrap.css">
-</head>
 ```
 
 ## Services
