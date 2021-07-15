@@ -10,7 +10,7 @@ Before you start, make sure that you don't have any console log warnings (most o
    - the optional data, when provided, must now be accessed via `($event.detail)` instead of previously `($event)`
 5. Styling (css/sass) main files are now under the `@slickgrid-universal/common` monorepo (see [Stylings](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#stylings) below)
 6. RxJS 7 is now the minimum version
-   - the biggest change that I saw so far was the [`toPromise` deprecation](https://rxjs.dev/deprecations/to-promise)) and that was easy enough to replace with `firstValueFrom`
+   - the biggest change that I saw so far was the [`toPromise` deprecation](https://rxjs.dev/deprecations/to-promise) and that was easy enough to replace with `firstValueFrom`
 
 ### @deprecated Code (removed)
 _note: most of the deprecated code already sends you console warnings, so check your console first._
