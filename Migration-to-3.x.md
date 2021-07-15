@@ -196,8 +196,11 @@ Export Service was renamed to `TextExportService` (export extensions are `.txt`,
 Also note that Text Export Service grid options changed as well, a few options got deprecated and renamed to have the word "textExport" instead of just "export". Also to be clear, it's deprecated but still exist, this will give you time to refactor your code. Here's the list
 - deprecate `exportOptions` and renamed to `textExportOptions` 
 - deprecate `enableExport` flag and renamed to `enableTextExport`
-- the onBefore/onAfter events got renamed as well to `onBeforeExportToTextFile` and `onAfterExportToTextFile`
-   - in the View that would equal to `onBeforeExportToTextFile` and `onAfterExportToTextFile`
+- the onBefore/onAfter events got renamed as well:
+   - `onGridBeforeExportToExcel` renamed to `onBeforeExportToExcel`
+   - `onGridAfterExportToExcel` renamed to `onAfterExportToExcel`
+   - `onGridBeforeExportToFile` renamed to `onBeforeExportToTextFile`
+   - `onGridAfterExportToFile` renamed to `onAfterExportToTextFile`
 
 ```diff
 import { Column, GridOption } from 'angular-slickgrid';
