@@ -368,6 +368,7 @@ export class GridExample {
       this.compositeEditorInstance.changeFormEditorOption('product', 'minLength', 3);
     }
   }
+}
 ```
 
 ### Dynamically Change Editor Options (like `minDate` on a date picker)
@@ -404,6 +405,7 @@ export class GridExample {
       this.compositeEditorInstance.changeFormEditorOption('finish', 'minDate', 'today');      // flatpickr date picker, change minDate to today
     }
   }
+}
 ```
 
 ### Dynamically Update Select Editor Collection
@@ -470,6 +472,7 @@ export class GridExample {
       editor.renderDomElement(newCollection);
     }
   }
+}
 ```
 
 2. When you simply want to replace the entire collection (this will NOT work in the grid, this will only work in the modal window)
@@ -510,4 +513,5 @@ export class GridExample {
       editor.renderDomElement(newCollection);
     }
   }
+}
 ```
