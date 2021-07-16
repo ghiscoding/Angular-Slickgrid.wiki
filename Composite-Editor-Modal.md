@@ -64,21 +64,21 @@ example class MyCompositeDemo {
   }  
 
   openCompositeModal(modalType: CompositeEditorModalType = 'create') {
-      // you can use a switch/case when using the Composite Modal for more than 1 modal type
-      const modalTitle = 'Create Item';
+    // you can use a switch/case when using the Composite Modal for more than 1 modal type
+    const modalTitle = 'Create Item';
 
-      this.compositeEditorInstance?.openDetails({
-        headerTitle: modalTitle,
-        modalType,
-        // insertNewId: 1234, // you can provide a custom Id (defaults to last Id+1)
-        // insertOptions: { position: 'bottom' }, // if you wish to add the item to the bottom (defaults to top of the grid) 
-        onError: (error) => alert(error.message), // you should define how to deal with error coming from the modal
+    this.compositeEditorInstance?.openDetails({
+      headerTitle: modalTitle,
+      modalType,
+      // insertNewId: 1234, // you can provide a custom Id (defaults to last Id+1)
+      // insertOptions: { position: 'bottom' }, // if you wish to add the item to the bottom (defaults to top of the grid) 
+      onError: (error) => alert(error.message), // you should define how to deal with error coming from the modal
 
-        // you can optionally provide an async callback method when dealing with a backend server
-        onSave: (formValues, selection, dataContext) => {
-          // simulate a backend server call which returns true (successful) after 30sec
-          return new Promise(resolve => setTimeout(() => resolve(true), 500));
-      });
+      // you can optionally provide an async callback method when dealing with a backend server
+      onSave: (formValues, selection, dataContext) => {
+        // simulate a backend server call which returns true (successful) after 30sec
+        return new Promise(resolve => setTimeout(() => resolve(true), 500));
+    });
   }
 }
 ```
@@ -143,53 +143,19 @@ example class MyCompositeDemo {
   }  
 
   openCompositeModal(modalType: CompositeEditorModalType = 'mass-update') {
-      // you can use a switch/case when using the Composite Modal for more than 1 modal type
-      const modalTitle = 'Mass Update';
+    // you can use a switch/case when using the Composite Modal for more than 1 modal type
+    const modalTitle = 'Mass Update';
 
-      this.compositeEditorInstance?.openDetails({
-        headerTitle: modalTitle,
-        modalType,
-        onError: (error) => alert(error.message), // you should define how to deal with error coming from the modal
+    this.compositeEditorInstance?.openDetails({
+      headerTitle: modalTitle,
+      modalType,
+      onError: (error) => alert(error.message), // you should define how to deal with error coming from the modal
 
-        // you can optionally provide an async callback method when dealing with a backend server
-        onSave: (formValues, selection, dataContext) => {
-          // simulate a backend server call which returns true (successful) after 30sec
-          return new Promise(resolve => setTimeout(() => resolve(true), 500));
-      });
-  }
-}
-```
-
-##### with ES6 for Salesforce code
-```ts
-example class MyCompositeDemo {
-  compositeEditorInstance;
-
-  prepareGrid() {
-     this.columnDefinitions = [ /*...*/ ];
-
-     this.gridOptions = {
-       useSalesforceDefaultGridOptions: true,
-       enableAddRow: true,           // only for Create/Clone
-       enableCellNavigation: true,
-       enableCompositeEditor: true,
-    };
-  }  
-
-  openCompositeModal(modalType: CompositeEditorModalType = 'create') {
-      // you can use a switch/case when using the Composite Modal for more than 1 modal type
-      const modalTitle = 'Mass Update All Records';
-
-      this.compositeEditorInstance.openDetails({
-        headerTitle: modalTitle,
-        modalType,
-        onError: (error) => alert(error.message), // you should define how to deal with error coming from the modal
-
-        // you can optionally provide an async callback method when dealing with a backend server
-        onSave: (formValues, selection, dataContext) => {
-          // simulate a backend server call which returns true (successful) after 30sec
-          return new Promise(resolve => setTimeout(() => resolve(true), 500));
-      });
+      // you can optionally provide an async callback method when dealing with a backend server
+      onSave: (formValues, selection, dataContext) => {
+        // simulate a backend server call which returns true (successful) after 30sec
+        return new Promise(resolve => setTimeout(() => resolve(true), 500));
+    });
   }
 }
 ```
@@ -280,6 +246,7 @@ this.compositeEditorInstance.openDetails({
       }
     });
   }
+}
 ```
 
 ##### Mass Selection changes demo
@@ -302,14 +269,13 @@ this.compositeEditorInstance.openDetails({
       }
     });
   }
+}
 ```
 
 #### onSave validation error/rejection
 When adding a backend API to the `onSave` you can (and should) wrap your code in a try/catch and use the Promise rejection to send it back to the modal. If the modal finds any errors when saving, it will keep the modal window open and display the error as a validation summary on top of the modal as shown below (as you can see below the backend rejected the save because the value is below 50%)
 
 ![image](https://user-images.githubusercontent.com/643976/106039582-477b4d00-60a7-11eb-88e1-269790a77852.png)
-
-
 
 ## Customize Text Labels
 You can customize many of the text labels used in the modal window, they are all regrouped under the `labels` options
@@ -366,12 +332,12 @@ There are multiple options that you can change to change the UI design a bit, he
 
 ##### View
 ```html
-<Angular-Slickgrid grid-id="grid30"
+<angular-slickgrid grid-id="grid30"
                    column-definitions.bind="columnDefinitions"
                    grid-options.bind="gridOptions"
                    dataset.bind="dataset"
                    on-composite-editor-change.delegate="handleOnCompositeEditorChange($event.detail.eventData, $event.detail.args)">
-</Angular-Slickgrid>
+</angular-slickgrid>
 ```
 
 ##### ViewModel
@@ -411,12 +377,12 @@ The example below shows code sample for all 3 supported editors AutoComplete, Da
 
 ##### View
 ```html
-<Angular-Slickgrid grid-id="grid30"
+<angular-slickgrid grid-id="grid30"
                    column-definitions.bind="columnDefinitions"
                    grid-options.bind="gridOptions"
                    dataset.bind="dataset"
                    on-composite-editor-change.delegate="handleOnCompositeEditorChange($event.detail.eventData, $event.detail.args)">
-</Angular-Slickgrid>
+</angular-slickgrid>
 ```
 
 ##### ViewModel
@@ -450,12 +416,12 @@ There are 2 ways to do it
 
 ##### View
 ```html
-<Angular-Slickgrid grid-id="grid30"
+<angular-slickgrid grid-id="grid30"
                    column-definitions.bind="columnDefinitions"
                    grid-options.bind="gridOptions"
                    dataset.bind="dataset"
                    on-composite-editor-change.delegate="handleOnCompositeEditorChange($event.detail.eventData, $event.detail.args)">
-</Angular-Slickgrid>
+</angular-slickgrid>
 ```
 
 ##### ViewModel
