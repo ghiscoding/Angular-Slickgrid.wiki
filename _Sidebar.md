@@ -54,6 +54,7 @@
     * [Header Title Grouping](/ghiscoding/Angular-Slickgrid/wiki/Header-Title-Grouping)
     * SlickGrid Controls
       * [Column Picker](/ghiscoding/Angular-Slickgrid/wiki/Column-Picker)
+      * [Composite Editor](/ghiscoding/Angular-Slickgrid/wiki/Composite-Editor-Modal)
       * [Grid Menu](/ghiscoding/Angular-Slickgrid/wiki/Grid-Menu)
       * [Header Menu & Header Buttons](/ghiscoding/Angular-Slickgrid/wiki/Header-Menu-&-Header-Buttons)
     * [SlickGrid Plugins](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-Plugins)
