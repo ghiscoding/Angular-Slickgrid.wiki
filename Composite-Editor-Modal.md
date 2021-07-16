@@ -1,4 +1,6 @@
-##### index
+##### requires version 3.0+
+
+#### index
 - Composite Editor Modal Window Actions/Types
   - [Create Item](/ghiscoding/Angular-Slickgrid/wiki/Composite-Editor-Modal#create-new-item)
   - [Edit Item](/ghiscoding/Angular-Slickgrid/wiki/Composite-Editor-Modal#edit-item)
