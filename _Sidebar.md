@@ -40,6 +40,7 @@
 * Grid Functionalities
     * [Auto-Resize / Resizer Service](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize)
     * [Resize by Cell Content](/ghiscoding/Angular-Slickgrid/wiki/Resize-by-Cell-Content)
+    * [Composite Editor](/ghiscoding/Angular-Slickgrid/wiki/Composite-Editor-Modal)
     * [Context Menu](/ghiscoding/Angular-Slickgrid/wiki/Context-Menu)
     * [On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
     * [Add/Delete/Update or Highlight item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item)
@@ -54,7 +55,6 @@
     * [Header Title Grouping](/ghiscoding/Angular-Slickgrid/wiki/Header-Title-Grouping)
     * SlickGrid Controls
       * [Column Picker](/ghiscoding/Angular-Slickgrid/wiki/Column-Picker)
-      * [Composite Editor](/ghiscoding/Angular-Slickgrid/wiki/Composite-Editor-Modal)
       * [Grid Menu](/ghiscoding/Angular-Slickgrid/wiki/Grid-Menu)
       * [Header Menu & Header Buttons](/ghiscoding/Angular-Slickgrid/wiki/Header-Menu-&-Header-Buttons)
     * [SlickGrid Plugins](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-Plugins)
