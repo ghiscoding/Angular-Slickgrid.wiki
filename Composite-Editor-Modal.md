@@ -40,7 +40,7 @@ Note: the new item will be added to the top of the grid by default, if you wish 
 
 ##### with TypeScript
 ```ts
-import { Column, CompositeEditorModalType } from 'Angular-Slickgrid';
+import { Column, CompositeEditorModalType } from 'angular-slickgrid';
 import { SlickCompositeEditorComponent } from '@slickgrid-universal/composite-editor-component';
 
 example class MyCompositeDemo {
@@ -109,7 +109,7 @@ Note however that there is a subtle difference compare to the Create Item action
 
 ##### with TypeScript
 ```ts
-import { Column, CompositeEditorModalType } from 'Angular-Slickgrid';
+import { Column, CompositeEditorModalType } from 'angular-slickgrid';
 import { SlickCompositeEditorComponent } from '@slickgrid-universal/composite-editor-component';
 
 example class MyCompositeDemo {
