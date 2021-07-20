@@ -49,6 +49,15 @@ You might have referenced this library in your `main.ts` or `index.html`, you wi
 +   "node_modules/multiple-select-modified/src/multiple-select.js",
 ],
 ```
+##### Allowed CommonJS Dependencies (`angular.json`)
+You also need to modify the `allowedCommonJsDependencies` option include `assign-deep` while `angular-slickgrid` itself can be removed, so your updated option should be (for a full sample, take a look at this [angular.json](https://github.com/ghiscoding/angular-slickgrid-demos/blob/master/bootstrap5-demo-with-translate/angular.json#L20) from 1 of the demo)
+```diff
+"allowedCommonJsDependencies": [
++  "assign-deep",
+   "excel-builder-webpacker",
++  "stream"
+]
+```
 
 ### Interfaces
 - renamed `CheckboxSelector` interface to `CheckboxSelectorOption`
