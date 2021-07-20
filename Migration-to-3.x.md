@@ -30,7 +30,7 @@ _note: most of the deprecated code already sends you console warnings, so check 
 ### 3rd Party Libs
 The 3rd party lib named `multiple-select.js` is no longer included within Angular-Slickgrid, it is now a separate npm package named [multiple-select-modified](https://www.npmjs.com/package/multiple-select-modified)
 
-You might have referenced this library in your `main.ts` or `index.html`, you will need to adjust the path to the library
+You should have references of this library in your `angular.json`, simply update the path as shown below (the css is optional if you use SASS)
 ##### `angular.json`
 ```diff
 "styles": [
