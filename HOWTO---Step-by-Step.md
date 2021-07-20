@@ -33,7 +33,7 @@ Then modify your `angular.json` file with the following Styles and Scripts:
     "node_modules/bootstrap/dist/css/bootstrap.css",
     "node_modules/font-awesome/css/font-awesome.css",
     "node_modules/flatpickr/dist/flatpickr.css",
-    "node_modules/angular-slickgrid/lib/multiple-select/multiple-select.css",
+    "node_modules/multiple-select-modified/src/multiple-select.css",
     "styles.css"
 ],
 "scripts": [
@@ -41,7 +41,7 @@ Then modify your `angular.json` file with the following Styles and Scripts:
     "node_modules/jquery-ui-dist/jquery-ui.min.js",
     "node_modules/slickgrid/lib/jquery.event.drag-2.3.0.js",
     "node_modules/bootstrap/dist/js/bootstrap.js",
-    "node_modules/angular-slickgrid/lib/multiple-select/multiple-select.js"
+    "node_modules/multiple-select-modified/src/multiple-select.js"
 ],
 ```
 
@@ -76,12 +76,12 @@ Default compiled `css` (if you use the plain Bootstrap Theme CSS, you could simp
     "node_modules/bootstrap/dist/css/bootstrap.css",
     "node_modules/font-awesome/css/font-awesome.css",
     "styles.css",
-    "node_modules/angular-slickgrid/styles/css/slickgrid-theme-bootstrap.css"
+    "node_modules/@slickgrid-universal/common/dist/styles/css/slickgrid-theme-bootstrap.css"
 ],
 ```
 
 #### SASS (scss)
-You could also compile the SASS files with your own customization, for that simply take any of the [_variables.scss](/ghiscoding/Angular-Slickgrid/blob/master/dist/styles/sass/_variables.scss) (without the `!default` flag) variable file and make sure to import the Bootstrap Theme afterward. For example, you could modify your `style.scss` with the following changes:
+You could also compile the SASS files with your own customization, for that simply take any of the [_variables.scss](https://github.com/ghiscoding/slickgrid-universal/blob/master/packages/common/src/styles/_variables.scss) (without the `!default` flag) variable file and make sure to import the Bootstrap Theme afterward. For example, you could modify your `style.scss` with the following changes:
 
 ```scss
 /* for example, let's change the mouse hover color */
@@ -89,7 +89,7 @@ $cell-odd-background-color: lightyellow;
 $row-mouse-hover-color: lightgreen;
 
 /* make sure to add the @import the SlickGrid Bootstrap Theme AFTER the variables changes */
-@import '../node_modules/angular-slickgrid/styles/sass/slickgrid-theme-bootstrap.scss';
+@import '@slickgrid-universal/common/dist/styles/sass/slickgrid-theme-bootstrap.scss';
 ```
 
 ### 4. Include it in your App Module
