@@ -8,6 +8,7 @@ npm install --save angular-slickgrid jquery bootstrap font-awesome
 #### Important note about `ngx-translate`
 #### Now optional
 `ngx-translate` is now optional as of version `2.10.0`, see more info below at [step 5](/ghiscoding/Angular-Slickgrid/wiki/HOWTO---Step-by-Step#5-installsetup-ngx-translate-for-localization-optional)
+**NOTE** please note however that you still need to install `@ngx-translate` (since it is a peer dependency) but it should be removed after doing a production build since it's optional. 
 
 If you are facing any issue with `ngx-translate` library while building your Angular Project. You need to make sure `@ngx-translate/core` is part of your dependencies, even if you just use 1 Locale, because it is a `peerDependency` of Angular-Slickgrid (we use `@Optional() TranslateService` in the lib and for that to work, we still need it to be installed, but don't worry it should be removed by tree shaking process after a running a build). See their version compatibility table below
 
@@ -134,6 +135,7 @@ And finally use it your code, for example let's create a `grid-basic.component.h
 To provide locales other than English (default locale), you have 2 options that you can go with. If you only use English, there is nothing to do (you can still change some of the texts in the grid via option 1.) 
 1. Using [Custom Locale](/ghiscoding/Angular-Slickgrid/wiki/Localization-with-Custom-Locales), that is when you use **only 1** locale (other thank English)... this is a new feature starting from version `2.10.0` and up.
 2. Using [Localization with I18N](/ghiscoding/Angular-Slickgrid/wiki/Localization), that is when you want to use multiple locales dynamically. 
+3. **NOTE** you still need to install `@ngx-translate` (since it is a peer dependency) but it should be removed after doing a production build since it's optional. 
 
 ##### Translation Keys 
 Also note that every time you want to use a translation key, you simply have to use a property with the `Key` suffix. For example if you wish to have a column definition `name` with a translation, just use the `nameKey: 'TRANSLATE_KEY'`. Here's a list of keys that can be used in the lib
