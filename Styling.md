@@ -1,7 +1,7 @@
 ##### updated for version `3.x`
 
 #### index
-- [Using Built-in Themes](/ghiscoding/Angular-Slickgrid/wiki/Styling#csssass-styles)
+- [Using Built-in Themes (CSS or SASS)](/ghiscoding/Angular-Slickgrid/wiki/Styling#csssass-styles)
 - [Using CSS Variables](/ghiscoding/Angular-Slickgrid/wiki/Styling#using-css-variables-instead-of-sass)
 - [SVG Icons](/ghiscoding/Angular-Slickgrid/wiki/Styling#svg-icons)
 
