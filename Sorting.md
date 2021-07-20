@@ -1,3 +1,5 @@
+##### updated doc to `3.x` version
+
 #### Index
 - [Usage](/ghiscoding/Angular-Slickgrid/wiki/Sorting#usage)
 - [Sorting Complex Objects](/ghiscoding/Angular-Slickgrid/wiki/Sorting#how-to-sort-complex-objects)
@@ -87,7 +89,7 @@ You can update/change the Sorting dynamically (on the fly) via the `updateSortin
    [columnDefinitions]="columnDefinitions" 
    [gridOptions]="gridOptions"
    [dataset]="dataset"
-   (onAngularGridCreated)="angularGridReady($event)">
+   (onAngularGridCreated)="angularGridReady($event.detail)">
 </angular-slickgrid>
 ```
 

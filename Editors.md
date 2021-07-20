@@ -1,4 +1,4 @@
-##### updated doc to `1.x` version
+##### updated doc to `3.x` version
 
 ### Index
 - [Inline Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors#inline-editors)
@@ -408,9 +408,9 @@ You can also use the Slick Grid events as shown below
 ##### View
 ```html
 <angular-slickgrid gridId="grid2"
-     (onAngularGridCreated)="angularGridReady($event)"
-     (sgOnCellChange)="onCellChanged($event.detail.eventData, $event.detail.args)"
-     (sgOnClick)="onCellClicked($event.detail.eventData, $event.detail.args)"
+     (onAngularGridCreated)="angularGridReady($event.detail)"
+     (onCellChange)="onCellChanged($event.detail.eventData, $event.detail.args)"
+     (onClick)="onCellClicked($event.detail.eventData, $event.detail.args)"
      [columnDefinitions]="columnDefinitions" [gridOptions]="gridOptions" [dataset]="dataset">
 </angular-slickgrid>
 ```
@@ -521,7 +521,7 @@ With that in mind and the code from the SO answer, we end up with the following 
     <angular-slickgrid gridId="grid1"
       [columnDefinitions]="columnDefinitions"
       [gridOptions]="gridOptions"
-      (sgOnBeforeEditCell)="verifyCellIsEditableBeforeEditing($event.detail.eventData, $event.detail.args)"
+      (onBeforeEditCell)="verifyCellIsEditableBeforeEditing($event.detail.eventData, $event.detail.args)"
       >
     </angular-slickgrid>
 ```
@@ -544,9 +544,9 @@ If your grid uses the `autoResize` and you use Editors in your grid on a mobile 
          [columnDefinitions]="columnDefinitions"
          [gridOptions]="gridOptions"
          [dataset]="dataset"
-         (sgOnBeforeEditCell)="onBeforeEditCell($event)"
-         (sgOnBeforeCellEditorDestroy)="onAfterEditCell($event)"
-         (onAngularGridCreated)="angularGridReady($event)">
+         (onBeforeEditCell)="onBeforeEditCell($event)"
+         (onBeforeCellEditorDestroy)="onAfterEditCell($event)"
+         (onAngularGridCreated)="angularGridReady($event.detail)">
    </angular-slickgrid>
 </div>
 ```

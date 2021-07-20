@@ -1,4 +1,4 @@
-##### updated doc to `1.x` version
+##### updated doc to `3.x` version
 
 The implementation of a GraphQL Service requires a certain structure to follow for `Angular-Slickgrid` to work correctly (it will fail if your GraphQL Schema is any different than what is shown below).
 

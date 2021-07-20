@@ -1,4 +1,4 @@
-##### updated doc to `1.x` version
+##### updated doc to `3.x` version
 
 #### index
 - [Description](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#descriptions)
@@ -33,7 +33,7 @@ You can get the `Grid State` at any point in time. However if you wish to save t
      [columnDefinitions]="columnDefinitions" 
      [gridOptions]="gridOptions" 
      [dataset]="dataset"
-     (onAngularGridCreated)="angularGridReady($event)"
+     (onAngularGridCreated)="angularGridReady($event.detail)"
      (onBeforeGridDestroy)="saveCurrentGridState($event)">
 </angular-slickgrid>
 ```
@@ -177,7 +177,7 @@ export class ExampleComponent implements OnInit {
      [columnDefinitions]="columnDefinitions" 
      [gridOptions]="gridOptions" 
      [dataset]="dataset"
-     (onAngularGridCreated)="angularGridReady($event)"
+     (onAngularGridCreated)="angularGridReady($event.detail)"
      (onBeforeGridDestroy)="saveCurrentGridState($event)">
 </angular-slickgrid>
 ```

@@ -1,4 +1,4 @@
-##### updated doc to `1.x` version
+##### updated doc to `3.x` version
 
 #### index
 - [filterBy](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Filtering#filterby)
@@ -42,7 +42,8 @@ Dealing with complex objects are a little bit more involving. Because of some li
 
 ##### Grid Definition example
 ```javascript
-import { Column, GraphqlService, GridOption } from 'angular-slickgrid';
+import { Column, GridOption } from 'angular-slickgrid';
+import { GraphqlService, GraphqlPaginatedResult, GraphqlServiceApi, } from '@slickgrid-universal/graphql';
 
 export class Example implements OnInit {
   columnDefinitions: Column[];

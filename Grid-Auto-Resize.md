@@ -1,3 +1,5 @@
+##### updated doc to `3.x` version
+
 ##### index
 - [Global Options](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#global-autoresize-options)
 - [Delay a Grid Resize](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#delay-a-grid-resize)
@@ -85,7 +87,7 @@ User can pause the resizer at any time and later resume the auto-resize. This mi
     [columnDefinitions]="columnDefinitions"
     [gridOptions]="gridOptions"
     [dataset]="dataset"
-    (onAngularGridCreated)="angularGridReady($event)">
+    (onAngularGridCreated)="angularGridReady($event.detail)">
   </angular-slickgrid>
 ```
 

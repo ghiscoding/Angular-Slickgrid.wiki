@@ -1,3 +1,5 @@
+##### updated doc to `3.x` version
+
 ###### index
 - [Extra Query Arguments](/ghiscoding/Angular-Slickgrid/wiki/GraphQL#extra-query-arguments)
 - [Changing/Updating Options Dynamically](/ghiscoding/Angular-Slickgrid/wiki/GraphQL#changingupdating-options-dynamically)
@@ -94,7 +96,8 @@ export interface GraphqlServiceOption extends BackendServiceOption {
 ##### Code
 ```ts
 import { Component, Injectable, OnInit } from '@angular/core';
-import { Column, GraphqlService, GridOption } from 'angular-slickgrid';
+import { Column, GridOption } from 'angular-slickgrid';
+import { GraphqlService, GraphqlPaginatedResult, GraphqlServiceApi, } from '@slickgrid-universal/graphql';
 
 @Injectable()
 

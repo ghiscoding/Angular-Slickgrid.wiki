@@ -1,4 +1,4 @@
-##### updated doc to `1.x` version
+##### updated doc to `3.x` version
 
 #### index
 - [Demo](/ghiscoding/Angular-Slickgrid/wiki/Grouping-&-Aggregators#demo)
@@ -41,7 +41,7 @@ One of the very first thing that you need to do is to provide the `SlickGrid Dat
     [columnDefinitions]="columnDefinitions"
     [gridOptions]="gridOptions" 
     [dataset]="dataset"
-    (onAngularGridCreated)="angularGridReady($event)">
+    (onAngularGridCreated)="angularGridReady($event.detail)">
 </angular-slickgrid>
 ```
 ##### Component

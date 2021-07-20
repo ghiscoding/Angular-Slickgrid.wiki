@@ -1,4 +1,4 @@
-##### updated doc to `1.x` version
+##### updated doc to `3.x` version
 
 #### index
 - [Example with Event Dispatch](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events#example-with-event-dispatch-sg-on-x)
@@ -8,9 +8,9 @@
 ### Description
 SlickGrid has a nice amount of [Grid Events](https://github.com/6pac/SlickGrid/wiki/Grid-Events) or [DataView Events](https://github.com/6pac/SlickGrid/wiki/Dataview-Events) which you can use by simply hooking a `subscribe` to them (please note, `subscribe` are custom `SlickGrid Event` and are **NOT** `RxJS Observables`, however they are very similar concept). To get access to all these events, you will have to bind to the `Grid` and the `DataView` objects which are exposed in `Angular-Slickgrid` with `EventEmitter` (`Angular-Slickgrid` uses `emit` after the `Grid` and `DataView` becomes ready). Once these are called, it basically mean that the `Grid` and `DataView` are ready and we can `subscribe` to any of the [SlickGrid Events](https://github.com/6pac/SlickGrid/wiki/Grid-Events). There are 2 options to get access to all these events:
 
-### Example with Event Dispatch `(sgOnX)`
+### Example with Event Dispatch `(onX)`
 #### Event Dispatch is the preferred way to access any [Slick Grid](https://github.com/6pac/SlickGrid/wiki/Grid-Events) or [DataView Events](https://github.com/6pac/SlickGrid/wiki/Dataview-Events)
-All the Slick Grid events (and DataView) are exposed through Event Dispatch and are available as `(sgOnX)`and that's it, for example
+All the Slick Grid events (and DataView) are exposed through Event Dispatch and are available as `(onX)`and that's it, for example
 ##### View
 ```html
 <angular-slickgrid 
@@ -18,9 +18,9 @@ All the Slick Grid events (and DataView) are exposed through Event Dispatch and 
      [columnDefinitions]="columnDefinitions" 
      [gridOptions]="gridOptions" 
      [dataset]="dataset"
-     (onAngularGridCreated)="angularGridReady($event)"
-     (sgOnCellChange)="onCellChanged($event.detail.eventData, $event.detail.args)"
-     (sgOnClick)="onCellClicked($event.detail.eventData, $event.detail.args)">
+     (onAngularGridCreated)="angularGridReady($event.detail)"
+     (onCellChange)="onCellChanged($event.detail.eventData, $event.detail.args)"
+     (onClick)="onCellClicked($event.detail.eventData, $event.detail.args)">
 </angular-slickgrid>
 ```
 
@@ -149,7 +149,7 @@ Angular-Slickgrid now also expose the Slick Grid and DataView objects through th
           [columnDefinitions]="columnDefinitions"
           [gridOptions]="gridOptions"
           [dataset]="dataset"
-          (onAngularGridCreated)="angularGridReady($event)">
+          (onAngularGridCreated)="angularGridReady($event.detail)">
 </angular-slickgrid>
 ```
 

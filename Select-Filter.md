@@ -1,5 +1,3 @@
-##### updated doc to `1.x` version
-
 #### index
 - [Filter Types](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#types)
 - [SASS Styling](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#sass-styling)

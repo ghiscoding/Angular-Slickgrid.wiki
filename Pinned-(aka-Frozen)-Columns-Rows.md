@@ -1,4 +1,4 @@
-##### Requires version `2.1.3+`
+##### updated doc to `3.x` version
 
 #### Index
 - [Columns/Rows Pinning Basic](/ghiscoding/Angular-Slickgrid/wiki/Pinned-(aka-Frozen)-Columns-Rows#columnsrows-pinning-basic)
@@ -101,7 +101,7 @@ You can change the number of pinned columns/rows and even the pinning of columns
      [columnDefinitions]="columnDefinitions" 
      [gridOptions]="gridOptions" 
      [dataset]="dataset"
-     (onAngularGridCreated)="angularGridReady($event)">
+     (onAngularGridCreated)="angularGridReady($event.detail)">
 </angular-slickgrid>
 ```
 

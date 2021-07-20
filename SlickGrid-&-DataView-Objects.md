@@ -1,3 +1,5 @@
+##### updated doc to `3.x` version
+
 In some cases you might want a feature that is not yet available in `Angular-Slickgrid` but exists in the original `SlickGrid`, what should you do? Fear not, we got you covered. `Angular-Slickgrid` exposes the SlickGrid `Grid` and `DataView` objects through Event Emitters, these objects are created when Angular-Slickgrid initialize the grid (with `ngAfterViewInit`). The ones we want to use for our usage would be `onGridCreated` and `onDataviewCreated`, depending on which object you want to obtain. 
 
 **The new preferred way is now to use the `AngularGridInstance` via the `onAngularGridCreated` Event Emitter**
@@ -31,7 +33,7 @@ Since version `1.x`, we can now access the Slick `Grid` & `DataView` objects dir
           [columnDefinitions]="columnDefinitions"
           [gridOptions]="gridOptions"
           [dataset]="dataset"
-          (onAngularGridCreated)="angularGridReady($event)">
+          (onAngularGridCreated)="angularGridReady($event.detail">
 </angular-slickgrid>
 ```
 

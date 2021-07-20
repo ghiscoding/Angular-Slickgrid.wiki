@@ -1,3 +1,5 @@
+##### updated doc to `3.x` version
+
 #### index
 - [Usage](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#usage)
 - [Changing Addon Options Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#changing-addon-options-dynamically)
@@ -21,7 +23,7 @@ A Row Detail allows you to open a detail panel which can contain extra and/or mo
     [columnDefinitions]="columnDefinitions"
     [gridOptions]="gridOptions" 
     [dataset]="dataset"
-    (onAngularGridCreated)="angularGridReady($event)">
+    (onAngularGridCreated)="angularGridReady($event.detail)">
 </angular-slickgrid>
 ```
 

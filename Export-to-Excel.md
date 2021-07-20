@@ -1,3 +1,5 @@
+##### updated doc to `3.x` version
+
 #### index
 - [Grid Options](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#grid-options)
 - [Column Definition & Options](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#column-definition-and-options)
@@ -22,17 +24,24 @@ The Grid Menu already has the "Export to Excel" enabled by default, so you will 
 
 ### Grid Options
 You can set certain options for the entire grid, for example if you set `exportWithFormatter` it will evaluate the Formatter (when exist) output to export each cell. The Grid Menu also has the "Export to Excel" enabled by default. 
-```javascript
-this.gridOptions = {
-  enableExcelExport: true,
-  // set at the grid option level, meaning all column will evaluate the Formatter (when it has a Formatter defined)
-  excelExportOptions: {
-    exportWithFormatter: true
-  },
-  gridMenu: {
-    hideExportExcelCommand: false,        // false by default, so it's optional
+```ts
+import { ExcelExportService } from '@slickgrid-universal/excel-export';
+
+export MyGrid {
+  initializeGrid() {
+    this.gridOptions = {
+      enableExcelExport: true,
+      // set at the grid option level, meaning all column will evaluate the Formatter (when it has a Formatter defined)
+      excelExportOptions: {
+        exportWithFormatter: true
+      },
+      registerExternalResources: [new ExcelExportService()],
+      gridMenu: {
+        hideExportExcelCommand: false,        // false by default, so it's optional
+      }
+    };
   }
-};
+}
 ```
 
 ### Column Definition and Options
@@ -64,35 +73,42 @@ Inside the column definition there are couple of flags you can set in `excelExpo
 #### Behaviors
 - If you have a `nameKey` defined (for Translate (i18n)), it will use the translated value as the Header Title
 
-```javascript
-this.columnDefinitions = [
-  { id: 'id', name: 'ID', field: 'id', 
-    excludeFromExport: true // skip the "id" column from the export
-  },
-  { id: 'title', name: 'Title', field: 'id', nameKey: 'TITLE',
-    formatter: myCustomTitleFormatter,
-    exportWithFormatter: false // this Formatter will not be evaluated 
-  },
-  { id: 'start', name: 'Start', field: 'start', 
-    nameKey: 'START', 
-    formatter: Formatters.dateIso // this formatter will be used for the export
-  },
-  { id: 'finish', name: 'Finish', field: 'start', 
-    nameKey: 'FINISH', 
-    formatter: Formatters.dateIso // this formatter will be used for the export
-  },
-  { id: 'completed', name: 'Completed', field: 'completed', nameKey: 'COMPLETED', 
-    formatter: Formatters.checkmark,              // will display a checkmark icon in the UI
-    customFormatter: Formatters.translateBoolean, // will export a translated value, e.g. in French, True would show as 'Vrai'
-  }
-];
+```ts
+import { ExcelExportService } from '@slickgrid-universal/excel-export';
 
-this.gridOptions = {
-  // set at the grid option level, meaning all column will evaluate the Formatter (when it has a Formatter defined)
-  excelExportOptions: {
-    exportWithFormatter: true
+export MyGrid {
+  initializeGrid() {
+    this.columnDefinitions = [
+      { id: 'id', name: 'ID', field: 'id', 
+        excludeFromExport: true // skip the "id" column from the export
+      },
+      { id: 'title', name: 'Title', field: 'id', headerKey: 'TITLE',
+        formatter: myCustomTitleFormatter,
+        exportWithFormatter: false // this Formatter will not be evaluated 
+      },
+      { id: 'start', name: 'Start', field: 'start', 
+        headerKey: 'START', 
+        formatter: Formatters.dateIso // this formatter will be used for the export
+      },
+      { id: 'finish', name: 'Finish', field: 'start', 
+        headerKey: 'FINISH', 
+        formatter: Formatters.dateIso // this formatter will be used for the export
+      },
+      { id: 'completed', name: 'Completed', field: 'completed', headerKey: 'COMPLETED', 
+        formatter: Formatters.checkmark,              // will display a checkmark icon in the UI
+        customFormatter: Formatters.translateBoolean, // will export a translated value, e.g. in French, True would show as 'Vrai'
+      }
+    ];
+
+    this.gridOptions = {
+      // set at the grid option level, meaning all column will evaluate the Formatter (when it has a Formatter defined)
+      excelExportOptions: {
+        exportWithFormatter: true
+      },
+      registerExternalResources: [new ExcelExportService()],
+    };
   }
-};
+}
 ```
 What we can see from the example, is that it will use all Formatters (when exist) on this grid, except for the last column "Completed" since that column has explicitly defined `exportWithFormatter: false`
 
@@ -115,7 +131,8 @@ this.gridOptions = {
   // set at the grid option level, meaning all column will evaluate the Formatter (when it has a Formatter defined)
   excelExportOptions: {
     customColumnWidth: 15,
-  }
+  },
+  registerExternalResources: [new ExcelExportService()],
 };
 ```
 
@@ -128,7 +145,8 @@ this.gridOptions = {
   excelExportOptions: {
     // you can customize how the header titles will be styled (defaults to Bold)
     columnHeaderStyle: { font: { bold: true, italic: true } }
-  }
+  },
+  registerExternalResources: [new ExcelExportService()],
 };
 ```
 
@@ -167,6 +185,7 @@ export class MyComponent implements OnInit {
           sheet.data.push(cols);
         }
       },
+      registerExternalResources: [new ExcelExportService()],
     }
   }
 ```
@@ -192,7 +211,7 @@ exportToFile() {
 ```
 
 ### Show Loading Process Spinner
-If you have lots of data, you might want to show a spinner telling the user that something is happening. You can use the Event Emitters `(onGridBeforeExportToExcel)` to start your spinner and then `(onGridAfterExportToExcel)` to stop the spinner once the process is done. You can see a this [Grouping Example](https://ghiscoding.github.io/Angular-Slickgrid/#/grouping) demo which has this feature enabled. 
+If you have lots of data, you might want to show a spinner telling the user that something is happening. You can use the Event Emitters `(onBeforeExportToExcel)` to start your spinner and then `(onAfterExportToExcel)` to stop the spinner once the process is done. You can see a this [Grouping Example](https://ghiscoding.github.io/Angular-Slickgrid/#/grouping) demo which has this feature enabled. 
 
 #### View
 ```html
@@ -204,9 +223,9 @@ If you have lots of data, you might want to show a spinner telling the user that
                      [dataset]="dataset"
                      [columnDefinitions]="columnDefinitions"
                      [gridOptions]="gridOptions"
-                     (onGridBeforeExportToExcel)="processing = true"
-                     (onGridAfterExportToExcel)="processing = false"
-                     (onAngularGridCreated)="angularGridReady($event)">
+                     (onBeforeExportToExcel)="processing = true"
+                     (onAfterExportToExcel)="processing = false"
+                     (onAngularGridCreated)="angularGridReady($event.detail)">
 </angular-slickgrid>
 ```
 

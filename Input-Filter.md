@@ -1,3 +1,5 @@
+##### updated doc to `3.x` version
+
 #### Index
 - [Usage](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#ui-usage)
 - [Filtering with Localization](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filtering-with-localization-i18n)
@@ -131,7 +133,7 @@ You can update/change the Filters dynamically (on the fly) via the `updateFilter
    [columnDefinitions]="columnDefinitions" 
    [gridOptions]="gridOptions"
    [dataset]="dataset"
-   (onAngularGridCreated)="angularGridReady($event)">
+   (onAngularGridCreated)="angularGridReady($event.detail)">
 </angular-slickgrid>
 ```
 

@@ -1,3 +1,5 @@
+##### updated doc to `3.x` version
+
 ##### index
 - [TypeScript signature](/ghiscoding/Angular-Slickgrid/wiki/OData#typescript-signature)
 - [Usage](/ghiscoding/Angular-Slickgrid/wiki/OData#grid-definition--call-of-backendserviceapi)
@@ -63,7 +65,8 @@ As you can see, you mainly need to define which service to use (GridODataService
 ##### Code
 ```javascript
 import { Component, Injectable, OnInit } from '@angular/core';
-import { Column, GridOption, GridOdataService } from 'angular-slickgrid';
+import { Column, GridOption } from 'angular-slickgrid';
+import { GridOdataService, OdataServiceApi, OdataOption } from '@slickgrid-universal/odata';
 
 @Injectable()
 export class MyComponent implements OnInit {

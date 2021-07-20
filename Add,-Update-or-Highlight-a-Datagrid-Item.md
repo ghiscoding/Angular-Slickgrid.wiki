@@ -1,3 +1,5 @@
+##### updated doc to `3.x` version
+
 #### index
 - CRUD Methods
   - [Add Item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item#add-an-item-row)
@@ -22,9 +24,9 @@ Please note that you need to provide the `id` by yourself and remember that it h
 ##### View
 ```html
 <angular-slickgrid gridId="grid2"
-     (onAngularGridCreated)="angularGridReady($event)"
-     (sgOnCellChange)="onCellChanged($event.detail.eventData, $event.detail.args)"
-     (sgOnClick)="onCellClicked($event.detail.eventData, $event.detail.args)"
+     (onAngularGridCreated)="angularGridReady($event.detail)"
+     (onCellChange)="onCellChanged($event.detail.eventData, $event.detail.args)"
+     (onClick)="onCellClicked($event.detail.eventData, $event.detail.args)"
      [columnDefinitions]="columnDefinitions" [gridOptions]="gridOptions" [dataset]="dataset">
 </angular-slickgrid>
 ```
@@ -86,8 +88,8 @@ To delete a row, you can use `deleteItem(s)` and the pass the entire object(s) o
 ##### View
 ```html
 <angular-slickgrid gridId="grid2"
-     (onAngularGridCreated)="angularGridReady($event)"
-     (sgOnClick)="onCellClicked($event.detail.eventData, $event.detail.args)"
+     (onAngularGridCreated)="angularGridReady($event.detail)"
+     (onClick)="onCellClicked($event.detail.eventData, $event.detail.args)"
      [columnDefinitions]="columnDefinitions" 
      [gridOptions]="gridOptions" 
      [dataset]="dataset">

@@ -1,3 +1,5 @@
+##### updated doc to `3.x` version
+
 #### index
 - [Single Row Selection](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#single-row-selection)
 - [Multiple Row Selections](/ghiscoding/Angular-Slickgrid/wiki/Row-Selection#multiple-row-selections)
@@ -27,7 +29,7 @@ For a single row selection, you need to have `enableCellNavigation: true`, `enab
       [columnDefinitions]="columnDefinitions"
       [gridOptions]="gridOptions"
       [dataset]="dataset"
-      (sgOnSelectedRowsChanged)="onSelectedRowsChanged($event.detail.eventData, $event.detail.args)">
+      (onSelectedRowsChanged)="onSelectedRowsChanged($event.detail.eventData, $event.detail.args)">
 </angular-slickgrid>
 ```
 
@@ -60,7 +62,7 @@ As for multiple row selections, you need to provide an extra grid option of `row
       [columnDefinitions]="columnDefinitions"
       [gridOptions]="gridOptions"
       [dataset]="dataset"
-      (sgOnSelectedRowsChanged)="onSelectedRowsChanged($event.detail.eventData, $event.detail.args)">
+      (onSelectedRowsChanged)="onSelectedRowsChanged($event.detail.eventData, $event.detail.args)">
 </angular-slickgrid>
 ```
 
@@ -99,8 +101,8 @@ SlickGrid is so powerful and customizable, you could if you wish mix the multipl
       [columnDefinitions]="columnDefinitions"
       [gridOptions]="gridOptions"
       [dataset]="dataset"
-      (sgOnSelectedRowsChanged)="onSelectedRowsChanged($event.detail.eventData, $event.detail.args)"
-      (sgOnClick)="onCellClicked($event.detail.eventData, $event.detail.args)">
+      (onSelectedRowsChanged)="onSelectedRowsChanged($event.detail.eventData, $event.detail.args)"
+      (onClick)="onCellClicked($event.detail.eventData, $event.detail.args)">
 </angular-slickgrid>
 ```
 
@@ -156,7 +158,7 @@ When having an external button that you want to work only when there's row selec
           [columnDefinitions]="columnDefinitions"
           [gridOptions]="gridOptions"
           [dataset]="dataset"
-          (sgOnSelectedRowsChanged)="handleOnSelectedRowsChanged($event.detail.args)">
+          (onSelectedRowsChanged)="handleOnSelectedRowsChanged($event.detail.args)">
 </angular-slickgrid>
 ```
 ```ts
@@ -194,7 +196,7 @@ You can clear the row selection by simply calling the SlickGrid object with `set
           [columnDefinitions]="columnDefinitions"
           [gridOptions]="gridOptions"
           [dataset]="dataset"
-          (onAngularGridCreated)="angularGridReady($event)">
+          (onAngularGridCreated)="angularGridReady($event.detail)">
 </angular-slickgrid>
 ```
 

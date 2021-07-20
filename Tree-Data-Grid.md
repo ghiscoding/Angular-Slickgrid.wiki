@@ -1,3 +1,5 @@
+##### updated doc to `3.x` version
+
 #### Index
 - [Parent/Child Relation Dataset](/ghiscoding/Angular-Slickgrid/wiki/Tree-Data-Grid#parentchild-relation-dataset)
 - [Hierarchical (Tree) Dataset](/ghiscoding/Angular-Slickgrid/wiki/Tree-Data-Grid#hierarchical-tree-dataset)
@@ -29,7 +31,7 @@ For example, we can see below is that we have a regular flat dataset with items 
                      [columnDefinitions]="columnDefinitions"
                      [gridOptions]="gridOptions"
                      [dataset]="dataset"
-                     (onAngularGridCreated)="angularGridReady($event)">
+                     (onAngularGridCreated)="angularGridReady($event.detail)">
   </angular-slickgrid>
 ```
 
@@ -94,7 +96,7 @@ _For the full list of options, refer to the [treeDataOptions](/ghiscoding/Angula
                      [columnDefinitions]="columnDefinitions"
                      [gridOptions]="gridOptions"
                      [datasetHierarchical]="datasetHierarchical"
-                     (onAngularGridCreated)="angularGridReady($event)">
+                     (onAngularGridCreated)="angularGridReady($event.detail)">
   </angular-slickgrid>
 ```
 

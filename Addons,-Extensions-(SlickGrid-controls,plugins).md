@@ -1,3 +1,5 @@
+##### updated doc to `3.x` version
+
 ### Description
 SlickGrid, the core library, has multiple controls and plugins that can be added to SlickGrid to provide more capabilities. They are really addons that can be added and there are a few (Column Picker, Header Menu, Grid Menu, Draggable Grouping, Row Detail, ...). Within Angular-Slickgrid you can add them just be enabling certain flags (`enableColumnPicker`, `enableGridMenu`, ...). and so each addon is being instantiated internally by Angular-Slickgrid, typically you don't really need to know or use these instances but in some cases you might, so just read more below.
 
@@ -51,7 +53,7 @@ export class MyComponent {
           [columnDefinitions]="columnDefinitions"
           [gridOptions]="gridOptions"
           [dataset]="dataset"
-          (onAngularGridCreated)="angularGridReady($event)">
+          (onAngularGridCreated)="angularGridReady($event.detail)">
 </angular-slickgrid>
 ```
 ##### Component
@@ -90,7 +92,7 @@ export class MyComponent {
           [columnDefinitions]="columnDefinitions"
           [gridOptions]="gridOptions"
           [dataset]="dataset"
-          (onAngularGridCreated)="angularGridReady($event)">
+          (onAngularGridCreated)="angularGridReady($event.detail)">
 </angular-slickgrid>
 ```
 ##### Component

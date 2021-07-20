@@ -1,5 +1,3 @@
-##### updated doc to `1.x` version
-
 #### Class sample
 You need to add a translation key via the property `nameKey` to each column definition, for example: `nameKey: 'TITLE'`
 

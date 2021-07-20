@@ -1,3 +1,5 @@
+##### updated doc to `3.x` version
+
 #### Index
 - [Update Filters Dynamically](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#update-filters-dynamically)
 
@@ -11,7 +13,7 @@ Some users might want to have 1 main single search for filtering the grid data i
 #### View
 ```html
 <angular-slickgrid gridId="grid23" [columnDefinitions]="columnDefinitions" [gridOptions]="gridOptions"
-   [dataset]="dataset" (onAngularGridCreated)="angularGridReady($event)">
+   [dataset]="dataset" (onAngularGridCreated)="angularGridReady($event.detail)">
 </angular-slickgrid>
 
 <form class="form-inline">
