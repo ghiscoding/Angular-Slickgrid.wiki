@@ -2,7 +2,7 @@
 
 #### index
 - [Using Built-in Themes](/ghiscoding/Angular-Slickgrid/wiki/Styling#csssass-styles)
-- [Using CSS Variables (CSS hooks in LWC)](/ghiscoding/Angular-Slickgrid/wiki/Styling#using-css-variables-instead-of-sass)
+- [Using CSS Variables](/ghiscoding/Angular-Slickgrid/wiki/Styling#using-css-variables-instead-of-sass)
 - [SVG Icons](/ghiscoding/Angular-Slickgrid/wiki/Styling#svg-icons)
 
 ### CSS/SASS Styles
