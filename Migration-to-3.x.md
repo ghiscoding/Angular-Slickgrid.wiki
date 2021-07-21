@@ -97,8 +97,8 @@ export const GlobalGridOptions: Partial<GridOption> = {
 }
 ```
 
-##### _Optional (and not recommended)_
-_In case you wish to keep `sg` prefix (only for SlickGrid/DataView events) to avoid too many refactoring, then just add them back in your grid options with:_
+##### _Optional (not recommended)_
+_In case you wish to keep `sg` prefix (only for SlickGrid/DataView events) to avoid too many refactoring, then could optionally add them back in your grid options via this option:_
 ```ts
 this.gridOptions = {
   defaultSlickgridEventPrefix: 'sg',
@@ -122,7 +122,7 @@ So the **default is camelCase** event naming:
 <angular-slickgrid (onClick)="handleOnClick($event.detail)">
 ```
 
-##### _Optional (and not recommended)_
+##### _Optional (not recommended)_
 _But if you wish to use all lower case, you can change your grid options with_
 ```diff
 this.gridOptions {
