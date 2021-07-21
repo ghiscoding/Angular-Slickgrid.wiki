@@ -106,7 +106,7 @@ this.gridOptions = {
 }
 ```
 
-#### Event Emitters are replaced with Custom Events (event data accessibility also changes)
+### Event Emitters are replaced with Custom Events (event data accessibility also changes)
 Every events available from Angular-Slickgrid (the events that didn't start with the `sg` prefix, for example `angularGridReady`) are no longer exported as Event Emitter, they are instead available as Custom Events so that all Events (regardless or where they come from, that is from Angular-Slickgrid, SlickGrid or the DataView) are now **all** exported as Custom Events and this also means that the optional data is now accessed the same way across **all events** via the event detail property. So you will need to change some of your events
 ```diff
 - (onAngularGridCreated)="angularGridReady($event)"
