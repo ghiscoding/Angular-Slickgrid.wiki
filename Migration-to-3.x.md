@@ -59,6 +59,22 @@ You also need to modify the `allowedCommonJsDependencies` option include `assign
 +  "stream"
 ]
 ```
+and you should also update/create the `ngcc.config.js` in the root of your project (or copy the code live [demo](https://github.com/ghiscoding/angular-slickgrid-demos/blob/master/bootstrap5-demo-with-translate/ngcc.config.js))
+```diff
+module.exports = {
+  packages: {
+    'angular-slickgrid': {
+      ignorableDeepImportMatchers: [
++       /assign-deep/,
+        /slickgrid\//,
+        /flatpickr/,
++       /dequal/,
++       /jquery-ui\//,
+      ]
+    },
+  }
+};
+```
 
 ### Interfaces
 - renamed `CheckboxSelector` interface to `CheckboxSelectorOption`
