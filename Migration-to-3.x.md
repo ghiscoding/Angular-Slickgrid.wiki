@@ -97,8 +97,8 @@ export const GlobalGridOptions: Partial<GridOption> = {
 }
 ```
 
-##### Optional (and not recommended)
-In case you wish to keep `sg` prefix (only for SlickGrid/DataView events) to avoid too many refactoring, then just add them back in your grid options with:
+##### _Optional (and not recommended)_
+_In case you wish to keep `sg` prefix (only for SlickGrid/DataView events) to avoid too many refactoring, then just add them back in your grid options with:_
 ```ts
 this.gridOptions = {
   defaultSlickgridEventPrefix: 'sg',
@@ -107,7 +107,7 @@ this.gridOptions = {
 ```
 
 #### Event Emitters are replaced with Custom Events (event data accessibility also changes)
-Every events available from Angular-Slickgrid are no longer exported as Event Emitter, they are instead available as Custom Event so that all Events (regardless or where they come from, the lib, SlickGrid or the DataView) are **all** exported as Custom Events and this also means that the optional data is now accessed the same way across all events. So you will need to change some of your events
+Every events available from Angular-Slickgrid (the events that didn't start with the `sg` prefix, for example `angularGridReady`) are no longer exported as Event Emitter, they are instead available as Custom Events so that all Events (regardless or where they come from, that is from Angular-Slickgrid, SlickGrid or the DataView) are now **all** exported as Custom Events and this also means that the optional data is now accessed the same way across **all events** via the event detail property. So you will need to change some of your events
 ```diff
 - (onAngularGridCreated)="angularGridReady($event)"
 + (onAngularGridCreated)="angularGridReady($event.detail)"
@@ -122,14 +122,14 @@ So the **default is camelCase** event naming:
 <angular-slickgrid (onClick)="handleOnClick($event.detail)">
 ```
 
-##### Optional (and not recommended)
-But if you wish to use all lower case, you can change your grid options with
+##### _Optional (and not recommended)_
+_But if you wish to use all lower case, you can change your grid options with_
 ```diff
 this.gridOptions {
 +  eventNamingStyle: EventNamingStyle.lowerCase,
 }
 ```
-That would result in all lower case names
+_That would result in all lower case names_
 ```diff
 <angular-slickgrid 
 -  (onClick)="handleOnClick($event.detail)">
