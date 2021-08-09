@@ -37,7 +37,7 @@ this.columnDefinitions = [
 
 this.gridOptions = {
   autoResize: {
-    container: '#demo-container'
+    container: '#demo-container' // container DOM selector
   },
   enableAutoResize: true
 };
