@@ -177,7 +177,7 @@ this.gridOptions = {
 ```
 
 ### Tree Formatter
-You would typically use the built-in `Formatters.tree` to show the tree but in some cases you might want to use your own Formatter and that is fine, it's like any other Custom Formatter. Here's a demo of the [Example 28](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-tree-data-parent-child.component.ts) Custom Formatter which is specific for showing the collapsing icon and folder and files icons.
+You would typically use the built-in `Formatters.tree` to show the tree but in some cases you might want to use your own Formatter and that is fine, it's like any other Custom Formatter. Here's a demo of the [Example 29](https://ghiscoding.github.io/Angular-Slickgrid/#/tree-data-hierarchical) Custom Formatter which is specific for showing the collapsing icon and folder and files icons.
 ```ts
 treeFormatter: Formatter = (row, cell, value, columnDef, dataContext, grid) => {
     const gridOptions = grid.getOptions() as GridOption;
