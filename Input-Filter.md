@@ -184,10 +184,10 @@ this.gridOptions = {
 };
 ```
 
-### Ignore Locale Accent in Text Filter
-You can ignore latin accent (or any other language accent) in text filter via the Grid Option `ignoreAccentOnStringFilter` flag (default is false)
+### Ignore Locale Accent in Text Filter/Sorting
+You can ignore latin accent (or any other language accent) in text filter via the Grid Option `ignoreAccentOnStringFilterAndSort` flag (default is false)
 ```ts
 this.gridOptions = {
-   ignoreAccentOnStringFilter: true,
+   ignoreAccentOnStringFilterAndSort: true,
 };
 ```
