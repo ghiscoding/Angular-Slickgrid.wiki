@@ -230,30 +230,46 @@ First of... Why can't we use Angular Component with Customer Formatters? Because
 Also note that the limitation that a Custom Formatters only accepts String comes from the core lib (SlickGrid) and there's nothing Angular-Slickgrid can change about that (or if you know how to overcome this issue then please create a PR), the only alternative, like I said earlier, is to use `asyncPostRender` with it's drawback (it's slightly slower to render). 
 
 To avoid performance issues and memory leaks, it'd be preferable to use `asyncPostRenderCleanup`. When scrolling through your data, it allows Slickgrid to remove hidden lines' Angular Components. In your grid options, add `enableAsyncPostRenderCleanup: true` to activate it.
-Please note that it **doesn't** call `ngOnDestroy()`. If you want to, you can keep all Angular Component instances created in `asyncPostRender` and call the right instance's `destroy()` method in `asyncPostRenderCleanup`:
+Please note that it **doesn't** call `ngOnDestroy()`. If you want to, you can keep all Angular Component instances created in `asyncPostRender` and call the right instance's `destroy()` method in `asyncPostRenderCleanup`. The following implementation might add a heavy load on your RAM depending of the number of Angular component instances your grid needs.
 ```ts
+import { ComponentRef, Injectable } from '@angular/core';
+import { AngularComponentOutput, AngularUtilService, Column } from 'angular-slickgrid';
 import { MyCustomComponent } from 'my-custom-component/my-custom-component.component';
 
-```
-```ts
-private _setColumnsConfiguration() {
-    this.columnDefinitions.forEach(col => {
-        col.asyncPostRender = this._renderAngularComponent.bind(this);
-        col.asyncPostRenderCleanup = this._cleanupAngularComponent.bind(this);
-    });
-}
+@Injectable()
+export class ColumnDefinitionsService {
+   public columnDefinitions
 
-private _renderAngularComponent(cellNode: HTMLElement, row: number, dataContext: any, colDef: Column): void {
-    const componentOutput: AngularComponentOutput = this._angularUtilService.createAngularComponent(MyCustomComponent );
-    Object.assign(componentOutput.componentRef.instance, {
-        [FILL YOUR INPUTS AND OUTPUTS HERE]
-        myInput: row
-    });
+    private _angularCells: { [id: string]: ComponentRef<any>} = {};
 
-    const id: string = `${row}-${colDef.field}`; // Give a unique id to each cell
-    this._angularCells[id] = componentOutput.componentRef;
-    $(cellNode).empty();
-    setTimeout(() => $(cellNode).html(componentOutput.domElement));
+    constructor(private _angularUtilService: AngularUtilService) {}
+
+    private _setColumnsConfiguration(columns: Column[]) {
+        columns.forEach(col => {
+            col.asyncPostRender = this._renderAngularComponent.bind(this);
+            col.asyncPostRenderCleanup = this._cleanupAngularComponent.bind(this);
+        });
+    }
+
+    private _renderAngularComponent(cellNode: HTMLElement, row: number, dataContext: any, colDef: Column): void {
+        const componentOutput: AngularComponentOutput = this._angularUtilService.createAngularComponent(MyCustomComponent );
+        Object.assign(componentOutput.componentRef.instance, {
+            [FILL YOUR INPUTS AND OUTPUTS HERE]
+            myInput: row
+        });
+
+        const id: string = `${row}-${colDef.field}`; // Give a unique id to each cell
+        this._angularCells[id] = componentOutput.componentRef; // Assign the component instance to the matching cell's id
+        $(cellNode).empty();
+        setTimeout(() => $(cellNode).html(componentOutput.domElement));
+    }
+
+    private _cleanupAngularComponent(cellNode: HTMLElement, row: number, colDef: Column): void {
+        const id: string = `${row}-${colDef.field}`;
+        const component: ComponentRef<any> = this._angularCells[id];
+
+        component?.destroy();
+    }
 }
 ```
 
