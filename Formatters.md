@@ -238,8 +238,6 @@ import { MyCustomComponent } from 'my-custom-component/my-custom-component.compo
 
 @Injectable()
 export class ColumnDefinitionsService {
-   public columnDefinitions
-
     private _angularCells: { [id: string]: ComponentRef<any>} = {};
 
     constructor(private _angularUtilService: AngularUtilService) {}
