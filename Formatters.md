@@ -236,9 +236,13 @@ import { ComponentRef, Injectable } from '@angular/core';
 import { AngularComponentOutput, AngularUtilService, Column } from 'angular-slickgrid';
 import { MyCustomComponent } from 'my-custom-component/my-custom-component.component';
 
+export interface AngularCells {
+    [id: string]: ComponentRef<any>
+}
+
 @Injectable()
 export class ColumnDefinitionsService {
-    private _angularCells: { [id: string]: ComponentRef<any>} = {};
+    private _angularCells: AngularCells = {};
 
     constructor(private _angularUtilService: AngularUtilService) {}
 
