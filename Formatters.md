@@ -242,7 +242,7 @@ export class ColumnDefinitionsService {
 
     constructor(private _angularUtilService: AngularUtilService) {}
 
-    private _setColumnsConfiguration(columns: Column[]) {
+    private _setColumnsConfiguration(columns: Column[]): void {
         columns.forEach(col => {
             col.asyncPostRender = this._renderAngularComponent.bind(this);
             col.asyncPostRenderCleanup = this._cleanupAngularComponent.bind(this);
