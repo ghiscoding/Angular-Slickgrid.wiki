@@ -149,6 +149,33 @@ this.gridOptions = {
 }
 ```
 
+### Detect resize by Container or Window
+The default way the grid detects a resize is by window. In other words, when the window resizes the grid calculates the width and height the grid should be and resizes to that.
+
+It's also possible to let the grid detect a resize by the grid container element. In other words, when the grid container element resizes the grid calculates the width and height it should be and resizes to that. Technically a `ResizeObserver` is used which may not be [available](https://caniuse.com/resizeobserver) in all browsers you target, if that is the case you could install a polyfill like [resize-observer-polyfill](https://www.npmjs.com/package/resize-observer-polyfill). When detecting container resizes it could make sense to also calculate available size by container.
+
+```ts
+this.gridOptions = {
+  enableAutoResize: true,
+  autoResize: {
+    container: '#demo-container',
+    resizeDetection: 'container',  // the 2 options would be 'container' | 'window'
+    calculateAvailableSizeBy: 'container'
+  }
+}
+```
+
+For example you could add a resize handle to the grid container (shown on the bottom right corner):
+```html
+<div id="demo-container" style="resize:both; overflow:auto;">
+   <angular-slickgrid gridId="grid1"
+              [columnDefinitions]="columnDefinitions"
+              [gridOptions]="gridOptions"
+              [dataset]="dataset">
+    </angular-slickgrid>
+</div>
+```
+
 ### Resize the Grid with fixed Dimensions
 You can call `resizeGrid()` method at any point in time by passing dimensions as the 2nd argument of that method, that would in terms bypass the auto-resize (if enabled that is). 
 
