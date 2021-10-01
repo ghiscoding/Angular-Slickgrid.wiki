@@ -8,7 +8,7 @@
 - [Add Grid Min/Max Height/Width](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#add-grid-minmax-heightwidth)
 - [Add some Padding to the Calculation](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#add-some-padding-to-the-calculation)
 - [Calculate Size by Container or Window Element](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#calculate-size-by-container-or-window-element)
-- [Detect Resize by Container or Window](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#detect-resize-by-container-or-window)
+- [Detect Resize by Container (ResizerObserver) or Window](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#detect-resize-by-container-or-window)
 - [Resize Grid with Fixed Dimensions](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#resize-the-grid-with-fixed-dimensions)
 - [Troubleshooting](/ghiscoding/Angular-Slickgrid/wiki/Grid-Auto-Resize#troubleshooting)
 
