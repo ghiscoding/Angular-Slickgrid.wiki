@@ -1,4 +1,4 @@
-##### requires version 3.0+
+#### requires version 3.0+
 
 #### index
 - Composite Editor Modal Window Actions/Types
