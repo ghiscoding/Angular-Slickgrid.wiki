@@ -240,7 +240,7 @@ This is no longer the case. Verify if you need this module and configure a polyf
 
 #### Steps to fix it
 1. `npm install stream-browserify`
-2. Add a path mapping in `tsconfig.json`:
+2. Add a path mapping in `tsconfig.app.json`:
 ```
 {
   ...
