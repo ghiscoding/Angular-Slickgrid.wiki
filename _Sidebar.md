@@ -42,6 +42,7 @@
     * [Resize by Cell Content](/ghiscoding/Angular-Slickgrid/wiki/Resize-by-Cell-Content)
     * [Composite Editor](/ghiscoding/Angular-Slickgrid/wiki/Composite-Editor-Modal)
     * [Context Menu](/ghiscoding/Angular-Slickgrid/wiki/Context-Menu)
+    * [Custom Tooltip](/ghiscoding/Angular-Slickgrid/wiki/Custom-Tooltip-(plugin))
     * [On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
     * [Add/Delete/Update or Highlight item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item)
     * [Dynamically Change Row CSS Classes](/ghiscoding/Angular-Slickgrid/wiki/Dynamically-Add-CSS-Classes-to-Item-Rows)
