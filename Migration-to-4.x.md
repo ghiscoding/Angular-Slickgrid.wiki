@@ -2,7 +2,7 @@
 
 ## Major Changes List
 - [controls/plugins (extensions)](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-4.x#slickgrid-controlsplugins-extensions)... read below for more info
-  - replace Grid Menu `customItems` by `commandItems`, see [here](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-4.x#grid-menu-customitems-replaced-by-commanditems)
+  - replace Grid Menu `customItems` by `commandItems`, see [here](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-4.x#grid-menu-customitems-renamed-to-commanditems)
   - remove all `image` options in favor of CSS classes only, see [here](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-4.x#images-are-removed-in-favor-of-css-classes)
 - [CSS/SASS Styling Changes](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-4.x#csssass-styling-changes)
 
