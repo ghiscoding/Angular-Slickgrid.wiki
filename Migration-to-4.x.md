@@ -1,0 +1,81 @@
+**NOTE:** if you come from an earlier 2.x version, you first have to follow the [Migration Guide to 3.x](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x)
+
+## Major Changes List
+- [controls/plugins (extensions)](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-4.x#slickgrid-controlsplugins-extensions)... read below for more info
+  - replace Grid Menu `customItems` by `commandItems`, see [here](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-4.x#grid-menu-customitems-replaced-by-commanditems)
+  - remove all `image` options in favor of CSS classes only, see [here](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-4.x#images-are-removed-in-favor-of-css-classes)
+- [CSS/SASS Styling Changes](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-4.x#csssass-styling-changes)
+
+
+### @deprecated Code (removed)
+##### Grid Menu
+- removed `columns` from Column Picker options, use `visibleColumns` instead.
+- removed `columns` from Grid Menu options, use `visibleColumns` instead.
+##### Tree Data
+- removed `findItemInHierarchicalStructure()` method, use `findItemInTreeStructure` instead.
+
+## Changes
+
+### SlickGrid Controls/Plugins (Extensions)
+Every SlickGrid controls/plugins were rewritten and moved into Slickgrid-Universal (prior to this new release, we were using them directly from SlickGrid repo and we had Extension bridges/wrappers in Slickgrid-Universal but that is now thing of the past since their entire code exist in Slickgrid-Universal), they were also rewritten as plain vanilla JS (basically there's no more jQuery code with exception of Draggable Grouping which still require jQueryUI). It's also much easier to maintain (we no longer have to wait for the SlickGrid project to release a version) and we can also modify and add extra features, styling, etc...
+
+Because of all the rewriting, it makes sense to rename the method `getSlickgridAddonInstance` to `getExtensionInstanceByName` and it now returns the instance directly **and** as a bonus it now also automatically infers the correct return instance class as well.
+
+Here's an example of the code change that you need to do
+```diff
+ toggleGridMenu(e: Event) {
+    if (this.angularGrid?.extensionService) {
+-     const gridMenuInstance = this.angularGrid.extensionService.getSlickgridAddonInstance(ExtensionName.gridMenu); // return type was `any`
++     const gridMenuInstance = this.angularGrid.extensionService.getExtensionInstanceByName(ExtensionName.gridMenu); // return type now infers `SlickGridMenu` instance
+      gridMenuInstance.showGridMenu(e);
+    }
+  }
+
+```
+
+#### Grid Menu `customItems` renamed to `commandItems`
+Replace all `custom...` properties to `command...` properties to align with all other menu plugins (CellMenu, ContextMenu, GridMenu, HeaderMenu all use commands)
+- replace `customItems` by `commandItems`
+- replace `customTitle` by `commandTitle`
+- replace `customTitleKey` by `commandTitleKey`
+
+#### Images are removed in favor of CSS classes
+Another change possible the full plugin rewrite, all images related code were removed in favor of CSS classes only (that already existed and was always favored).
+
+- removed `deleteIconImage`, just use `deleteIconCssClass` instead.
+- removed `groupIconImage`, just use `groupIconCssClass` instead.
+- removed `buttonImage`, just use `buttonCssClass` instead.
+- removed `iconImage`, just use `iconCssClass` instead
+- removed `image`, just use `cssClass` instead
+
+##### What if you still want images?
+If you really want to use image, you can still work around that the new limitation by adding a CSS class similar to this:
+`background-image: url(images/my-image.gif);`
+
+## CSS/SASS Styling Changes
+#### All SASS variables were renamed to add the `$slick-...` prefix
+- the prefix is to avoid conflicts with other frameworks (CSS variables were already including this prefix, so no changes there)
+- there is only 1 small exception with `$primary-color` (to avoid too many styling changes) but even then there's also a new variable `$slick-primary-color` 
+
+#### Simplify CSS
+To simply and merge all menu styling together, all the following CSS class names got changed with what is shown below
+- rename `title` to `slick-menu-title` (to avoid other framework conflicts)
+- rename `slick-cell-menu-command-list` to `slick-menu-command-list`
+- rename `slick-cell-menu-option-list` to `slick-menu-option-list`
+- rename `slick-cell-menu-item` to `slick-menu-item`
+- rename `slick-cell-menu-content` to `slick-menu-content`
+- rename `slick-context-menu-command-list` to `slick-menu-command-list`
+- rename `slick-context-menu-option-list` to `slick-menu-option-list`
+- rename `slick-context-menu-item` to `slick-menu-item`
+- rename `slick-context-menu-content` to `slick-menu-content`
+- rename `slick-header-menu-item` to `slick-menu-item`
+- rename `slick-header-menu-content` to `slick-menu-content`
+- rename `slick-grid-menu-item` to `slick-menu-item`
+- rename `slick-grid-menu-content` to `slick-menu-content`
+- rename `slick-grid-menu-command-list` to `slick-menu-command-list`
+- rename `slick-grid-menu-option-list` to `slick-menu-option-list`
+- rename `slick-grid-menu-list` to `slick-column-picker-list`
+- rename `slick-columnpicker` to `slick-column-picker`
+- rename `slick-columnpicker-list` to `slick-column-picker-list`
+
+#### NOTE: for simplification, it also means all SASS/CSS variables got merged as well (e.g.: `$slick-cell-menu-item-disabled-color` got merged to common `$slick-menu-item-disabled-color`), another change is for all the Grid Menu column picker variables also got merged and we kept the (e.g.: `$slick-grid-menu-checkbox-icon-checked` is now `$slick-column-picker-checkbox-icon-checked` for both extensions)
