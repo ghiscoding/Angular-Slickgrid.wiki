@@ -1,4 +1,4 @@
-**NOTE:** if you come from an earlier 2.x version, you first have to follow the [Migration Guide to 3.x](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x)
+**NOTE:** if you come from an earlier 2.x version, you first have to follow the [Migration Guide to 3.x](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x), if that is too much work, you can always go easy and simply clone the [Angular-Slickgrid-Demos](https://github.com/ghiscoding/angular-slickgrid-demos)
 
 ## Major Changes List
 - [controls/plugins (extensions)](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-4.x#slickgrid-controlsplugins-extensions)... read below for more info
@@ -58,7 +58,7 @@ If you really want to use image, you can still work around that the new limitati
 - there is only 1 small exception with `$primary-color` (to avoid too many styling changes) but even then there's also a new variable `$slick-primary-color` 
 
 #### Simplify CSS
-To simplify and merge all menu styling together (now doable because the lib now has all controls/plugins in his source code), all the following CSS class names got changed with what is shown below
+To simplify and merge all menu styling together (now doable since all controls/plugins now exists in the lib source code), all the following CSS class names got changed with what is shown below
 - rename `title` to `slick-menu-title` (to avoid other framework conflicts)
 - rename `slick-cell-menu-command-list` to `slick-menu-command-list`
 - rename `slick-cell-menu-option-list` to `slick-menu-option-list`
