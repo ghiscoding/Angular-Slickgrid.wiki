@@ -1,4 +1,4 @@
-**NOTE:** if you come from an earlier 2.x version, you first have to follow the [Migration Guide to 3.x](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x), if that is too much work, you can always go easy and simply clone the [Angular-Slickgrid-Demos](https://github.com/ghiscoding/angular-slickgrid-demos)
+**NOTE:** if you come from an earlier 2.x version, you first have to follow the [Migration Guide to 3.x](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x), if that is too much work, you can always go the easy route to simply clone the [Angular-Slickgrid-Demos](https://github.com/ghiscoding/angular-slickgrid-demos)
 
 ## Major Changes List
 - [controls/plugins (extensions)](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Migration-to-4.x#slickgrid-controlsplugins-extensions)... read below for more info
