@@ -1,4 +1,4 @@
-##### updated doc to `3.x` version
+##### updated doc to `4.x` version
 
 #### index
 - [Usage](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#usage)
