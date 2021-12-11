@@ -98,7 +98,7 @@ Row Detail is an addon (commonly known as a plugin and are opt-in addon), becaus
 ```ts
 changeDetailViewRowCount() {
   if (this.angularGrid && this.angularGrid.extensionService) {
-    const rowDetailInstance = this.angularGrid.extensionService.getSlickgridAddonInstance(ExtensionName.rowDetailView);
+    const rowDetailInstance = this.angularGrid.extensionService.getExtensionInstanceByName(ExtensionName.rowDetailView);
     const options = rowDetailInstance.getOptions();
     options.panelRows = this.detailViewRowCount; // change number of rows dynamically
     rowDetailInstance.setOptions(options);
@@ -114,7 +114,7 @@ Same as previous paragraph, after we get the SlickGrid addon instance, we can ca
 ```ts
 closeAllRowDetail() {
   if (this.angularGrid && this.angularGrid.extensionService) {
-    const rowDetailInstance = this.angularGrid.extensionService.getSlickgridAddonInstance(ExtensionName.rowDetailView);
+    const rowDetailInstance = this.angularGrid.extensionService.getExtensionInstanceByName(ExtensionName.rowDetailView);
     rowDetailInstance.collapseAll();
   }
 }
@@ -124,7 +124,7 @@ This requires a bit more work, you can call the method `collapseDetailView(item)
 ```ts
 closeRowDetail(gridRowIndex: number) {
   if (this.angularGrid && this.angularGrid.extensionService) {
-    const rowDetailInstance = this.angularGrid.extensionService.getSlickgridAddonInstance(ExtensionName.rowDetailView);
+    const rowDetailInstance = this.angularGrid.extensionService.getExtensionInstanceByName(ExtensionName.rowDetailView);
     const item = this.angularGrid.gridService.getDataItemByRowIndex(gridRowIndex);
     rowDetailInstance.collapseDetailView(item);
   }
