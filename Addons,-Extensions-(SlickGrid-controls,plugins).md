@@ -18,7 +18,7 @@ Sometime you maybe want to use some function of the addon, for example if we use
 We can get the addon instance in 3 different ways, you choose whichever is easier for you (we'll demo with the Row Detail addon). The Option 1 or Option 3 are probably the best way of getting the instance.
 
 1. use `onExtensionRegistered` from the `rowDetailView` grid options
-2. use the `(onAngularGridCreated)` and then use `getSlickgridAddonInstance()`
+2. use the `(onAngularGridCreated)` and then use `getExtensionInstanceByName()`
 3. use the `(onAngularGridCreated)` and reference the addon instance via the `extensions.[addonName].instance`
 
 #### Option 1. `onExtensionRegistered`
@@ -46,7 +46,7 @@ export class MyComponent {
 }
 ```
 
-#### Option 2. `(onAngularGridCreated)` with `getSlickgridAddonInstance()`
+#### Option 2. `(onAngularGridCreated)` with `getExtensionInstanceByName()`
 ##### View
 ```html
 <angular-slickgrid gridId="grid2"
@@ -65,7 +65,7 @@ export class MyComponent {
 
   angularGridReady(angularGrid: AngularGridInstance) {
     this.angularGrid = angularGrid;
-    this.rowDetailInstance = angularGrid.extensionService.getSlickgridAddonInstance(ExtensionName.rowDetailView);
+    this.rowDetailInstance = angularGrid.extensionService.getExtensionInstanceByName(ExtensionName.rowDetailView);
   }
 
   initGrid() {
