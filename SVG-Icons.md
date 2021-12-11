@@ -1,3 +1,4 @@
+##### updated to version 4.x
 #### index
 - [Using built-in Themes](/ghiscoding/Angular-Slickgrid/wiki/SVG-Icons#using-built-in-themes)
 - [Bare and Lite versions](/ghiscoding/Angular-Slickgrid/wiki/SVG-Icons#bare-and-lite-versions)
