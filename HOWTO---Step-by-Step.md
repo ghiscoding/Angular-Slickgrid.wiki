@@ -14,10 +14,10 @@ If you are facing any issue with `ngx-translate` library while building your Ang
 
 | Angular Version | @ngx-translate/core |
 |-----------------|---------------------|
-|        10       |        13.x+        |
-|        9        |        12.x+        |
-|        8        |        12.x+        |
-|        7        |        11.x+        |
+|  13+ (Ivy only) |        14.x+        |
+|  10-13          |        13.x+        |
+|  8-9            |        12.x+        |
+|  7              |        11.x+        |
 
 ### 2. Modify the `angular.json` and `tsconfig.app.json` files 
 #### previous Angular versions were using `.angular-cli.json`
