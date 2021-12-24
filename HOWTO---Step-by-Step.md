@@ -12,12 +12,12 @@ npm install --save angular-slickgrid jquery bootstrap font-awesome
 
 If you are facing any issue with `ngx-translate` library while building your Angular Project. You need to make sure `@ngx-translate/core` is part of your dependencies, even if you just use 1 Locale, because it is a `peerDependency` of Angular-Slickgrid (we use `@Optional() TranslateService` in the lib and for that to work, we still need it to be installed, but don't worry it should be removed by tree shaking process after a running a build). See their version compatibility table below
 
-| Angular Version | @ngx-translate/core |
-|-----------------|---------------------|
-|  13+ (Ivy only) |        14.x+        |
-|  10-13          |        13.x+        |
-|  8-9            |        12.x+        |
-|  7              |        11.x+        |
+| Angular Version     | @ngx-translate/core |
+|---------------------|---------------------|
+|  13+ (**Ivy only**) |        14.x         |
+|  10-13              |        13.x         |
+|  8-9                |        12.x         |
+|  7                  |        11.x         |
 
 ### 2. Modify the `angular.json` and `tsconfig.app.json` files 
 #### previous Angular versions were using `.angular-cli.json`
