@@ -1,3 +1,5 @@
+**ONLY SUPPORTED WITH VERSION `2.x` or lower**
+
 To support our favorite browser Internet Explorer 11 (*sic), you have to add a few Polyfills to make it happy and working. See below for the full steps that you need to do in order to support IE11
 
 #### Installation Steps
