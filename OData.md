@@ -1,20 +1,20 @@
 ##### index
-- [TypeScript signature](/ghiscoding/slickgrid-universal/wiki/OData#typescript-signature)
-- [Usage](/ghiscoding/slickgrid-universal/wiki/OData#grid-definition--call-of-backendserviceapi)
-- [Passing Extra Arguments](/ghiscoding/slickgrid-universal/wiki/OData#passing-extra-arguments-to-the-query)
-- [OData options](/ghiscoding/slickgrid-universal/wiki/OData#odata-options)
+- [TypeScript signature](/ghiscoding/Angular-Slickgrid/wiki/OData#typescript-signature)
+- [Usage](/ghiscoding/Angular-Slickgrid/wiki/OData#grid-definition--call-of-backendserviceapi)
+- [Passing Extra Arguments](/ghiscoding/Angular-Slickgrid/wiki/OData#passing-extra-arguments-to-the-query)
+- [OData options](/ghiscoding/Angular-Slickgrid/wiki/OData#odata-options)
 
 ### Description
 OData Backend Service (for Pagination purposes) to get data from a backend server with the help of OData.
 
 ### Note
-Use it when you need to support **Pagination** (that is when your dataset is rather large, more than 5k rows) with a OData endpoint. If your dataset is small (less than 5k rows), then go with a [regular grid](https://ghiscoding.github.io/slickgrid-universal/#/example01) with the "dataset.bind" property. SlickGrid can easily handle million of rows using a DataView object, but personally when the dataset is known to be large, I usually use a backend service (OData or GraphQL) and when it's small I go with a [regular grid](https://ghiscoding.github.io/slickgrid-universal/#/example01).
+Use it when you need to support **Pagination** (that is when your dataset is rather large, more than 5k rows) with a OData endpoint. If your dataset is small (less than 5k rows), then go with a [regular grid](https://ghiscoding.github.io/Angular-Slickgrid/#/basic) with the `[dataset]` binding property. SlickGrid can easily handle million of rows using a DataView object, but personally when the dataset is known to be large, I usually use a backend service (OData or GraphQL) and when it's small I go with a [regular grid](https://ghiscoding.github.io/Angular-Slickgrid/#/basic).
 
 ## Implementation
-To connect a backend service into `Slickgrid-Universal`, you simply need to modify your `gridOptions` and add a declaration of `backendServiceApi` and pass it the `service`. See below for the signature and an example further down below.
+To connect a backend service into `Angular-Slickgrid`, you simply need to modify your `gridOptions` and add a declaration of `backendServiceApi` and pass it the `service`. See below for the signature and an example further down below.
 
 ### Demo
-[Demo Page](https://ghiscoding.github.io/slickgrid-universal/#/example09) / [Demo ViewModel](/ghiscoding/slickgrid-universal/blob/master/examples/webpack-demo-vanilla-bundle/src/examples/example09.ts)
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/odata) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-odata.component.ts)
 
 ### IMPORTANT NOTE
 All the code below assumes that your Backend Server (probably in C#) will return the data into an `items` property. You could return the array directly **but it is strongly discouraged to do that** because that will conflict with the `metrics` that you will see in the code below. The best approach is to return your data into a property, like `items` or any property name you wish to use, on your backend server side. Your result should have this kind of structure
@@ -34,13 +34,13 @@ backendServiceApi: {
   options: OdataOption | GraphqlServiceOption;
 
   // On init (or on page load), what action to perform?
-  onInit?: (query: string) => Promise<any>;
+  onInit?: (query: string) => Promise<any> | Observable<any>;
 
   // Before executing the query, what action to perform? For example, start a spinner
   preProcess?: () => void;
 
-  // On Processing, we get the query back from the service, and we need to provide a Promise. For example: this.http.get(myGraphqlUrl)
-  process: (query: string) => Promise<any>;
+  // On Processing, we get the query back from the service, and we need to provide a Promise/Observable. For example: this.http.get(myGraphqlUrl)
+  process: (query: string) => Promise<any>| Observable<any>;
 
   // After executing the query, what action to perform? For example, stop the spinner
   postProcess: (response: any) => void;
@@ -62,18 +62,20 @@ As you can see, you mainly need to define which service to use (GridODataService
 
 ##### Code
 ```ts
+import { Component, Injectable, OnInit } from '@angular/core';
+import { Column, GridOption } from 'angular-slickgrid';
 import { GridOdataService, OdataServiceApi, OdataOption } from '@slickgrid-universal/odata';
 
-export class Example {
+@Injectable()
+export class MyComponent implements OnInit {
   columnDefinitions: Column[];
   gridOptions: GridOption;
   dataset = [];
 
-  constructor(http) {
-    this.http = http;
+  constructor(private http: HttpClient) {}
 
-    // define the grid options & columns and then create the grid itself
-    this.defineGrid();
+  ngOnInit() {
+    this.definedGrid();
   }
 
   defineGrid() {
@@ -127,8 +129,8 @@ export class Example {
     }
 
     // once pagination totalItems is filled, we can update the dataset
-    this.sgb.paginationOptions.totalItems = data[countPropName];
-    this.sgb.dataset = data.items as Customer[];
+    this.paginationOptions = { ...this.gridOptions.pagination, totalItems: totalItemCount } as Pagination;
+    this.dataset = data.items as Customer[];
   }
 ```
 
@@ -222,4 +224,4 @@ For example if the backend responds with `{ value: [{ id: 1, nav1: { field1: 'x'
 
 ## UI Sample of the OData demo
 
-![Slickgrid Server Side](https://github.com/ghiscoding/aurelia-slickgrid/blob/master/screenshots/pagination.png)
+![Slickgrid Server Side](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/screenshots/pagination.png)
