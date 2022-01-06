@@ -1,3 +1,5 @@
+##### updated for version `4.x.x`
+
 ##### index
 - [TypeScript signature](/ghiscoding/Angular-Slickgrid/wiki/OData#typescript-signature)
 - [Usage](/ghiscoding/Angular-Slickgrid/wiki/OData#grid-definition--call-of-backendserviceapi)
@@ -110,11 +112,7 @@ export class MyComponent implements OnInit {
 
   // Web API call
   getCustomerApiCall(odataQuery) {
-    // regular Http Client call
-    return this.http.createRequest(`/api/customers?${odataQuery}`).asGet().send().then(response => response.content);
- 
-    // or with Fetch Client
-    // return this.http.fetch(`/api/customers?${odataQuery}`).then(response => response.json());
+    return this.http.get(`/api/getCustomers?${odataQuery}`);
   }
 
   getCustomerCallback(response) {
@@ -138,7 +136,7 @@ export class MyComponent implements OnInit {
 You might need to pass extra arguments to your OData query, for example passing a `userId`, you can do that simply by modifying the query you sent to your `process` callback method. For example
 ```ts
   // Web API call
-  getCustomerApiCall(odataQuery) { with Fetch Client
+  getCustomerApiCall(odataQuery) { 
     const finalQuery = `${odataQuery}$filter=(userId eq 12345)`;
     return this.http.get(`/api/getCustomers?${finalQuery}`);
   }
