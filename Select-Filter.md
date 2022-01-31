@@ -14,6 +14,7 @@
    - [Collection filterBy/sortBy](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-filterbysortby)
    - [Collection Label Prefix/Suffix](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-label-prefixsuffix)
    - [Collection Label Render HTML](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-label-render-html)
+   - [Collection Change Watch](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-watch)
 - [`multiple-select.js` Options](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#multiple-selectjs-options)
   - [Filter Options (`MultipleSelectOption` interface)](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#filter-options-multipleselectoption-interface)
    - [Display shorter selected label text](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#display-shorter-selected-label-text)
