@@ -20,6 +20,7 @@
     * [Cell Menu (Action Menu)](/ghiscoding/Angular-Slickgrid/wiki/Cell-Menu)
     * [Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors)
       * [AutoComplete](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Editor)
+      * [Date](/ghiscoding/Angular-Slickgrid/wiki/Date-Editor-(flatpickr))
       * [LongText (textarea)](/ghiscoding/Angular-Slickgrid/wiki/LongText-Editor-(textarea))
       * [Select Dropdown Editor (single/multiple)](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple))
     * Filters
