@@ -202,7 +202,7 @@ error TS2339: Property 'detail' does not exist on type 'Event'.
 ```
 There are 3 possible solutions to fix this issue
 1. disabled `strictTemplates`
-2. use `Event` then cast it as `CustomEvent`
+2. define argument type as `Event` to avoid error then later cast it as a `CustomEvent`
 ```ts
 angularGridReady(event: Event) {
     this.angularGrid = (event as CustomEvent).detail as AngularGridInstance;
