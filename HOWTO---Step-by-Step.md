@@ -39,7 +39,7 @@ Then modify your `angular.json` file with the following Styles and Scripts:
 ],
 "scripts": [
     "node_modules/jquery/dist/jquery.js",
-    "node_modules/jquery-ui-dist/jquery-ui.min.js",
+    "node_modules/jquery-ui/dist/jquery-ui.js",
     "node_modules/slickgrid/lib/jquery.event.drag-2.3.0.js",
     "node_modules/bootstrap/dist/js/bootstrap.js",
     "node_modules/multiple-select-modified/src/multiple-select.js"
@@ -215,7 +215,7 @@ module.exports = {
       ignorableDeepImportMatchers: [
         /slickgrid\//,
         /flatpickr/,
-        /jquery-ui-dist\//,
+        /jquery-ui\//,
       ]
     },
   }
