@@ -26,6 +26,31 @@ Since we replaced the jQueryUI Autocomplete to Kraaden Autocomplete (see below) 
 
 ## Changes
 
+### `angular.json` config
+Since we removed jQueryUI, you need to remove it from your `angular.json` and anywhere else that it might reference it
+```diff
+# angular.json
+{ 
+   // ...
+    "allowedCommonJsDependencies": [
+      "assign-deep",
+      "dompurify",
+      "excel-builder-webpacker",
+      "flatpickr",
+      "jquery",
+-     "jquery-ui",
+      "stream"
+    ],
+ 
+  // ...
+     "scripts": [
+         "node_modules/jquery/dist/jquery.min.js",
+-        "node_modules/jquery-ui/dist/jquery-ui.min.js",
+-        "node_modules/slickgrid/lib/jquery.event.drag-2.3.0.js",
+          "node_modules/bootstrap/dist/js/bootstrap.min.js",
+          "node_modules/multiple-select-modified/src/multiple-select.js"
+      ],
+
 ### Text Export Service
 
 Here's an example of the code change that you need to do
