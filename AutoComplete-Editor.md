@@ -1,14 +1,14 @@
 #### Index
-- [Using fixed `collection` or `collectionAsync`](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Editor#using-collection-or-collectionasync)
-- [Filter Options (`AutocompleteOption` interface)](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Editor#filter-options-autocompleteoption-interface)
-- [Using Remote API](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Editor#using-external-remote-api)
-  - [Basic Usage](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Editor#remote-api-basic)
-  - [Basic Usage with Object Result (**preferred way**)](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Editor#remote-api-basic-with-object-result)
-  - [with `renderItem` + custom Layout (`twoRows` or `fourCorners`)](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Editor#remote-api-with-renderitem--custom-layout-tworows-or-fourcorners)
-  - [with jQueryUI `_renderItem` callback + custom Layout (`twoRows` or `fourCorners`)](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Editor#remote-api-with-jquery-ui-_renderitem-callback--custom-layout-tworows-or-fourcorners)
+- [Using fixed `collection` or `collectionAsync`](#using-collection-or-collectionasync)
+- [Filter Options (`AutocompleteOption` interface)](#filter-options-autocompleteoption-interface)
+- [Using Remote API](#using-external-remote-api)
+  - [Basic Usage](#remote-api-basic)
+  - [Basic Usage with Object Result (**preferred way**)](#remote-api-basic-with-object-result)
+  - [with `renderItem` + custom Layout (`twoRows` or `fourCorners`)](#remote-api-with-renderitem--custom-layout-tworows-or-fourcorners)
+  - [with jQueryUI `_renderItem` callback + custom Layout (`twoRows` or `fourCorners`)](#remote-api-with-jquery-ui-_renderitem-callback--custom-layout-tworows-or-fourcorners)
   - [Custom Styling - SASS variables](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/_variables.scss#L138)
-- [Force User Input](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Editor#autocomplete---force-user-input)
-- [Animated Gif Demo](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Editor#animated-gif-demo)
+- [Force User Input](#autocomplete---force-user-input)
+- [Animated Gif Demo](#animated-gif-demo)
 
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/editor) | [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-editor.component.ts)
