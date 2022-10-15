@@ -19,7 +19,8 @@
 * Column Functionalities
     * [Cell Menu (Action Menu)](/ghiscoding/Angular-Slickgrid/wiki/Cell-Menu)
     * [Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors)
-      * [AutoComplete](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Editor)
+      * [AutoComplete (jQueryUI - deprecated)](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Editor)
+      * [Autocomplete-Editor-(Kraaden-lib)](/ghiscoding/Angular-Slickgrid/wiki/Autocomplete-Editor-(Kraaden-lib))
       * [Date](/ghiscoding/Angular-Slickgrid/wiki/Date-Editor-(flatpickr))
       * [LongText (textarea)](/ghiscoding/Angular-Slickgrid/wiki/LongText-Editor-(textarea))
       * [Select Dropdown Editor (single/multiple)](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple))
