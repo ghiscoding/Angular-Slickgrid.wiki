@@ -34,6 +34,7 @@ Since we removed jQueryUI, you need to remove it from your `angular.json` and an
    // ...
     "allowedCommonJsDependencies": [
       "assign-deep",
++     "autocompleter",
       "dompurify",
       "excel-builder-webpacker",
       "flatpickr",
