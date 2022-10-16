@@ -1,4 +1,4 @@
-##### _requires Angular-Slickgrid >=5.0.0_
+###### _requires Angular-Slickgrid >=5.0.0_
 
 #### Index
 - [Using fixed `collection` or `collectionAsync`](#using-collection-or-collectionasync)
