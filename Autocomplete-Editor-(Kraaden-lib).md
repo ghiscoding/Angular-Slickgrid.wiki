@@ -1,3 +1,5 @@
+#### _requires Angular-Slickgrid >=5.0.0_
+
 #### Index
 - [Using fixed `collection` or `collectionAsync`](#using-collection-or-collectionasync)
 - [Filter Options (`AutocompleterOption` interface)](#filter-options-autocompleteroption-interface)
