@@ -11,7 +11,8 @@
 ---
 
 ### Removed Code
-Since we removed jQueryUI and we were using jQueryUI Slider for the `Filters.SliderRange`, we had to remove the Slider Range since we don't have a replacement at the moment, though it might come in the future.
+1. Since we removed jQueryUI and we were using jQueryUI Slider for the `Filters.SliderRange`, we had to remove the Slider Range and we don't currently have a replacement at the moment, though it might come in the future. The alternative would be to use a regular text filter and `..` for example: `5..15` (between 5 and 15).
+2. `BsDropdownService` was also removed, the alternative is simply to use the built-in [Cell Menu](/ghiscoding/Angular-Slickgrid/wiki/Cell-Menu)
 
 ### @deprecated Code
 ##### Text Export Service
