@@ -5,6 +5,7 @@
     * [Migration Guide to 3.x](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x)
     * [Migration Guide to 4.x](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-4.x)
     * [Migration Guide to 5.x](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-5.x)
+    * [Versions Compatibility Table](/Angular-Slickgrid/wiki/Versions-Compatibility-Table)
 * Installation
     * [HOWTO - Step by Step](/ghiscoding/angular-slickgrid/wiki/HOWTO---Step-by-Step)
     * [NPM Package](/ghiscoding/angular-slickgrid/wiki/Download-and-Install-it)
