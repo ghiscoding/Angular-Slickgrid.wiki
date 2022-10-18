@@ -62,7 +62,8 @@ Since we removed jQueryUI, you need to remove it from your `angular.json` and an
 -        "node_modules/jquery-ui/dist/jquery-ui.min.js",
 -        "node_modules/slickgrid/lib/jquery.event.drag-2.3.0.js",
          "node_modules/bootstrap/dist/js/bootstrap.min.js",
-         "node_modules/multiple-select-modified/src/multiple-select.js"
+         "node_modules/multiple-select-modified/src/multiple-select.js",
++        "node_modules/sortable/Sortable.min.js"
      ],
 
 ### Text Export Service
