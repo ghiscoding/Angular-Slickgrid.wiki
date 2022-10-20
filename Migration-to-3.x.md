@@ -1,7 +1,7 @@
 Before you start, make sure that you don't have any console log warnings (most of the deprecated code from `2.x` were already displaying some console warnings to advise you of what's being removed). So it will be easier to fix the console warnings first, then move on to the list of changes below.
 
 **NOTE:** Last Angular-Slickgrid 3.x version is [v3.3.2](https://github.com/ghiscoding/Angular-Slickgrid/releases/tag/v3.3.2) and is compatible **only** with Slickgrid-Universal [v0.19.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v0.19.2) 
-- Slickgrid-Universal 1.x versions only works with Angular-Slickgrid 4.x {[Migration Guide 4.x](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-4.x))
+- Slickgrid-Universal 1.x versions only works with Angular-Slickgrid 4.x ([Migration Guide 4.x](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-4.x))
 
 ## Biggest Breaking Changes
 1. Export to File & Export to Excel are now decoupled and opt-in (see [Export Services](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-3.x#export-services) below)
