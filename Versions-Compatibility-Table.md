@@ -1,3 +1,11 @@
+##### index
+- [Angular-Slickgrid & Slickgrid-Universal compatibility](#angular-slickgrid-and-slickgrid-universal)
+- [ngx-translate compatibility](#ngx-translate-compatibility)
+- [Build Warnings (Angular 8+)](#build-warnings-angular-8)
+- [Angular >=12 with WebPack 5 polyfill error](#angular-12-with-webpack-5---how-to-fix-polyfill-error)
+
+---
+
 ### Angular-Slickgrid and [Slickgrid-Universal](https://github.com/ghiscoding/slickgrid-universal)
 
 Whenever you want to update your Angular-Slickgrid, you should also **always** update any Slickgrid-Universal package you might have at the same time as your Angular-Slickgrid and you should be fine. If you have problem, below is a list of compatible versions. 
