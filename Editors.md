@@ -7,6 +7,7 @@
   - [Select (single/multi) Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors#select-editors)
   - [Custom Editor](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-inline-editor)
   - [Custom Editor with Angular Components](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-editor-with-angular-components)
+- [How to prevent Editor from going to the next bottom cell](#how-to-prevent-editor-from-going-to-the-next-bottom-cell)
 - [onClick Editor (icon click)](/ghiscoding/Angular-Slickgrid/wiki/Editors#onclick-editor-icon-click)
 - [Event through Slick Grid object](/ghiscoding/Angular-Slickgrid/wiki/Editors#event-through-slick-grid-object)
 - [AutoComplete Editor](/ghiscoding/Angular-Slickgrid/wiki/Editors#autocomplete-editor)
@@ -372,6 +373,15 @@ The steps to use an Angular Component as a Custom Editor are the following:
 1. Create a Custom Editor that will handle the creation or compilation of the Angular Component into a SlickGrid Editors. For that you can take a look at this [Custom Editor](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/custom-angularComponentEditor.ts)
 2. Define your Angular Component, for example take a look at this simple [ng-select Editor](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/editor-ng-select.component.ts)
 3. Use the Custom Editor inside your Column Definitions, for that you can see previous paragraph [here](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Editors#use-it-in-your-column-definition)
+
+## How to prevent Editor from going to the next bottom cell?
+The default behavior or SlickGrid is to go to the next cell at the bottom of the current cell that you are editing. You can change and remove this behavior by enabling `autoCommitEdit` which will save current editor and remain in the same cell
+
+```ts
+this.gridOptions = {
+  autoCommitEdit: true,
+}
+```
 
 ### OnClick Editor (icon click)
 Instead of an inline editor, you might want to simply click on an edit icon that could call a modal window, or a redirect URL, or whatever you wish to do. For that you can use the inline `onCellClick` event and define a callback function for the action (you could also create your [Custom Formatter](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Formatters)). 
