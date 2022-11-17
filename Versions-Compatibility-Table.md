@@ -11,7 +11,7 @@
 Whenever you want to update your Angular-Slickgrid, you should also **always** update any Slickgrid-Universal package you might have at the same time as your Angular-Slickgrid and you should be fine. If you have problem, below is a list of compatible versions. 
 
 #### Why do Angular-Slickgrid and Slickgrid-Universal versions go hand in hand?
-I believe the biggest reason is because Angular-Slickgrid extends (`GridOption`) interface from Slickgrid-Universal and TypeScript seems to be detecting invalid types and throwing a bunch of errors when they're not updated the same day, I never figured out why.
+It's not on purpose and I believe the biggest reason is because Angular-Slickgrid extends (`GridOption`) interface from Slickgrid-Universal and TypeScript seems to be detecting invalid types and throwing a bunch of errors when they're not updated on the same day, I never figured out why.
 
 | Angular-Slickgrid | Slickgrid-Universal | Angular requirement |
 |-----------------|---------------------| ----------------------|
