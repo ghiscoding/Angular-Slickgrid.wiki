@@ -13,15 +13,15 @@ Whenever you want to update your Angular-Slickgrid, you should also **always** u
 #### Why do Angular-Slickgrid and Slickgrid-Universal versions go hand in hand?
 I believe the biggest reason is because Angular-Slickgrid extends (`GridOption`) interface from Slickgrid-Universal and TypeScript seems to be detecting invalid types and throwing a bunch of errors when they're not updated the same day, I never figured out why.
 
-| Angular-Slickgrid | Slickgrid-Universal |
-|-----------------|---------------------|
-|  5.1.0          | [2.1.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.1.0) |
-|  5.0.2          | [2.0.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.0.0) |
-|  4.3.1          | [1.4.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.4.0) |
-|  4.2.7          | [1.3.7](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.3.7) |
-|  4.1.4          | [1.2.6](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.2.6) |
-|  4.0.0          | [1.1.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.1.1) |
-|  3.3.2          | [0.19.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v0.19.2) |
+| Angular-Slickgrid | Slickgrid-Universal | Angular requirement |
+|-----------------|---------------------| ----------------------|
+|  5.1.0          | [2.1.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.1.0) | 14+ |
+|  5.0.2          | [2.0.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.0.0) | 14+ |
+|  4.3.1          | [1.4.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.4.0) | 13+ | 
+|  4.2.7          | [1.3.7](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.3.7) | 13+ |
+|  4.1.4          | [1.2.6](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.2.6) | 13+ |
+|  4.0.0          | [1.1.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.1.1) | 13+ |
+|  3.3.2          | [0.19.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v0.19.2) | 7-11 |
 
 ### ngx-translate Compatibility
 
@@ -29,10 +29,10 @@ If you are facing any issues with `ngx-translate` library while building your An
 
 | Angular Version | @ngx-translate/core |
 |-----------------|---------------------|
-|  13+ (Ivy only) |        14.x+        |
-|  10-13          |        13.x+        |
-|  8-9            |        12.x+        |
-|  7              |        11.x+        |
+|  13+ (Ivy only) |        14+        |
+|  10-13          |        13+        |
+|  8-9            |        12+        |
+|  7              |        11+        |
 
 ---
 
