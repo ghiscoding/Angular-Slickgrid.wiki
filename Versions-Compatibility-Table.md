@@ -15,6 +15,7 @@ I believe the biggest reason is because Angular-Slickgrid extends (`GridOption`)
 
 | Angular-Slickgrid | Slickgrid-Universal |
 |-----------------|---------------------|
+|  5.1.0          | [2.1.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.1.0) |
 |  5.0.2          | [2.0.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.0.0) |
 |  4.3.1          | [1.4.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.4.0) |
 |  4.2.7          | [1.3.7](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.3.7) |
