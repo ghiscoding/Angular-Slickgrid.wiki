@@ -15,7 +15,7 @@ This new release is rather small for the developer, but a lot have changed inter
 **NOTE:** if you come from a version earlier than 4.x, it is very important that you follow the migrations in order
 
 ### Removed Code
-1. Since we dropped jQueryUI, and we were using jQueryUI Slider for the `Filters.SliderRange`, we had to remove the Slider Range and we don't currently have a replacement at the moment, though it might come in the future. The alternative would be to use a regular text filter and `..` for example: `5..15` (between 5 and 15).
+1. ~Since we dropped jQueryUI, and we were using jQueryUI Slider for the `Filters.SliderRange`, we had to remove the Slider Range and we don't currently have a replacement at the moment, though it might come in the future.~ Slider Range is back in version **[v5.1.0](https://github.com/ghiscoding/Angular-Slickgrid/releases/tag/v5.1.0)** release (see [Example 25](https://ghiscoding.github.io/Angular-Slickgrid/#/range)).
 2. `BsDropdownService` was also removed, the alternative is simply to use the built-in [Cell Menu](/ghiscoding/Angular-Slickgrid/wiki/Cell-Menu)
 
 ### @deprecated Code
