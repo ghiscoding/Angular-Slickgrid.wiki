@@ -21,7 +21,7 @@ It's not on purpose and I believe the biggest reason is because Angular-Slickgri
 |  4.2.7          | [1.3.7](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.3.7) | 13+ |
 |  4.1.4          | [1.2.6](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.2.6) | 13+ |
 |  4.0.0          | [1.1.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.1.1) | 13+ |
-|  3.3.2          | [0.19.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v0.19.2) | 7-11 |
+|  3.3.2          | [0.19.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v0.19.2) | 12+ |
 
 ### ngx-translate Compatibility
 
