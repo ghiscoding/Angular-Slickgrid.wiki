@@ -14,7 +14,7 @@ You like and use this great library `Angular-Slickgrid`? Be sure to upvote :star
 You might notice that all demos are made with mock dataset right from the examples, you might be wondering how to connect this with an `HttpClient`? Easy... just replace the mocked data, that is assigned to the `dataset` property, by your `HttpClient` call and that's it. The `dataset` property can be changed at any time, which is why you can use local data and/or connect it to a Promise or an Observable with `HttpClient`. See [Example 24](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/gridtabs) for a demo of `HttpClient` loading a JSON file. 
 
 ### NPM Package
-[Aurelia-Slickgrid on NPM](https://www.npmjs.com/package/angular-slickgrid)
+[Angular-Slickgrid on NPM](https://www.npmjs.com/package/angular-slickgrid)
 
 ### Bootstrap support
 `Angular-Slickgrid` works with `Bootstrap 4` and event the last `Bootstrap 5`

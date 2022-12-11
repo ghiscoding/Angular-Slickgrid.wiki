@@ -46,7 +46,7 @@ import { GridState } from 'angular-slickgrid';
   templateUrl: './grid-demo.component.html'
 })
 export class GridDemoComponent {
-  angularGrid: AureliaGridInstance;
+  angularGrid: AngularGridInstance;
 
   angularGridReady(angularGrid: AngularGridInstance) {
     this.angularGrid = angularGrid;
@@ -106,7 +106,7 @@ import { GridState } from 'angular-slickgrid';
   templateUrl: './grid-demo.component.html'
 })
 export class GridDemoComponent {
-  angularGrid: AureliaGridInstance;
+  angularGrid: AngularGridInstance;
 
   ngOnInit(): void {
     this.columnDefinitions = [
@@ -183,13 +183,13 @@ export class ExampleComponent implements OnInit {
 ```
 ##### Component
 ```javascript
-import { AureliaGridInstance, GridStateChange } from 'angular-slickgrid';
+import { AngularGridInstance, GridStateChange } from 'angular-slickgrid';
 
 export class ExampleComponent implements OnInit, OnDestroy {
-  angularGrid: AureliaGridInstance;
+  angularGrid: AngularGridInstance;
   gridStateSub: Subscription;
 
-  angularGridReady(angularGrid: AureliaGridInstance) {
+  angularGridReady(angularGrid: AngularGridInstance) {
     this.angularGrid = angularGrid;
     this.gridStateSub = this.angularGrid.gridStateService.onGridStateChanged.subscribe((data: GridStateChange) => console.log(data));
   }
