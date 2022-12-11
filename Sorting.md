@@ -1,14 +1,14 @@
 ##### updated doc to `3.x` version
 
 #### Index
-- [Usage](/ghiscoding/Angular-Slickgrid/wiki/Sorting#usage)
-- [Sorting Complex Objects](/ghiscoding/Angular-Slickgrid/wiki/Sorting#how-to-sort-complex-objects)
-- [Custom Sort Comparer](/ghiscoding/Angular-Slickgrid/wiki/Sorting#custom-sort-comparer)
-- [Update Sorting Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Sorting#update-sorting-dynamically)
-- [Dynamic Query Field](/ghiscoding/Angular-Slickgrid/wiki/Sorting#dynamic-query-field)
+- [Usage](#usage)
+- [Sorting Complex Objects](#how-to-sort-complex-objects)
+- [Custom Sort Comparer](#custom-sort-comparer)
+- [Update Sorting Dynamically](#update-sorting-dynamically)
+- [Dynamic Query Field](#dynamic-query-field)
 
 ### Demo
-[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
+[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
 
 ### Description
 Sorting on the client side is really easy, you simply need to enable `sortable` (if not provided, it is considered as disabled) on each columns you want to sort and it will sort as a type string. Oh but wait, sorting as string might not always be ideal, what if we want to sort by number or by date? The answer is to simply pass a `type` as shown below.

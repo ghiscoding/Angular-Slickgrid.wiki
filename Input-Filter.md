@@ -1,20 +1,20 @@
 ##### updated doc to `3.x` version
 
 #### Index
-- [Usage](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#ui-usage)
-- [Filtering with Localization](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filtering-with-localization-i18n)
-- [Filter Complex Object](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filter-complex-object)
-- [Update Filters Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#update-filters-dynamically)
-- [Query Different Field (Filter/Sort)](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#query-different-field)
-- [Dynamic Query Field](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#dynamic-query-field)
-- [Debounce/Throttle Text Search (wait for user to stop typing before filtering)](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#debouncethrottle-text-search-wait-for-user-to-stop-typing-before-filtering)
-- [Ignore Locale Accent in Text Filter/Sorting](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#ignore-locale-accent-in-text-filtersorting)
+- [Usage](#ui-usage)
+- [Filtering with Localization](#filtering-with-localization-i18n)
+- [Filter Complex Object](#filter-complex-object)
+- [Update Filters Dynamically](#update-filters-dynamically)
+- [Query Different Field (Filter/Sort)](#query-different-field)
+- [Dynamic Query Field](#dynamic-query-field)
+- [Debounce/Throttle Text Search (wait for user to stop typing before filtering)](#debouncethrottle-text-search-wait-for-user-to-stop-typing-before-filtering)
+- [Ignore Locale Accent in Text Filter/Sorting](#ignore-locale-accent-in-text-filtersorting)
 
 ### Description
 Input filter is the default filter when enabling filters.
 
 ### Demo
-[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
+[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
 
 ### UI Usage
 All column types support the following operators: (`>`, `>=`, `<`, `<=`, `<>`, `!=`, `=`, `==`, `*`), range filters can also have 1 of these options (`rangeInclusive` or `rangeExclusive`, the inclusive is default)

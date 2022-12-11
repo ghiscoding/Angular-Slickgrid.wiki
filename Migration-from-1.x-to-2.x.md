@@ -1,40 +1,40 @@
 ### Services
-- Angular-Slickgrid Services are no longer Singleton and are no longer available as Dependency Injection (DI) anymore, they are instead available in the Angular Grid Instance that can be obtained by the `onAngularGridCreated` Event Emitter (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#onangulargridcreated-instance))
-   - **this is the biggest change, so please make sure to review the [code sample below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#onangulargridcreated-instance)**
+- Angular-Slickgrid Services are no longer Singleton and are no longer available as Dependency Injection (DI) anymore, they are instead available in the Angular Grid Instance that can be obtained by the `onAngularGridCreated` Event Emitter (see [below](/slickgrid-stellar/angular-slickgrid/wiki/Migration-from-0.x-to-1.x#onangulargridcreated-instance))
+   - **this is the biggest change, so please make sure to review the [code sample below](/slickgrid-stellar/angular-slickgrid/wiki/Migration-from-0.x-to-1.x#onangulargridcreated-instance)**
 
 - Event Emitter `(onGridStateServiceChanged)` renamed to `(onGridStateChanged)`
 - `GridExtraUtil` no longer exist, it was containing only 1 function `getColumnDefinitionAndData()` that got moved into the `GridService` and renamed to `getColumnFromEventArguments`
 
 ### Slick Grid & DataView objects
 The Event Emitters `(onGridCreated)` and `(onDataviewCreated)` still exists but it is now much easier to get the Slick Grid & DataView objects directly from the `(onAngularGridCreated)` Event Emitter (it's an all in 1 emitter that includes Slick objects and Angular-Slickgrid Services)
-- see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#onangulargridcreated-instance)
+- see [below](/slickgrid-stellar/angular-slickgrid/wiki/Migration-from-0.x-to-1.x#onangulargridcreated-instance)
 
 ### Column Definitions
 - Column Definition `onCellClick` and `onCellChange` function signatures changed to be more in line with SlickGrid subscribed events and also to provide a way to stop event bubbling if user needs that
-   - both functions now have 2 arguments e.g.: `onCellChange?: (e: Event, args: OnEventArgs) => void;`, see full example [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#column-definition-events)
+   - both functions now have 2 arguments e.g.: `onCellChange?: (e: Event, args: OnEventArgs) => void;`, see full example [below](/slickgrid-stellar/angular-slickgrid/wiki/Migration-from-0.x-to-1.x#column-definition-events)
 - all the Editors options were previously passed through the generic `params` property. However this which removes the benefit of intellisense (VScode) and TypeScript Type check, so all of these options got moved into the `editor` options (see below)
 
 ### Grid Options
-- For consistencies, all **Grid Menu** and **Header Menu** `showX` flags were renamed to `hideX` to align with some of the SlickGrid `hideX` (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#grid-menu-showx-renamed-to-hidex))
-- `exportWithFormatter` is no longer available directly in the Grid Options, it is now under `exportOptions` Grid Options (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#exportwithformatter-flag))
-- `i18n` is now a Grid Options which is easier to deal with instead of using the generic `params` (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#i18n-now-directly-in-grid-options))
+- For consistencies, all **Grid Menu** and **Header Menu** `showX` flags were renamed to `hideX` to align with some of the SlickGrid `hideX` (see [below](/slickgrid-stellar/angular-slickgrid/wiki/Migration-from-0.x-to-1.x#grid-menu-showx-renamed-to-hidex))
+- `exportWithFormatter` is no longer available directly in the Grid Options, it is now under `exportOptions` Grid Options (see [below](/slickgrid-stellar/angular-slickgrid/wiki/Migration-from-0.x-to-1.x#exportwithformatter-flag))
+- `i18n` is now a Grid Options which is easier to deal with instead of using the generic `params` (see [below](/slickgrid-stellar/angular-slickgrid/wiki/Migration-from-0.x-to-1.x#i18n-now-directly-in-grid-options))
 
 ### Editors
 - all the Editors options were previously passed through the generic `params` property. However this was removing the benefit of intellisense (VScode) and TypeScript Type checking. We moved all of these options into the `editor` that is now a complex object
 - the Grid Option `editor` is now a complex object with the same structure as the `filter` Grid Option. This also mean that all the arguments that were previously passed to the generic `params` are now passed in the `editor` with `model` property
    - this also brings TypeScript types and intellisense to `collection`, `collectionFilterBy` and `collectionSortBy`
 - Custom Editor is now also supported
-- see code change [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#editor-new-structure)
+- see code change [below](/slickgrid-stellar/angular-slickgrid/wiki/Migration-from-0.x-to-1.x#editor-new-structure)
 
 ### Filters
 - Select Filter (`FilterType.select`) with `selectOptions` got renamed to `collection`
 - previously we had `searchTerms` (array) and `searchTerm` (singular), but the latter `searchTerm` was dropped in favor of using **only** `searchTerms` to remove duplicate logic code.
 - `FilterType` got removed and you can now use directly `Filters`, also to emphasis the change we renamed the `filter` property `type` to `model`
-- see example [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#filter-new-structure)
+- see example [below](/slickgrid-stellar/angular-slickgrid/wiki/Migration-from-0.x-to-1.x#filter-new-structure)
 
 ### Backend Service API
-- For `BackendServiceApi`, the `service` property now as to contain a `new` instance of the Backend Service that you want to use (`GraphqlService` or `GridOdataService`). See explanation [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#backend-service-api---service-with-new)
-- All 3 `onX` service methods were renamed to `processOnX` to remove confusion with `onX` Event Emitters with the same names. (see [below](/ghiscoding/Angular-Slickgrid/wiki/Migration-from-0.x-to-1.x#backend-service-onx-methods-renamed-to-processonx))
+- For `BackendServiceApi`, the `service` property now as to contain a `new` instance of the Backend Service that you want to use (`GraphqlService` or `GridOdataService`). See explanation [below](/slickgrid-stellar/angular-slickgrid/wiki/Migration-from-0.x-to-1.x#backend-service-api---service-with-new)
+- All 3 `onX` service methods were renamed to `processOnX` to remove confusion with `onX` Event Emitters with the same names. (see [below](/slickgrid-stellar/angular-slickgrid/wiki/Migration-from-0.x-to-1.x#backend-service-onx-methods-renamed-to-processonx))
    - this will probably **not** concern you, unless you built your own custom Backend Service API
 - `BackendService` method `initOptions` got removed and replaced by `init` which has a different argument signature
 
@@ -136,7 +136,7 @@ export class MyGrid {
 
 ### `exportWithFormatter` flag 
 
-Previously available directly in the grid options but is now accessible **only** from the `exportOptions` property. Also worth to know that the `exportOptions` contains much more options, you can see the `exportOptions` interface [here](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/exportOption.interface.ts).
+Previously available directly in the grid options but is now accessible **only** from the `exportOptions` property. Also worth to know that the `exportOptions` contains much more options, you can see the `exportOptions` interface [here](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/models/exportOption.interface.ts).
 
 ```diff
 this.gridOptions = {

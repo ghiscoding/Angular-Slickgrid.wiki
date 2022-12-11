@@ -1,17 +1,17 @@
 ##### updated doc to `4.x` version
 
 #### index
-- [Usage](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#usage)
-- [Changing Addon Options Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#changing-addon-options-dynamically)
-- [Calling Addon Methods Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#calling-addon-methods-dynamically)
-- [Row Detail - Preload Component - Loading Spinner](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#row-detail---preload-component-loading-spinner)
-- [Row Detail - View Component](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#row-detail---view-component)
-- [Access Parent Component (grid) from the Child Component (row detail)](/ghiscoding/Angular-Slickgrid/wiki/Row-Detail#access-parent-component-grid-from-the-child-component-row-detail)
+- [Usage](#usage)
+- [Changing Addon Options Dynamically](#changing-addon-options-dynamically)
+- [Calling Addon Methods Dynamically](#calling-addon-methods-dynamically)
+- [Row Detail - Preload Component - Loading Spinner](#row-detail---preload-component-loading-spinner)
+- [Row Detail - View Component](#row-detail---view-component)
+- [Access Parent Component (grid) from the Child Component (row detail)](#access-parent-component-grid-from-the-child-component-row-detail)
 - Troubleshooting
   - [Adding a Column dynamically is removing the Row Selection, why is that?](#adding-a-column-dynamically-is-removing-the-row-selection-why-is-that)
 
 ### Demo
-[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/rowdetail) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-rowdetail.component.ts)
+[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/rowdetail) / [Demo Component](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-rowdetail.component.ts)
 
 ### Description
 A Row Detail allows you to open a detail panel which can contain extra and/or more detailed information about a row. For example, we have a user list but we want to display detailed information about this user (his full address, account info, last purchasers, ...) but we don't want to display this in the user grid (for performance and real estate reasons), so a Row Detail is perfect for this.

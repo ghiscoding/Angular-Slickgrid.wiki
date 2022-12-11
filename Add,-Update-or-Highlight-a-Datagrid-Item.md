@@ -2,12 +2,12 @@
 
 #### index
 - CRUD Methods
-  - [Add Item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item#add-an-item-row)
-  - [Delete Item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item#delete-an-item-row)
-  - [Update Item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item#update-an-item-row)
-  - [Upsert Item](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item#upsert-an-item-row)
-  - [Default Option Flags](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item#crud-default-option-flags)
-- [Highlight a Row](/ghiscoding/Angular-Slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item#highlight-a-row-item)
+  - [Add Item](#add-an-item-row)
+  - [Delete Item](#delete-an-item-row)
+  - [Update Item](#update-an-item-row)
+  - [Upsert Item](#upsert-an-item-row)
+  - [Default Option Flags](#crud-default-option-flags)
+- [Highlight a Row](#highlight-a-row-item)
 
 ### Description
 When working with the grid, you might want to Add / Update or Hightlight an item row from the Datagrid.
@@ -15,7 +15,7 @@ When working with the grid, you might want to Add / Update or Hightlight an item
 **Note:** This is strictly a client side event, you still have to implement any backend change yourself.
 
 ### Demo
-[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/additem) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-additem.component.ts)
+[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/additem) / [Demo Component](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-additem.component.ts)
 
 ## CRUD Methods
 ### Add an Item (row)
@@ -228,8 +228,8 @@ const GridServiceUpdateOptionDefaults: GridServiceUpdateOption = {
 ```
 
 ## Highlight a row item
-Highlighting a row is customizable with SASS, you can change the highlighted color and/or animation by changing the [SASS variables](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/_variables.scss) `$row-highlight-background-color` and/or `$row-highlight-fade-animation`
-Take a look at all the available [SASS variables](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/_variables.scss).
+Highlighting a row is customizable with SASS, you can change the highlighted color and/or animation by changing the [SASS variables](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/_variables.scss) `$row-highlight-background-color` and/or `$row-highlight-fade-animation`
+Take a look at all the available [SASS variables](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/_variables.scss).
 
 ##### Component
 ```javascript

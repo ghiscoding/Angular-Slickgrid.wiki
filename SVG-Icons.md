@@ -1,12 +1,12 @@
 ##### updated to version 4.x
 #### index
-- [Using built-in Themes](/ghiscoding/Angular-Slickgrid/wiki/SVG-Icons#using-built-in-themes)
-- [Bare and Lite versions](/ghiscoding/Angular-Slickgrid/wiki/SVG-Icons#bare-and-lite-versions)
-- [Using SVG with SASS](/ghiscoding/Angular-Slickgrid/wiki/SVG-Icons#using-custom-svgs-with-sass)
-- [How to change SVG color?](/ghiscoding/Angular-Slickgrid/wiki/SVG-Icons#how-to-change-svg-color)
-- [List of included Material SVG Icons](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/material-svg-icons.scss)
+- [Using built-in Themes](#using-built-in-themes)
+- [Bare and Lite versions](#bare-and-lite-versions)
+- [Using SVG with SASS](#using-custom-svgs-with-sass)
+- [How to change SVG color?](#how-to-change-svg-color)
+- [List of included Material SVG Icons](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/material-svg-icons.scss)
   - We only included the most popular icons, about 100 out of the 4000 available [Material Design icons](https://materialdesignicons.com/)
-- [SVG Colors CSS Classes](/ghiscoding/Angular-Slickgrid/wiki/SVG-Icons#svg-colors---css-classes)
+- [SVG Colors CSS Classes](#svg-colors---css-classes)
 
 ### Description
 Angular-Slickgrid was built with a Font set, mainly Font-Awesome 4, and if you use SASS it was easy enough to replace Font-Awesome to any other Font based set. The question is how do we use SVG instead of a Font? Most frameworks are switching to SVGs instead of Fonts (for smaller size and also efficiency). Angular-Slickgrid now has 2/3 Styling Themes that support SVGs which are Material Design & Salesforce Themes. These 2 new Themes use a subset of [Material Design Icons](https://materialdesignicons.com/) SVGs (even a portion of the Salesforce theme). There are no Font-Awesome 5, I wouldn't mind adding a new Theme for that and if you wish to contribute then please open a new issue.
@@ -14,8 +14,8 @@ Angular-Slickgrid was built with a Font set, mainly Font-Awesome 4, and if you u
 If you use SASS, you will find out that it's super easy to use either (Font) or (SVG), you simply have to replace the SASS necessary variables, more on that later.
 
 ### Demo
-- Material Theme - [demo](https://ghiscoding.github.io/Angular-Slickgrid/#/tree-data-parent-child)
-- Salesforce Theme - [demo](https://ghiscoding.github.io/Angular-Slickgrid/#/tree-data-hierarchical)
+- Material Theme - [demo](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/tree-data-parent-child)
+- Salesforce Theme - [demo](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/tree-data-hierarchical)
 
 ### Using built-in Themes
 The Material & Salesforce Themes are now using SVGs for the icons used by the grid. Each built-in Themes have CSS and SASS files associated with each theme. To take benefit of this, just import whichever CSS/SASS file associated with the Theme you wish to use.
@@ -47,7 +47,7 @@ $slick-primary-color: green;
 If you wish to have a lighter CSS file and not include the `colors.scss` shown below, you could use the new `bare` versions which doesn't include any non-essential styling (it doesn't have any SVG/Color, Flatpickr & Multiple-Select styling, e.g. `slickgrid-theme-material.bare.css`),  there's also a `lite` version which is roughly the same as the `bare` version except that it adds the SVG/Colors to it (e.g. `slickgrid-theme-material.lite.css`) while the regular version have it all that is (SVG/Color, Flatpickr & Multiple-Select styling, e.g.`slickgrid-theme-material.css`). 
 
 ### Using Custom SVGs with SASS
-You could use Custom SVGs and create your own Theme and/or a different set of SVG Icons, each of the icons used in Angular-Slickgrid has an associated SASS variables which allow you to override any one of them. All grid of the icons are loaded with the `content` property of the `:before` pseudo (for example, see this [line](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/slick-bootstrap.scss#L323)) and the difference between Font and SVG is simple, if you want to use a Font then you use the Font unicode but if you want an SVG then you use a `url` with `svg+xml` as shown below. 
+You could use Custom SVGs and create your own Theme and/or a different set of SVG Icons, each of the icons used in Angular-Slickgrid has an associated SASS variables which allow you to override any one of them. All grid of the icons are loaded with the `content` property of the `:before` pseudo (for example, see this [line](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/slick-bootstrap.scss#L323)) and the difference between Font and SVG is simple, if you want to use a Font then you use the Font unicode but if you want an SVG then you use a `url` with `svg+xml` as shown below. 
 
 ##### with Font
 ```scss

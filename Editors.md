@@ -1,26 +1,26 @@
 ##### updated doc to `3.x` version
 
 ### Index
-- [Inline Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors#inline-editors)
-  - [Demo with Float Editor & Dollar Formatter](/ghiscoding/Angular-Slickgrid/wiki/Editors#demo-with-float-editor-and-dollar-currency-formatter)
-  - [Editor `outputType` and `saveOutputType`](/ghiscoding/Angular-Slickgrid/wiki/Editors#editor-output-type--save-output-type)
-  - [Select (single/multi) Editors](/ghiscoding/Angular-Slickgrid/wiki/Editors#select-editors)
-  - [Custom Editor](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-inline-editor)
-  - [Custom Editor with Angular Components](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-editor-with-angular-components)
+- [Inline Editors](#inline-editors)
+  - [Demo with Float Editor & Dollar Formatter](#demo-with-float-editor-and-dollar-currency-formatter)
+  - [Editor `outputType` and `saveOutputType`](#editor-output-type--save-output-type)
+  - [Select (single/multi) Editors](#select-editors)
+  - [Custom Editor](#custom-inline-editor)
+  - [Custom Editor with Angular Components](#custom-editor-with-angular-components)
 - [How to prevent Editor from going to the next bottom cell](#how-to-prevent-editor-from-going-to-the-next-bottom-cell)
-- [onClick Editor (icon click)](/ghiscoding/Angular-Slickgrid/wiki/Editors#onclick-editor-icon-click)
-- [Event through Slick Grid object](/ghiscoding/Angular-Slickgrid/wiki/Editors#event-through-slick-grid-object)
-- [AutoComplete Editor](/ghiscoding/Angular-Slickgrid/wiki/Editors#autocomplete-editor)
+- [onClick Editor (icon click)](#onclick-editor-icon-click)
+- [Event through Slick Grid object](#event-through-slick-grid-object)
+- [AutoComplete Editor](#autocomplete-editor)
 - Date Editor
-   - [Flatpickr Localization](/ghiscoding/Angular-Slickgrid/wiki/Editors#date-picker---flatpickr-localization)
-- [Select Editors (single/multiple)](/ghiscoding/Angular-Slickgrid/wiki/Select-Dropdown-Editor-(single,multiple))
-- [Validators](/ghiscoding/Angular-Slickgrid/wiki/Editors#validators)
-   - [Custom Validator](/ghiscoding/Angular-Slickgrid/wiki/Editors#custom-validator)
-- [Disabling specific cell Edit](/ghiscoding/Angular-Slickgrid/wiki/Editors#disabling-specific-cell-edit)
-- [Editors on Mobile Phone](/ghiscoding/Angular-Slickgrid/wiki/Editors#editors-on-mobile-phone)
+   - [Flatpickr Localization](#date-picker---flatpickr-localization)
+- [Select Editors (single/multiple)](/slickgrid-stellar/angular-slickgrid/wiki/Select-Dropdown-Editor-(single,multiple))
+- [Validators](#validators)
+   - [Custom Validator](#custom-validator)
+- [Disabling specific cell Edit](#disabling-specific-cell-edit)
+- [Editors on Mobile Phone](#editors-on-mobile-phone)
 
 ## Description
-`Angular-Slickgrid` ships with a few default inline editors (checkbox, dateEditor, float, integer, text, longText, slider). You can see the full list [here](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/src/app/modules/angular-slickgrid/editors). 
+`Angular-Slickgrid` ships with a few default inline editors (checkbox, dateEditor, float, integer, text, longText, slider). You can see the full list [here](https://github.com/slickgrid-stellar/angular-slickgrid/tree/master/src/app/modules/angular-slickgrid/editors). 
 
 **Note:** For the Float Editor, you can provide decimal places with your column definition, defaults to 0 decimal places (e.g. `editor: { params: { decimalPlaces: 2 }}`)
 
@@ -29,10 +29,10 @@ Editors won't work without the flag `enableCellNavigation: true` set in your Gri
 
 ### Demo
 ##### with plain javascript/jQuery
-[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/editor) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-editor.component.ts)
+[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/editor) / [Demo Component](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-editor.component.ts)
 
 ##### with Angular Component
-[Demo](https://ghiscoding.github.io/Angular-Slickgrid/#/angular-components) / [Demo Client Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-angular.component.ts)
+[Demo](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/angular-components) / [Demo Client Component](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-angular.component.ts)
 
 ### How to use Inline Editors
 Simply call the `editor` in your column definition with the `Editors` you want, as for example (`editor: { model: Editors.text }`). Here is an example with a full column definition: 
@@ -121,10 +121,10 @@ export class AppModule { }
 ```
 
 ## AutoComplete Editor
-The AutoComplete Editor has the same configuration (except for the `model: Editors.autoComplete`) as the AutoComplete Filter, so you can refer to the [AutoComplete Filter Wiki](/ghiscoding/Angular-Slickgrid/wiki/AutoComplete-Filter) for more info on how to use it.
+The AutoComplete Editor has the same configuration (except for the `model: Editors.autoComplete`) as the AutoComplete Filter, so you can refer to the [AutoComplete Filter Wiki](/slickgrid-stellar/angular-slickgrid/wiki/AutoComplete-Filter) for more info on how to use it.
 
 ## Select Editors
-The library ships with two select editors: [singleSelectEditor](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/editors/singleSelectEditor.ts) and the [multipleSelectEditor](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/editors/multipleSelectEditor.ts). Both support the [multiple-select](/ghiscoding/Angular-Slickgrid/tree/master/src/assets/lib/multiple-select) library, but fallback to the bootstrap form-control style if you decide to exclude this library from your build. These editors will work with a list of foreign key values (custom structure not supported) and can be displayed properly with the [collectionFormatter](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/formatters/collectionFormatter.ts). [example 3](https://ghiscoding.github.io/Angular-Slickgrid/#/editor) has all the details for you to get started with these editors.
+The library ships with two select editors: [singleSelectEditor](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/editors/singleSelectEditor.ts) and the [multipleSelectEditor](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/editors/multipleSelectEditor.ts). Both support the [multiple-select](/slickgrid-stellar/angular-slickgrid/tree/master/src/assets/lib/multiple-select) library, but fallback to the bootstrap form-control style if you decide to exclude this library from your build. These editors will work with a list of foreign key values (custom structure not supported) and can be displayed properly with the [collectionFormatter](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/formatters/collectionFormatter.ts). [example 3](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/editor) has all the details for you to get started with these editors.
 
 Here's an example with a `collection`, `collectionFilterBy` and `collectionSortBy`
 
@@ -150,7 +150,7 @@ this.columnDefinitions = [
 ```
 
 ### Editor Options (`MultipleSelectOption` interface)
-All the available options that can be provided as `editorOptions` to your column definitions can be found under this [multipleSelectOption interface](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/multipleSelectOption.interface.ts) and you should cast your `editorOptions` to that interface to make sure that you use only valid options of the `multiple-select.js` library. 
+All the available options that can be provided as `editorOptions` to your column definitions can be found under this [multipleSelectOption interface](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/models/multipleSelectOption.interface.ts) and you should cast your `editorOptions` to that interface to make sure that you use only valid options of the `multiple-select.js` library. 
 
 ```ts
 editor: {
@@ -270,7 +270,7 @@ this.columnDefinitions = [
 ```
 
 #### Default Sanitize-Html Options
-If you find that the HTML that you passed is being sanitized and you wish to change it, then you can change the default `sanitizeHtmlOptions` property defined in the Global Grid Options, for more info on how to change these global options, see the [Wiki - Global Grid Options](/ghiscoding/Angular-Slickgrid/wiki/Global-Options). The current defaults are:
+If you find that the HTML that you passed is being sanitized and you wish to change it, then you can change the default `sanitizeHtmlOptions` property defined in the Global Grid Options, for more info on how to change these global options, see the [Wiki - Global Grid Options](/slickgrid-stellar/angular-slickgrid/wiki/Global-Options). The current defaults are:
 
 ```javascript
 sanitizeHtmlOptions: {
@@ -319,13 +319,13 @@ this.columnDefinitions = [
 
 ## Perform an action after inline edit
 #### Recommended way
-What is ideal is to bind to a SlickGrid Event, for that you can take a look at this [Wiki - On Events](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
+What is ideal is to bind to a SlickGrid Event, for that you can take a look at this [Wiki - On Events](/slickgrid-stellar/angular-slickgrid/wiki/Grid-&-DataView-Events)
 
 #### Not recommended
 You could also, perform an action after the item changed event with `onCellChange`. However, this is not the recommended way, since it would require to add a `onCellChange` on every every single column definition (while you can do with 1 onEvent). 
 
 ### Custom Inline Editor
-To create a Custom Editor, you need to create a `class` that will extend the [`Editors` interface](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/editor.interface.ts) and then use it in your grid with `editor: { model: myCustomEditor }` and that should be it. 
+To create a Custom Editor, you need to create a `class` that will extend the [`Editors` interface](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/models/editor.interface.ts) and then use it in your grid with `editor: { model: myCustomEditor }` and that should be it. 
 
 **NOTE** Custom Editor accepts **only** regular HTML and/or `jQuery` 3rd party lib. It will **not work** with any Angular lib or template. I have no time to invest in this and not much use either since all embedded Editors are enough for my usage. However, if you wish to create a PR to support Angular lib/template, I certainly welcome PR (Pull Request).
 
@@ -350,7 +350,7 @@ export class IntegerEditor implements Editor {
 ```
 
 ##### Use it in your Column Definition
-For Custom Editor class example, take a look at [custom-inputEditor.ts](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/custom-inputEditor.ts)
+For Custom Editor class example, take a look at [custom-inputEditor.ts](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/custom-inputEditor.ts)
 
 ```javascript
 this.columnDefinitions = [
@@ -365,14 +365,14 @@ this.columnDefinitions = [
 ```
 
 ## Custom Editor with Angular Components
-You can see them in [Example 22](https://ghiscoding.github.io/Angular-Slickgrid/#/angular-components) which have both Custom Editors & Filters which uses Angular Components. The 2nd column "Assignee" is the column that uses both (it uses `ng-select` 3rd party lib wrapped in an Angular Components [here](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/editor-ng-select.component.ts)) and you need to create a Custom Editor like [here](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/custom-angularComponentEditor.ts) and use that Custom Editor in your column definition like [here](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-angular.component.ts#L123).
+You can see them in [Example 22](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/angular-components) which have both Custom Editors & Filters which uses Angular Components. The 2nd column "Assignee" is the column that uses both (it uses `ng-select` 3rd party lib wrapped in an Angular Components [here](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/editor-ng-select.component.ts)) and you need to create a Custom Editor like [here](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/custom-angularComponentEditor.ts) and use that Custom Editor in your column definition like [here](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-angular.component.ts#L123).
 
 Personally I don't find this very straightforward and I don't recommend using Angular Components for Editors/Filters as it adds a lot of boilerplate (compare to 1 step with a jQuery Custom Editor) but if you really wish to go that route, it's now possible following the steps shown below. 
 
 The steps to use an Angular Component as a Custom Editor are the following:
-1. Create a Custom Editor that will handle the creation or compilation of the Angular Component into a SlickGrid Editors. For that you can take a look at this [Custom Editor](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/custom-angularComponentEditor.ts)
-2. Define your Angular Component, for example take a look at this simple [ng-select Editor](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/editor-ng-select.component.ts)
-3. Use the Custom Editor inside your Column Definitions, for that you can see previous paragraph [here](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Editors#use-it-in-your-column-definition)
+1. Create a Custom Editor that will handle the creation or compilation of the Angular Component into a SlickGrid Editors. For that you can take a look at this [Custom Editor](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/custom-angularComponentEditor.ts)
+2. Define your Angular Component, for example take a look at this simple [ng-select Editor](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/editor-ng-select.component.ts)
+3. Use the Custom Editor inside your Column Definitions, for that you can see previous paragraph [here](https://github.com#use-it-in-your-column-definition)
 
 ## How to prevent Editor from going to the next bottom cell?
 The default behavior or SlickGrid is to go to the next cell at the bottom of the current cell that you are editing. You can change and remove this behavior by enabling `autoCommitEdit` which will save current editor and remain in the same cell
@@ -385,7 +385,7 @@ this.gridOptions = {
 ```
 
 ### OnClick Editor (icon click)
-Instead of an inline editor, you might want to simply click on an edit icon that could call a modal window, or a redirect URL, or whatever you wish to do. For that you can use the inline `onCellClick` event and define a callback function for the action (you could also create your [Custom Formatter](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Formatters)). 
+Instead of an inline editor, you might want to simply click on an edit icon that could call a modal window, or a redirect URL, or whatever you wish to do. For that you can use the inline `onCellClick` event and define a callback function for the action (you could also create your [Custom Formatter](https://github.com/slickgrid-stellar/angular-slickgrid/wiki/Formatters)). 
 - The `Formatters.editIcon` will give you a pen icon, while a `Formatters.deleteIcon` is an "x" icon
 ```javascript
 this.columnDefinitions = [
@@ -523,7 +523,7 @@ this.columnDefinition = [
 ## Disabling specific cell edit
 This can be answered by searching on Stack Overflow Stack Overflow and this is the best [answer](https://stackoverflow.com/questions/10491676/disabling-specific-cell-edit-in-slick-grid) found. 
 
-Based on that, the only difference in Angular-Slickgrid is that all SlickGrid event needs the `sg` prefix to differentiate SlickGrid Events (`sg` prefix) versus Angular-Slickgrid Events (`asg` prefix). More info can be found in this [Wiki - Grid & DataView Events](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events). 
+Based on that, the only difference in Angular-Slickgrid is that all SlickGrid event needs the `sg` prefix to differentiate SlickGrid Events (`sg` prefix) versus Angular-Slickgrid Events (`asg` prefix). More info can be found in this [Wiki - Grid & DataView Events](https://github.com/slickgrid-stellar/angular-slickgrid/wiki/Grid-&-DataView-Events). 
 
 With that in mind and the code from the SO answer, we end up with the following code. 
 

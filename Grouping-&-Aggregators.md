@@ -1,22 +1,22 @@
 ##### updated doc to `3.x` version
 
 #### index
-- [Demo](/ghiscoding/Angular-Slickgrid/wiki/Grouping-&-Aggregators#demo)
-- [Description](/ghiscoding/Angular-Slickgrid/wiki/Grouping-&-Aggregators#description)
-- [Setup](/ghiscoding/Angular-Slickgrid/wiki/Grouping-&-Aggregators#setup)
-- [Aggregators](/ghiscoding/Angular-Slickgrid/wiki/Grouping-&-Aggregators#aggregators)
-- [GroupTotalsFormatter](/ghiscoding/Angular-Slickgrid/wiki/Grouping-&-Aggregators#group-totals-formatter)
-- [Custom GroupTotalsFormatter](/ghiscoding/Angular-Slickgrid/wiki/Grouping-&-Aggregators#custom-grouptotalsformatter)
-- [Set a Grouping](/ghiscoding/Angular-Slickgrid/wiki/Grouping-&-Aggregators#set-a-grouping)
-- [Clear Grouping / Collapse All / Expand All](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Grouping-&-Aggregators#clear-grouping--collapse-all--expand-all)
-- [Styling - Change Icons](/ghiscoding/Angular-Slickgrid/wiki/Grouping-&-Aggregators#styling-change-icons)
+- [Demo](#demo)
+- [Description](#description)
+- [Setup](#setup)
+- [Aggregators](#aggregators)
+- [GroupTotalsFormatter](#group-totals-formatter)
+- [Custom GroupTotalsFormatter](#custom-grouptotalsformatter)
+- [Set a Grouping](#set-a-grouping)
+- [Clear Grouping / Collapse All / Expand All](https://github.com#clear-grouping--collapse-all--expand-all)
+- [Styling - Change Icons](#styling-change-icons)
 
 ## Demo
 ##### Regular Grouping
-[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/grouping) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-grouping.component.ts)
+[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/grouping) / [Demo Component](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-grouping.component.ts)
 
 ##### Draggable Grouping
-[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/draggrouping) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-draggrouping.component.ts)
+[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/draggrouping) / [Demo Component](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-draggrouping.component.ts)
 
 
 ### Description
@@ -210,4 +210,4 @@ $group-totals-formatter-bgcolor:        white;
 $group-totals-formatter-font-size:      14px;
 ```
 
-For more info on SASS styling and variables, please read the [Wiki - SASS Styling](/ghiscoding/Angular-Slickgrid/wiki/Styling),
+For more info on SASS styling and variables, please read the [Wiki - SASS Styling](/slickgrid-stellar/angular-slickgrid/wiki/Styling),

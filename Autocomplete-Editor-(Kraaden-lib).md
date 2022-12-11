@@ -8,15 +8,15 @@
   - [Basic Usage with Object Result (**preferred way**)](#remote-api-basic-with-object-result)
   - [with `renderItem` + custom Layout (`twoRows` or `fourCorners`)](#remote-api-with-renderitem--custom-layout-tworows-or-fourcorners)
   - [with jQueryUI `_renderItem` callback + custom Layout (`twoRows` or `fourCorners`)](#remote-api-with-jquery-ui-_renderitem-callback--custom-layout-tworows-or-fourcorners)
-  - [Custom Styling - SASS variables](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/_variables.scss#L138)
+  - [Custom Styling - SASS variables](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/_variables.scss#L138)
 - [Force User Input](#autocomplete---force-user-input)
 - [Animated Gif Demo](#animated-gif-demo)
 
 ### Demo
-[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/editor) | [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-editor.component.ts)
+[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/editor) | [Demo Component](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-editor.component.ts)
 
 ### Introduction
-AutoComplete is a functionality that let the user start typing characters and the autocomplete will try to give suggestions according to the characters entered. The collection can be a fxied JSON files (collection of strings or objects) or can also be an external remote resource to an external API. For a demo of what that could look like, take a look at the [animated gif demo](/ghiscoding/slickgrid-universal/wiki/AutoComplete-Editor#animated-gif-demo) below.
+AutoComplete is a functionality that let the user start typing characters and the autocomplete will try to give suggestions according to the characters entered. The collection can be a fxied JSON files (collection of strings or objects) or can also be an external remote resource to an external API. For a demo of what that could look like, take a look at the [animated gif demo](/slickgrid-stellar/slickgrid-universal/wiki/AutoComplete-Editor#animated-gif-demo) below.
 
 ## Using `collection` or `collectionAsync`
 If you want to pass the entire list to the AutoComplete (like a JSON file or a Web API call), you can do so using the `collection` or the `collectionAsync` (the latter will load it asynchronously). You can also see that the Editor and Filter have almost the exact same configuration (apart from the `model` that is obviously different).
@@ -94,7 +94,7 @@ this.columnDefinitions = [
 ```
 
 ### Editor Options (`AutocompleterOption` interface)
-All the available options that can be provided as `editorOptions` to your column definitions can be found under this [AutocompleteOption interface](/ghiscoding/slickgrid-universal/blob/master/packages/common/src/interfaces/autocompleteOption.interface.ts) you can also refer directly to Kraaden Autocomplete [options](https://github.com/kraaden/autocomplete#options).
+All the available options that can be provided as `editorOptions` to your column definitions can be found under this [AutocompleteOption interface](/slickgrid-stellar/slickgrid-universal/blob/master/packages/common/src/interfaces/autocompleteOption.interface.ts) you can also refer directly to Kraaden Autocomplete [options](https://github.com/kraaden/autocomplete#options).
 
 ```ts
 editor: {
@@ -177,7 +177,7 @@ this.columnDefinitions = [
 ```
 
 ### Remote API with `renderItem` + custom layout (`twoRows` or `fourCorners`)
-#### See animated gif ([twoRows](/ghiscoding/slickgrid-universal/wiki/AutoComplete-Editor#with-tworows-custom-layout-without-optional-left-icon) or [fourCorners](/ghiscoding/slickgrid-universal/wiki/AutoComplete-Editor#with-fourcorners-custom-layout-with-extra-optional-left-icon))
+#### See animated gif ([twoRows](/slickgrid-stellar/slickgrid-universal/wiki/AutoComplete-Editor#with-tworows-custom-layout-without-optional-left-icon) or [fourCorners](/slickgrid-stellar/slickgrid-universal/wiki/AutoComplete-Editor#with-fourcorners-custom-layout-with-extra-optional-left-icon))
 The lib comes with 2 built-in custom layouts, these 2 layouts also have SASS variables if anyone wants to style it differently. When using the `renderItem`, it will require the user to provide a `layout` (2 possible options `twoRows` or `fourCorners`) and also a `templateCallback` that will be executed when rendering the AutoComplete Search List Item. For example:
 
 ##### Component
@@ -239,7 +239,7 @@ export class GridBasicComponent {
 ```
 
 ### Remote API with jQuery UI `_renderItem` callback + custom layout (`twoRows` or `fourCorners`)
-#### See animated gif ([twoRows](/ghiscoding/slickgrid-universal/wiki/AutoComplete-Editor#with-tworows-custom-layout-without-optional-left-icon) or [fourCorners](/ghiscoding/slickgrid-universal/wiki/AutoComplete-Editor#with-fourcorners-custom-layout-with-extra-optional-left-icon))
+#### See animated gif ([twoRows](/slickgrid-stellar/slickgrid-universal/wiki/AutoComplete-Editor#with-tworows-custom-layout-without-optional-left-icon) or [fourCorners](/slickgrid-stellar/slickgrid-universal/wiki/AutoComplete-Editor#with-fourcorners-custom-layout-with-extra-optional-left-icon))
 The previous example can also be written using the jQuery UI `_renderItem` callback and adding `classes`, this is actually what Slickgrid-Universal does internally, you can do it yourself if you wish to have more control on the render callback result. 
 
 ##### Component

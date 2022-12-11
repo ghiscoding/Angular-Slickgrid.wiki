@@ -1,11 +1,11 @@
 ##### updated doc to `3.x` version
 
 #### index
-- [Grid Options](/ghiscoding/Angular-Slickgrid/wiki/Export-to-File#grid-options)
-- [Column Definition & Options](/ghiscoding/Angular-Slickgrid/wiki/Export-to-File#column-definition-and-options)
-- [Export from Button Click](/ghiscoding/Angular-Slickgrid/wiki/Export-to-File#export-from-a-button-click-event)
-- [Show Loading Process Spinner](/ghiscoding/Angular-Slickgrid/wiki/Export-to-File#show-loading-process-spinner)
-- [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Export-to-File#ui-sample)
+- [Grid Options](#grid-options)
+- [Column Definition & Options](#column-definition-and-options)
+- [Export from Button Click](#export-from-a-button-click-event)
+- [Show Loading Process Spinner](#show-loading-process-spinner)
+- [UI Sample](#ui-sample)
 
 ### Description
 You can Export to File in 2 formats (csv/txt), the following formats are currently supported
@@ -13,13 +13,13 @@ You can Export to File in 2 formats (csv/txt), the following formats are current
 - Export to Text file (`.txt`) with a delimiter of your choice (Tab delimited is a good one to use)
 
 #### Note
-Export to CSV was the default prior to version `2.12.0`, the new default is [Export to Excel](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel). All options are still available, you just need to enable the proper flags that are described below.
+Export to CSV was the default prior to version `2.12.0`, the new default is [Export to Excel](https://github.com/slickgrid-stellar/angular-slickgrid/wiki/Export-to-Excel). All options are still available, you just need to enable the proper flags that are described below.
 
 ### Demo
-[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/localization) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
+[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/localization) / [Demo Component](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
 
 ### Grid Menu (hamburger menu)
-The Grid Menu already has the "Export to CSV" ~enabled by default~ (the new default is [Export to Excel](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel)), so you will see it automatically in your Grid Menu. You still have the options to show or hide the 2 types of export
+The Grid Menu already has the "Export to CSV" ~enabled by default~ (the new default is [Export to Excel](https://github.com/slickgrid-stellar/angular-slickgrid/wiki/Export-to-Excel)), so you will see it automatically in your Grid Menu. You still have the options to show or hide the 2 types of export
 - `hideExportCsvCommand`           // true by default, so if you want it, you will need to enable it
 - `hideExportTextDelimitedCommand` // true by default, so if you want it, you will need to enable it
 
@@ -59,7 +59,7 @@ Inside the column definition there are couple of flags you can set and also some
 
 #### Behaviors
 - If you have a `nameKey` defined (for Translate (i18n)), it will use the translated value as the Header Title
-- The file will automatically have the UTF-8 BOM encoding so that it works with Latin and even Unicode characters (see [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Export-to-File#ui-sample).
+- The file will automatically have the UTF-8 BOM encoding so that it works with Latin and even Unicode characters (see [UI Sample](#ui-sample).
 > The UTF-8 BOM is a sequence of bytes (EF BB BF) that allows the reader to identify a file as being encoded in UTF-8.
 
 ```ts
@@ -139,7 +139,7 @@ export class MySample {
 ```
 
 ### Show Loading Process Spinner
-If you have lots of data, you might want to show a spinner telling the user that something is happening. You can use the Event Emitters `(onBeforeExportToTextFile)` to start your spinner and then `(onAfterExportToTextFile)` to stop the spinner once the process is done. You can see a this [Grouping Example](https://ghiscoding.github.io/Angular-Slickgrid/#/grouping) demo which has this feature enabled. 
+If you have lots of data, you might want to show a spinner telling the user that something is happening. You can use the Event Emitters `(onBeforeExportToTextFile)` to start your spinner and then `(onAfterExportToTextFile)` to stop the spinner once the process is done. You can see a this [Grouping Example](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/grouping) demo which has this feature enabled. 
 
 #### View
 ```html
@@ -166,4 +166,4 @@ export class MyComponent() implements OnInit {
 
 ### UI Sample
 The Export to File handles all characters quite well, from Latin, to Unicode and even Unicorn emoji, it all works on all browsers (`Chrome`, `Firefox`, even `IE11`, I don't have access to older versions). Here's a demo 
-![export-to-file](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/screenshots/export-to-file.png)
+![export-to-file](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/screenshots/export-to-file.png)

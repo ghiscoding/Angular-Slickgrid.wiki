@@ -5,11 +5,11 @@
 - [Filter Options (`AutocompleterOption` interface)](#filter-options-autocompleteroption-interface)
 - [Using Remote API](#using-external-remote-api)
 - [Force User Input](#autocomplete---force-user-input)
-- [Update Filters Dynamically](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#update-filters-dynamically)
+- [Update Filters Dynamically](https://github.com/slickgrid-stellar/angular-slickgrid/wiki/Input-Filter#update-filters-dynamically)
 - [Animated Gif Demo](#animated-gif-demo)
 
 ### Demo
-[Demo Page](https://ghiscoding.github.io/angular-slickgrid-bs4-demo/#/editor) | [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-editor.component.ts)
+[Demo Page](https://slickgrid-stellar.github.io/angular-slickgrid-bs4-demo/#/editor) | [Demo Component](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-editor.component.ts)
 
 ### Introduction
 AutoComplete is a functionality that let the user start typing characters and the autocomplete will try to give suggestions according to the characters entered. The collection can be a JSON files (collection of strings or objects) or can also be an external resource like a JSONP query to an external API. For a demo of what that could look like, take a look at the [animated gif demo](#animated-gif-demo) below.
@@ -68,7 +68,7 @@ export class GridBasicComponent implements OnInit {
 ```
 
 ### Filter Options (`AutocompleterOption` interface)
-All the available options that can be provided as `filterOptions` to your column definitions can be found under this [AutocompleterOption interface](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/autocompleterOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the jQueryUI autocomplete library. 
+All the available options that can be provided as `filterOptions` to your column definitions can be found under this [AutocompleterOption interface](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/models/autocompleterOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the jQueryUI autocomplete library. 
 
 ```ts
 filter: {

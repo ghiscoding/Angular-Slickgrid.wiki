@@ -8,18 +8,18 @@ We will be using [6pac - SlickGrid fork](https://github.com/6pac/SlickGrid/) (th
 You like and use this great library `Angular-Slickgrid`? Be sure to upvote :star: and feel free to contribute. 👷👷‍♀️ 
 
 ### Demo page
-[Demo page](https://ghiscoding.github.io/Angular-Slickgrid) includes sample for most of the features and it keeps growing (so you might want to consult it whenever a new version comes out).
+[Demo page](https://slickgrid-stellar.github.io/Angular-Slickgrid) includes sample for most of the features and it keeps growing (so you might want to consult it whenever a new version comes out).
 
 #### Note on loading JSON data
-You might notice that all demos are made with mock dataset right from the examples, you might be wondering how to connect this with an `HttpClient`? Easy... just replace the mocked data, that is assigned to the `dataset` property, by your `HttpClient` call and that's it. The `dataset` property can be changed at any time, which is why you can use local data and/or connect it to a Promise or an Observable with `HttpClient`. See [Example 24](https://ghiscoding.github.io/Angular-Slickgrid/#/gridtabs) for a demo of `HttpClient` loading a JSON file. 
+You might notice that all demos are made with mock dataset right from the examples, you might be wondering how to connect this with an `HttpClient`? Easy... just replace the mocked data, that is assigned to the `dataset` property, by your `HttpClient` call and that's it. The `dataset` property can be changed at any time, which is why you can use local data and/or connect it to a Promise or an Observable with `HttpClient`. See [Example 24](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/gridtabs) for a demo of `HttpClient` loading a JSON file. 
 
 ### NPM Package
 [Aurelia-Slickgrid on NPM](https://www.npmjs.com/package/angular-slickgrid)
 
 ### Bootstrap support
 `Angular-Slickgrid` works with `Bootstrap 4` and event the last `Bootstrap 5`
-- [Bootstrap 4 demo](https://ghiscoding.github.io/angular-slickgrid-demos/) / [examples repo](https://github.com/ghiscoding/angular-slickgrid-demos/tree/master/bootstrap4-demo-with-translate)
-- [Bootstrap 5 demo](https://ghiscoding.github.io/Angular-Slickgrid) / [examples repo](https://github.com/ghiscoding/angular-slickgrid-demos/tree/master/bootstrap5-demo-with-translate)
+- [Bootstrap 4 demo](https://slickgrid-stellar.github.io/angular-slickgrid-demos/) / [examples repo](https://github.com/slickgrid-stellar/angular-slickgrid-demos/tree/master/bootstrap4-demo-with-translate)
+- [Bootstrap 5 demo](https://slickgrid-stellar.github.io/Angular-Slickgrid) / [examples repo](https://github.com/slickgrid-stellar/angular-slickgrid-demos/tree/master/bootstrap5-demo-with-translate)
 
 ## Main features
 You can see some screenshots below and the instructions down below.
@@ -38,8 +38,8 @@ This is a work in progress, but so far here are some of the features that `angul
 - Support all the SlickGrid [Controls](https://github.com/6pac/SlickGrid/tree/master/controls) and [Plugins](https://github.com/6pac/SlickGrid/tree/master/plugins)
 - Row(s) Selection
 - Server side (backend) Services (filtering, sorting, pagination)
-    - [GraphQL](https://github.com/ghiscoding/Angular-Slikgrid/wiki/GraphQL)
-    - [OData](https://github.com/ghiscoding/Angular-Slickgrid/wiki/OData)
+    - [GraphQL](https://github.com/slickgrid-stellar/Angular-Slikgrid/wiki/GraphQL)
+    - [OData](https://github.com/slickgrid-stellar/angular-slickgrid/wiki/OData)
 - Some Features of SlickGrid itself which are working out of the gate
   - Sort/Multi-Sort (client/server side)
   - Header Row with Filters (currently support `Input` and `Select` dropdown, multi-select is planned)
@@ -47,13 +47,13 @@ This is a work in progress, but so far here are some of the features that `angul
   - Optimized DataView which brings a lot of functionalities (sort, grouping, and more)
     - even server side data is saved into the SlickGrid DataView
   - All the [SlickGrid Events](https://github.com/6pac/SlickGrid/wiki/Grid-Events) are supported, see the [Wiki]
-(https://github.com/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
-- Localization support with `ngx-translate`, please read the [Wiki - Localization](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Localization)
-- Pinned (aka frozen) Columns/Rows, see the [Wiki](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Pinned-(aka-Frozen)-Columns-Rows)
+(https://github.com/slickgrid-stellar/angular-slickgrid/wiki/Grid-&-DataView-Events)
+- Localization support with `ngx-translate`, please read the [Wiki - Localization](https://github.com/slickgrid-stellar/angular-slickgrid/wiki/Localization)
+- Pinned (aka frozen) Columns/Rows, see the [Wiki](https://github.com/slickgrid-stellar/angular-slickgrid/wiki/Pinned-(aka-Frozen)-Columns-Rows)
 
 ## Missing features
 What if `Angular-Slickgrid` is missing feature(s) versus the original `SlickGrid`?
 
-Fear not and simply and use the `SlickGrid` and `DataView` objects, just like in the core lib, these are exposed  through Event Emitters. For more info continue reading on [Wiki - SlickGrid & DataView objects](/ghiscoding/Angular-Slickgrid/wiki/SlickGrid-&-DataView-Objects) and [Wiki - Grid & DataView Events](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events)
+Fear not and simply and use the `SlickGrid` and `DataView` objects, just like in the core lib, these are exposed  through Event Emitters. For more info continue reading on [Wiki - SlickGrid & DataView objects](/slickgrid-stellar/angular-slickgrid/wiki/SlickGrid-&-DataView-Objects) and [Wiki - Grid & DataView Events](https://github.com/slickgrid-stellar/angular-slickgrid/wiki/Grid-&-DataView-Events)
 
 

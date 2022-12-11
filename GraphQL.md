@@ -1,22 +1,22 @@
 ##### updated doc to `3.x` version
 
 ###### index
-- [Extra Query Arguments](/ghiscoding/Angular-Slickgrid/wiki/GraphQL#extra-query-arguments)
-- [Changing/Updating Options Dynamically](/ghiscoding/Angular-Slickgrid/wiki/GraphQL#changingupdating-options-dynamically)
-- [GraphQL without Pagination](/ghiscoding/Angular-Slickgrid/wiki/GraphQL#graphql-without-pagination)
-- [GraphQL Server Definitions](/ghiscoding/Angular-Slickgrid/wiki/GraphQL#graphql-server-definitions)
-  - [Pagination](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Pagination)
-  - [Sorting](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Sorting)
-  - [Filtering](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Filtering)
+- [Extra Query Arguments](#extra-query-arguments)
+- [Changing/Updating Options Dynamically](#changingupdating-options-dynamically)
+- [GraphQL without Pagination](#graphql-without-pagination)
+- [GraphQL Server Definitions](#graphql-server-definitions)
+  - [Pagination](/slickgrid-stellar/angular-slickgrid/wiki/GraphQL-Pagination)
+  - [Sorting](/slickgrid-stellar/angular-slickgrid/wiki/GraphQL-Sorting)
+  - [Filtering](/slickgrid-stellar/angular-slickgrid/wiki/GraphQL-Filtering)
 
 #### Description
 GraphQL Backend Service (for Pagination purposes) to get data from a backend server with the help of GraphQL.
 
 ### Demo
-[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/gridgraphql) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-graphql.component.ts)
+[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/gridgraphql) / [Demo Component](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-graphql.component.ts)
 
 ### Note
-You can use it when you need to support **Pagination** (though you could disable Pagination if you wish), that is when your dataset is rather large and has typically more than 5k rows, with a GraphQL endpoint. If your dataset is small (less than 5k rows), then you might be better off with [regular grid](https://ghiscoding.github.io/Angular-Slickgrid/#/basic) with the "dataset.bind" property. SlickGrid can easily handle million of rows using a DataView object, but personally when the dataset is known to be large, I usually use a backend service (OData or GraphQL) and when it's small I go with a [regular grid](https://ghiscoding.github.io/Angular-Slickgrid/#/basic). 
+You can use it when you need to support **Pagination** (though you could disable Pagination if you wish), that is when your dataset is rather large and has typically more than 5k rows, with a GraphQL endpoint. If your dataset is small (less than 5k rows), then you might be better off with [regular grid](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/basic) with the "dataset.bind" property. SlickGrid can easily handle million of rows using a DataView object, but personally when the dataset is known to be large, I usually use a backend service (OData or GraphQL) and when it's small I go with a [regular grid](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/basic). 
 
 ## Implementation
 To connect a backend service into `Angular-Slickgrid`, you simply need to modify your `gridOptions` and add a declaration of `backendServiceApi` and pass it the service. See below for the signature and an example further down below.
@@ -86,7 +86,7 @@ export interface GraphqlServiceOption extends BackendServiceOption {
 
 #### Grid Definition & call of `backendServiceApi`
 ##### Notes
-- Pagination is optional and if not defined, it will use what is set in the  [Angular-Slickgrid - Global Options](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/global-grid-options.ts)
+- Pagination is optional and if not defined, it will use what is set in the  [Angular-Slickgrid - Global Options](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/global-grid-options.ts)
 - `onInit` is optional and is there to initialize the grid with data on first page load (typically the same call as `process`)
   - you could load the grid yourself outside of the `gridOptions` which is why it's optional
 - `filterTypingDebounce` is a timer (in milliseconds) that waits for user input pause before querying the backend server
@@ -267,6 +267,6 @@ If we take for example a GrahQL Query that includes Pagination versus without Pa
 
 ## GraphQL Server Definitions
 For the implementation of all 3 actions (filtering, sorting, pagination) with your GraphQL Server, please refer to the sections below to configure your GraphQL Schema accordingly.
-- [Pagination](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Pagination)
-- [Sorting](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Sorting)
-- [Filtering](/ghiscoding/Angular-Slickgrid/wiki/GraphQL-Filtering)
+- [Pagination](/slickgrid-stellar/angular-slickgrid/wiki/GraphQL-Pagination)
+- [Sorting](/slickgrid-stellar/angular-slickgrid/wiki/GraphQL-Sorting)
+- [Filtering](/slickgrid-stellar/angular-slickgrid/wiki/GraphQL-Filtering)

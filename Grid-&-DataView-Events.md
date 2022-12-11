@@ -1,10 +1,10 @@
 ##### updated doc to `3.x` version
 
 #### index
-- [Example with Event Dispatch](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events#example-with-event-dispatch-sg-on-x)
-- [Example with Custom Event](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events#example-with-custom-event)
-- [Example with `(onAngularGridCreated)`](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events#example-with-onangulargridcreated)
-- [Error thrown in the IDE when using `strictTemplates`](/ghiscoding/Angular-Slickgrid/wiki/Grid-&-DataView-Events#error-thrown-in-the-ide-when-using-stricttemplates)
+- [Example with Event Dispatch](#example-with-event-dispatch-sg-on-x)
+- [Example with Custom Event](#example-with-custom-event)
+- [Example with `(onAngularGridCreated)`](#example-with-onangulargridcreated)
+- [Error thrown in the IDE when using `strictTemplates`](#error-thrown-in-the-ide-when-using-stricttemplates)
 
 ### Description
 SlickGrid has a nice amount of [Grid Events](https://github.com/6pac/SlickGrid/wiki/Grid-Events) or [DataView Events](https://github.com/6pac/SlickGrid/wiki/Dataview-Events) which you can use by simply hooking a `subscribe` to them (please note, `subscribe` are custom `SlickGrid Event` and are **NOT** `RxJS Observables`, however they are very similar concept). To get access to all these events, you will have to bind to the `Grid` and the `DataView` objects which are exposed in `Angular-Slickgrid` with Custom Event (`Angular-Slickgrid` uses `emit` after the `Grid` and `DataView` becomes ready). Once these are called, it basically mean that the `Grid` and `DataView` are ready and we can `subscribe` to any of the [SlickGrid Events](https://github.com/6pac/SlickGrid/wiki/Grid-Events). There are 2 options to get access to all these events:
@@ -219,4 +219,4 @@ angularGridReady(event: Event) {
 ```
 You can read more on the subject at:
 - Stack Overflow question [Cannot use onAngularGridCreated emitter](https://stackoverflow.com/questions/71156193/cannot-use-onangulargridcreated-emitter/71245004#71245004)
-- Discussion [#815](https://github.com/ghiscoding/Angular-Slickgrid/discussions/815)
+- Discussion [#815](https://github.com/slickgrid-stellar/angular-slickgrid/discussions/815)

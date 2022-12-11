@@ -1,42 +1,42 @@
 #### index
-- [Filter Types](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#types)
-- [SASS Styling](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#sass-styling)
-- [How to use Select Filters](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#how-to-use-select-filter)
-- [Default Search Terms](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#default-search-terms)
-- [How to add Translation](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#how-to-add-translation)
-- [How to filter empty values](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#how-to-filter-empty-values)
+- [Filter Types](#types)
+- [SASS Styling](#sass-styling)
+- [How to use Select Filters](#how-to-use-select-filter)
+- [Default Search Terms](#default-search-terms)
+- [How to add Translation](#how-to-add-translation)
+- [How to filter empty values](#how-to-filter-empty-values)
 - Collection Options
-   - [Add Blank Entry](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-add-blank-entry)
-   - [Add Custom Entry at Beginning/End of Collection](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-add-custom-entry-at-the-beginningend-of-the-collection)
-   - [Collection Async Load](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-async-load)
-   - [Custom Structure](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#custom-structure-keylabel-pair)
-   - [Custom Structure with Translation](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#custom-structure-with-translation)
-   - [Collection filterBy/sortBy](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-filterbysortby)
-   - [Collection Label Prefix/Suffix](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-label-prefixsuffix)
-   - [Collection Label Render HTML](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-label-render-html)
-   - [Collection Change Watch](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-watch)
-- [`multiple-select.js` Options](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#multiple-selectjs-options)
-  - [Filter Options (`MultipleSelectOption` interface)](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#filter-options-multipleselectoption-interface)
-   - [Display shorter selected label text](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#display-shorter-selected-label-text)
-- [Query against a different field](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#query-against-another-field-property)
-- [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#ui-sample-1)
-- [Filter Complex Object](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#filter-complex-object)
-- [Update Filters Dynamically](/ghiscoding/Angular-Slickgrid/wiki/Input-Filter#update-filters-dynamically)
+   - [Add Blank Entry](#collection-add-blank-entry)
+   - [Add Custom Entry at Beginning/End of Collection](#collection-add-custom-entry-at-the-beginningend-of-the-collection)
+   - [Collection Async Load](#collection-async-load)
+   - [Custom Structure](#custom-structure-keylabel-pair)
+   - [Custom Structure with Translation](#custom-structure-with-translation)
+   - [Collection filterBy/sortBy](#collection-filterbysortby)
+   - [Collection Label Prefix/Suffix](#collection-label-prefixsuffix)
+   - [Collection Label Render HTML](#collection-label-render-html)
+   - [Collection Change Watch](#collection-watch)
+- [`multiple-select.js` Options](#multiple-selectjs-options)
+  - [Filter Options (`MultipleSelectOption` interface)](#filter-options-multipleselectoption-interface)
+   - [Display shorter selected label text](#display-shorter-selected-label-text)
+- [Query against a different field](#query-against-another-field-property)
+- [UI Sample](#ui-sample-1)
+- [Filter Complex Object](https://github.com/slickgrid-stellar/angular-slickgrid/wiki/Input-Filter#filter-complex-object)
+- [Update Filters Dynamically](/slickgrid-stellar/angular-slickgrid/wiki/Input-Filter#update-filters-dynamically)
 
 ### Description
 Multiple Select (dropdown) filter is useful when we want to filter the grid 1 or more search term value.
 
 #### Note
-For this filter to work you will need to add [Multiple-Select.js](http://wenzhixin.net.cn/p/multiple-select) to your `angular-cli.json` file, however this is a customized version of the original (thought all the original [lib options](http://wenzhixin.net.cn/p/multiple-select/docs/) are available so you can still consult the original site for all options). See [Multiple-Select.js Options](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#multiple-selectjs-options) down below for more info.
+For this filter to work you will need to add [Multiple-Select.js](http://wenzhixin.net.cn/p/multiple-select) to your `angular-cli.json` file, however this is a customized version of the original (thought all the original [lib options](http://wenzhixin.net.cn/p/multiple-select/docs/) are available so you can still consult the original site for all options). See [Multiple-Select.js Options](#multiple-selectjs-options) down below for more info.
 
 ### Demo
-[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
+[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
 
 ##### Demo with Localization 
-[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/localization) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
+[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/localization) / [Demo Component](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
 
 ##### UI Sample
-Scroll down below to see the [UI Print Screens](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#ui-sample-1)
+Scroll down below to see the [UI Print Screens](#ui-sample-1)
 
 ### Types
 There are 3 types of select filter
@@ -48,7 +48,7 @@ There are 3 types of select filter
   - this one is less recommended, it is a simple and plain select dropdown. There are no styling applied and will be different in every browser. If you want a more consistent visual UI, it's suggested to use the other 2 filters (`multipleSelect` or `singleSelect`)
 
 ### SASS Styling
-You can change the `multipleSelect` and `singleSelect` styling with SASS [variables](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/_variables.scss#L124) for styling. For more info on how to use SASS in your project, read the [Wiki - Styling](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Styling)
+You can change the `multipleSelect` and `singleSelect` styling with SASS [variables](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/_variables.scss#L124) for styling. For more info on how to use SASS in your project, read the [Wiki - Styling](https://github.com/slickgrid-stellar/angular-slickgrid/wiki/Styling)
 
 ### How to use Select Filter
 Simply set the flag `filterable` to True and and enable the filters in the Grid Options. Here is an example with a full column definition: 
@@ -86,10 +86,10 @@ If you want to load the grid with certain default filter(s), you can use the fol
 - `searchTerms` (array of values)
 
 #### Note
-Even though the option of `searchTerms` it is much better to use the more powerful `presets` grid options, please refer to the [Grid State & Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset#grid-presets) for more info.
+Even though the option of `searchTerms` it is much better to use the more powerful `presets` grid options, please refer to the [Grid State & Presets](/slickgrid-stellar/angular-slickgrid/wiki/Grid-State-&-Preset#grid-presets) for more info.
 
 **NOTE**
-If you also have `presets` in the grid options, then your `searchTerms` will be ignored completely (even if it's a different column) since `presets` have higher priority over `searchTerms`. See [Grid State & Grid Presets](/ghiscoding/Angular-Slickgrid/wiki/Grid-State-&-Preset) from more info.
+If you also have `presets` in the grid options, then your `searchTerms` will be ignored completely (even if it's a different column) since `presets` have higher priority over `searchTerms`. See [Grid State & Grid Presets](/slickgrid-stellar/angular-slickgrid/wiki/Grid-State-&-Preset) from more info.
 
 #### Sample
 ```ts
@@ -167,7 +167,7 @@ this.columnDefinitions = [
 ```
 
 #### LabelPrefix / LabelSuffix
-`labelPrefix` and `labelSuffix` were recently added, they are also supported by the `customStructure` and can also be overridden. See [Collection Label Prefix/Suffix](/ghiscoding/Angular-Slickgrid/wiki/Select-Filter#collection-label-prefixsuffix)
+`labelPrefix` and `labelSuffix` were recently added, they are also supported by the `customStructure` and can also be overridden. See [Collection Label Prefix/Suffix](#collection-label-prefixsuffix)
 
 ### Custom Structure with Translation
 What if you want to use `customStructure` and translate the labels? Simply pass the flag `enableTranslateLabel: true`
@@ -464,7 +464,7 @@ If you want to modify the `collection` afterward (can be `collection` or even `c
 
 For conveniences, we will use the `collectionAsync` property for that behavior (every Filter that support `collection` automatically have this `Subject` assigned as `collectionAsync`). So you will need to find the associated `column` which has the `collectionAsync` attached to it. 
 
-_For a live demo, visit [Example 3](https://ghiscoding.github.io/Angular-Slickgrid/#/editor) and click on "Add Item" button, then open the "Prerequisites" Filter and you will see the collection includes the newly added Task._
+_For a live demo, visit [Example 3](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/editor) and click on "Add Item" button, then open the "Prerequisites" Filter and you will see the collection includes the newly added Task._
 
 For example
 ```ts
@@ -503,7 +503,7 @@ For example
 **Note:** to my knowledge, Angular 4+ does not seem to support collection observers, unless someone knows how to do it without a `Subject` please reach out. 
 
 ### Filter Options (`MultipleSelectOption` interface)
-All the available options that can be provided as `filterOptions` to your column definitions can be found under this [multipleSelectOption interface](/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/multipleSelectOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the `multiple-select.js` library. 
+All the available options that can be provided as `filterOptions` to your column definitions can be found under this [multipleSelectOption interface](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/models/multipleSelectOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the `multiple-select.js` library. 
 
 ```ts
 filter: {
@@ -630,12 +630,12 @@ this.columnDefinitions = [
 
 ### UI Sample
 ##### Filters.multipleSelect
-![Multiple-Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/multipleSelectFilter.png)
+![Multiple-Select](/slickgrid-stellar/angular-slickgrid/blob/master/screenshots/multipleSelectFilter.png)
 
 ##### Filters.singleSelect
-![Single-Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/singleFilter.png)
+![Single-Select](/slickgrid-stellar/angular-slickgrid/blob/master/screenshots/singleFilter.png)
 
 ##### Filters.select (regular dropdown select)
 This one is less recommended, it is a plain and simple select dropdown. Depending on your browser, the styling is expected to be different. If you want a more consistent styling, then it's suggested to use the other 2 filters (`multipleSelect` or `singleSelect`)
 
-![Select](/ghiscoding/Angular-Slickgrid/blob/master/screenshots/selectFilter.png)
+![Select](/slickgrid-stellar/angular-slickgrid/blob/master/screenshots/selectFilter.png)

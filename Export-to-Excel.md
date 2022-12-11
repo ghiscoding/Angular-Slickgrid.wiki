@@ -1,22 +1,22 @@
 ##### updated doc to `3.x` version
 
 #### index
-- [Grid Options](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#grid-options)
-- [Column Definition & Options](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#column-definition-and-options)
-- [Custom Column Width](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#custom-column-width)
-- [Styling the Header Titles](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#styling-the-header-titles)
-- [Provide Custom Header Title](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#provide-a-custom-header-title)
-- [Export from Button Click](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#export-from-a-button-click-event)
-- [Show Loading Process Spinner](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#show-loading-process-spinner)
-- [UI Sample](/ghiscoding/Angular-Slickgrid/wiki/Export-to-Excel#ui-sample)
+- [Grid Options](#grid-options)
+- [Column Definition & Options](#column-definition-and-options)
+- [Custom Column Width](#custom-column-width)
+- [Styling the Header Titles](#styling-the-header-titles)
+- [Provide Custom Header Title](#provide-a-custom-header-title)
+- [Export from Button Click](#export-from-a-button-click-event)
+- [Show Loading Process Spinner](#show-loading-process-spinner)
+- [UI Sample](#ui-sample)
 
 ### Description
-You can Export to Excel, it will create an Excel file with the `.xlsx` default extension (you can also change it to be `.xls`). If you wish to export to CSV or other delimiter like Tab Delimited, you can refer to the other [Wiki - Export to File](https://github.com/ghiscoding/Angular-Slickgrid/wiki/Export-to-File).
+You can Export to Excel, it will create an Excel file with the `.xlsx` default extension (you can also change it to be `.xls`). If you wish to export to CSV or other delimiter like Tab Delimited, you can refer to the other [Wiki - Export to File](https://github.com/slickgrid-stellar/angular-slickgrid/wiki/Export-to-File).
 
 Side note, the idea of how to implement it comes from the AngularJS [UI-Grid Export to Excel](http://ui-grid.info/docs/#!/tutorial/Tutorial:%20410%20Exporting%20Data%20with%20Fonts,%20Colors%20and%20Header%20in%20Excel), so you might see familiar code if you use UI-Grid in the past.
 
 ### Demo
-[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/localization) / [Demo Component](/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
+[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/localization) / [Demo Component](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
 
 ### Grid Menu (hamburger menu)
 The Grid Menu already has the "Export to Excel" enabled by default, so you will see it automatically in your Grid Menu. You still have the options to show/hide from the Grid Menu if you wish
@@ -55,7 +55,7 @@ export MyGrid {
    - this flag can be used in the Grid Options (all columns) or in a Column Definition (per column).
 
 #### Grid Options
-Inside the column definition there are couple of flags you can set in `excelExportOptions` in your Grid Options. You can also see the [excelExportOption.interface](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/modules/angular-slickgrid/models/excelExportOption.interface.ts) in case the following list is not up to date.
+Inside the column definition there are couple of flags you can set in `excelExportOptions` in your Grid Options. You can also see the [excelExportOption.interface](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/models/excelExportOption.interface.ts) in case the following list is not up to date.
 - `addGroupIndentation` flag, enabled by default will add indentation and collapsed/expanded symbols when using grouping feature
    - `groupCollapsedSymbol` will let you choose a different group collapsed symbol, it must be a unicode string (for example "\u25B9" or "\u25B7")
    - `groupExpandedSymbol` will let you choose a different group collapsed symbol, it must be a unicode string (for example "\u25BF" or "\u25BD")
@@ -137,7 +137,7 @@ this.gridOptions = {
 ```
 
 ### Styling the Header Titles
-By default the header titles (first row) will be styled as Bold text, however you can choose to style them differently with custom styles as shown below. To find out what styling you can use, you can take a look [Web Archive - Excel Builder](http://web.archive.org/web/20160907052007/http://excelbuilderjs.com/cookbook/fontsAndColors.html) website. The code shown below is used in [Example 26](https://ghiscoding.github.io/Angular-Slickgrid/#/context) if you wish to see the result.
+By default the header titles (first row) will be styled as Bold text, however you can choose to style them differently with custom styles as shown below. To find out what styling you can use, you can take a look [Web Archive - Excel Builder](http://web.archive.org/web/20160907052007/http://excelbuilderjs.com/cookbook/fontsAndColors.html) website. The code shown below is used in [Example 26](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/context) if you wish to see the result.
 
 ```ts
 this.gridOptions = {
@@ -211,7 +211,7 @@ exportToFile() {
 ```
 
 ### Show Loading Process Spinner
-If you have lots of data, you might want to show a spinner telling the user that something is happening. You can use the Event Emitters `(onBeforeExportToExcel)` to start your spinner and then `(onAfterExportToExcel)` to stop the spinner once the process is done. You can see a this [Grouping Example](https://ghiscoding.github.io/Angular-Slickgrid/#/grouping) demo which has this feature enabled. 
+If you have lots of data, you might want to show a spinner telling the user that something is happening. You can use the Event Emitters `(onBeforeExportToExcel)` to start your spinner and then `(onAfterExportToExcel)` to stop the spinner once the process is done. You can see a this [Grouping Example](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/grouping) demo which has this feature enabled. 
 
 #### View
 ```html
