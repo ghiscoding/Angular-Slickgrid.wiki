@@ -18,7 +18,7 @@ For row selection, you can simply play with couple of grid options (see below) a
 
 
 ### Demo
-[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/selection) / [Demo Component](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-rowselection.component.ts)
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/selection) / [Demo Component](/ghiscoding/angular-slickgrid/blob/master/src/app/examples/grid-rowselection.component.ts)
 
 ## Single Row Selection
 For a single row selection, you need to have `enableCellNavigation: true`, `enableRowSelection: true` and `multiSelect: false` and as described earlier, subscribe to `onSelectedRowsChanged` (for that you need to bind to `(gridChanged)`). 
@@ -170,7 +170,7 @@ handleOnSelectedRowsChanged(args) {
   this.isMyButtonDisabled = args?.rows?.length === 0;
 }
 ```
-2. use the `onGridStateChanged` event (see [Grid State & Presets](/slickgrid-stellar/slickgrid-universal/wiki/Grid-State-&-Preset) Wiki)
+2. use the `onGridStateChanged` event (see [Grid State & Presets](/ghiscoding/slickgrid-universal/wiki/Grid-State-&-Preset) Wiki)
 ```html
 <button disabled.bind="isMyButtonDisabled">My Button</button>
 <angular-slickgrid gridId="grid2"

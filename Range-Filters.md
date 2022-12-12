@@ -7,10 +7,10 @@
   - [Filter Options (`JQueryUiSliderOption` interface)](#filter-options-jqueryuislideroption-interface)
 - [Using a Date Range](#using-a-date-range-filter)
    - [Filter Options (`FlatpickrOption` interface)](#filter-options-flatpickroption-interface)
-- [Update Filters Dynamically](https://github.com/slickgrid-stellar/angular-slickgrid/wiki/Input-Filter#update-filters-dynamically)
+- [Update Filters Dynamically](https://github.com/ghiscoding/angular-slickgrid/wiki/Input-Filter#update-filters-dynamically)
 
 ### Demo
-[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/range) | [Demo Component](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-remote.component.ts)
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/range) | [Demo Component](/ghiscoding/angular-slickgrid/blob/master/src/app/examples/grid-remote.component.ts)
 
 ### Introduction
 Range filters allows you to search for a value between 2 min/max values, the 2 most common use case would be to filter between 2 numbers or dates, you can do that with the new Slider & Date Range Filters. The range can also be defined as inclusive (`>= 0 and <= 10`) or exclusive (`> 0 and < 10`), the default is exclusive but you can change that, see below for more info.
@@ -113,7 +113,7 @@ export class GridBasicComponent implement OnInit {
 ```
 
 ##### Filter Options (`JQueryUiSliderOption` interface)
-All the available options that can be provided as `filterOptions` to your column definitions can be found under this [FlatpickrOption interface](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/models/jQueryUiSliderOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the jQueryUI Slider library. 
+All the available options that can be provided as `filterOptions` to your column definitions can be found under this [FlatpickrOption interface](/ghiscoding/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/models/jQueryUiSliderOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the jQueryUI Slider library. 
 
 ```ts
 filter: {
@@ -161,7 +161,7 @@ export class GridBasicComponent implement OnInit {
 ```
 
 ##### Filter Options (`FlatpickrOption` interface)
-All the available options that can be provided as `filterOptions` to your column definitions can be found under this [FlatpickrOption interface](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/models/flatpickrOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the [Flatpickr](https://flatpickr.js.org/) library. 
+All the available options that can be provided as `filterOptions` to your column definitions can be found under this [FlatpickrOption interface](/ghiscoding/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/models/flatpickrOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the [Flatpickr](https://flatpickr.js.org/) library. 
 
 ```ts
 filter: {

@@ -9,7 +9,7 @@
   - they are **slower** in nature, you should always focus on using Custom Formatters instead
 
 ### Demo
-[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/formatter) / [Demo Component](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-formatter.component.ts)
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/formatter) / [Demo Component](/ghiscoding/angular-slickgrid/blob/master/src/app/examples/grid-formatter.component.ts)
 
 ### Definition
 `Formatters` are functions that can be used to change and format certain column(s) in the grid. Please note that it does not alter the input data, it simply changes the styling by formatting the data differently to the screen (what the user visually see).
@@ -19,7 +19,7 @@ A good example of a `Formatter` could be a column name `isActive` which is a `bo
 For a [UI sample](#ui-sample), scroll down below.
 
 ### Provided Formatters
-`Angular-Slickgrid` ships with a few `Formatters` by default which helps with common fields, you can see the [entire list here](https://github.com/slickgrid-stellar/angular-slickgrid/tree/master/src/app/modules/angular-slickgrid/formatters). 
+`Angular-Slickgrid` ships with a few `Formatters` by default which helps with common fields, you can see the [entire list here](https://github.com/ghiscoding/angular-slickgrid/tree/master/src/app/modules/angular-slickgrid/formatters). 
 
 #### List of provided `Formatters`
 - `alignCenter`: Align cell value to the center (alias to `Formatters.center`)
@@ -74,7 +74,7 @@ For a [UI sample](#ui-sample), scroll down below.
 - `uppercase`: Takes a value and displays it all uppercase
 - `yesNo` : Takes a boolean value and display a string 'Yes' or 'No'
 
-**Note:** The list might not always be up to date, you can refer to the [Formatters export](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/formatters/index.ts) to know exactly which ones are available.
+**Note:** The list might not always be up to date, you can refer to the [Formatters export](/ghiscoding/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/formatters/index.ts) to know exactly which ones are available.
 
 #### Usage
 To use any of them, you need to import `Formatters` from `Angular-Slickgrid` and add a `formatter: ...` in your column definitions as shown below:
@@ -172,7 +172,7 @@ const myCustomCheckboxFormatter: Formatter = (row: number, cell: number, value: 
 ```
 
 ### More Complex Example
-If you need to add more complex logic to a `Formatter`, you can take a look at the [percentCompleteBar](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/formatters/percentCompleteBarFormatter.ts) `Formatter` for more inspiration.
+If you need to add more complex logic to a `Formatter`, you can take a look at the [percentCompleteBar](/ghiscoding/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/formatters/percentCompleteBarFormatter.ts) `Formatter` for more inspiration.
 
 ## Common Formatter Options
 You can set some defined common Formatter Options in your Grid Options through the `formatterOptions` in the Grid Options (locally or globally) as seen below, and/or independently through the column definition `params` (the option names are the same in both locations)
@@ -279,9 +279,9 @@ export class ColumnDefinitionsService {
 A **Better Solution** is to use Custom Formatters **as much as possible** because using an Angular Components with `asyncPostRender` are **SLOW** (you are warned). They are slow because they require a full cycle, cannot be cached and are rendered **after** each rows are rendered (because of their asynchronous nature), while Custom Formatters are rendered at the same time as the row itself since they are synchronous in nature. 
 
 ##### Examples
-- [Example 22](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/angular-components) | [Component](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-angular.component.ts#L155) | [animated gif](https://user-images.githubusercontent.com/643976/53061045-87346580-348a-11e9-95f3-dfe33be6e966.gif)
+- [Example 22](https://ghiscoding.github.io/Angular-Slickgrid/#/angular-components) | [Component](/ghiscoding/angular-slickgrid/blob/master/src/app/examples/grid-angular.component.ts#L155) | [animated gif](https://user-images.githubusercontent.com/643976/53061045-87346580-348a-11e9-95f3-dfe33be6e966.gif)
 
 In the [animated gif](https://user-images.githubusercontent.com/643976/53061045-87346580-348a-11e9-95f3-dfe33be6e966.gif), you can see the 3rd column is using `asyncPostRender` and before it gets rendered we show 3 dots (...), and if you look carefully you can see them being rendered before the actual result, it's short but it is visible. 
 
 ## UI Sample
-![Default Slickgrid Example](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/screenshots/formatters.png)
+![Default Slickgrid Example](https://github.com/ghiscoding/angular-slickgrid/blob/master/screenshots/formatters.png)

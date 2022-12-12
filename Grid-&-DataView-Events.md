@@ -219,4 +219,4 @@ angularGridReady(event: Event) {
 ```
 You can read more on the subject at:
 - Stack Overflow question [Cannot use onAngularGridCreated emitter](https://stackoverflow.com/questions/71156193/cannot-use-onangulargridcreated-emitter/71245004#71245004)
-- Discussion [#815](https://github.com/slickgrid-stellar/angular-slickgrid/discussions/815)
+- Discussion [#815](https://github.com/ghiscoding/angular-slickgrid/discussions/815)

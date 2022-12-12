@@ -10,10 +10,10 @@
 ## Demo
 Look at your developer console before leaving the page
 #### Regular grid
-[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](/ghiscoding/angular-slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
 
 #### with Backend Service
-[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/gridgraphql) / [Demo Component](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-graphql.component.ts)
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/gridgraphql) / [Demo Component](/ghiscoding/angular-slickgrid/blob/master/src/app/examples/grid-graphql.component.ts)
 
 ## Descriptions
 #### Grid State
@@ -61,7 +61,7 @@ export class GridDemoComponent {
 ```
 
 ### Using Grid Presets & Filter SearchTerm(s)
-What happens when we use the grid `presets` and a [Filter Default SearchTerms](/slickgrid-stellar/angular-slickgrid/wiki/Select-Filter#default-search-terms)? In this case, the `presets` will win over filter `searchTerms`. The cascading order of priorities is the following
+What happens when we use the grid `presets` and a [Filter Default SearchTerms](/ghiscoding/angular-slickgrid/wiki/Select-Filter#default-search-terms)? In this case, the `presets` will win over filter `searchTerms`. The cascading order of priorities is the following
 1. Do we have any `presets`? Yes use them, else go to step 2
 2. Do we have any Filter `searchTerms`? Yes use them, else go to step 3
 3. No `presets` and no `searchTerms`, load grid with default grid & column definitions

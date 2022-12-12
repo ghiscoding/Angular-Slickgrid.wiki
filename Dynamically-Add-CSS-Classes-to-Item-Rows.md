@@ -3,7 +3,7 @@
 SlickGrid is very flexible and it allows you to change or add CSS Class(es) dynamically (or on page load) by changing it's `Item Metadata` (see [SlickGrid Wiki - Item Metadata](https://github.com/6pac/SlickGrid/wiki/Providing-data-to-the-grid)). There is also a Stack Overflow [answer](https://stackoverflow.com/a/19985148/1212166), which this code below is based from.
 
 ### Demo
-[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/additem) / [Demo Component](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-additem.component.ts)
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/additem) / [Demo Component](/ghiscoding/angular-slickgrid/blob/master/src/app/examples/grid-additem.component.ts)
 
 ### Dynamically Change CSS Classes
 ##### View

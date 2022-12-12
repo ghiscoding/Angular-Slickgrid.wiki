@@ -1,13 +1,13 @@
 ##### updated doc to `3.x` version
 
 #### Index
-- [Update Filters Dynamically](https://github.com/slickgrid-stellar/angular-slickgrid/wiki/Input-Filter#update-filters-dynamically)
+- [Update Filters Dynamically](https://github.com/ghiscoding/angular-slickgrid/wiki/Input-Filter#update-filters-dynamically)
 
 ### Description
 Some users might want to have 1 main single search for filtering the grid data instead of using multiple column filters. You can see a demo of that below
 
 ### Demo
-[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/autoheight) / [Demo Component](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-autoheight.component.ts#L135)
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/autoheight) / [Demo Component](/ghiscoding/angular-slickgrid/blob/master/src/app/examples/grid-autoheight.component.ts#L135)
 
 ### Code Sample
 #### View

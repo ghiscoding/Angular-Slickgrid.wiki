@@ -1,15 +1,15 @@
 #### index
   - [Editor Options (multipleSelectOption interface)](#editor-options-multipleselectoption-interface)
   - [Complex Object](#complex-object)
-  - [Collection Async Load (same as Select Filter)](/slickgrid-stellar/angular-slickgrid/wiki/Select-Filter#collection-async-load)
+  - [Collection Async Load (same as Select Filter)](/ghiscoding/angular-slickgrid/wiki/Select-Filter#collection-async-load)
   - [Collection Override](#collection-override)
   - [Collection Label Prefix/Suffix](#collection-label-prefixsuffix)
   - [Collection Label Render HTML](#collection-label-render-html)
   - [`multiple-select.js` Options](#multiple-selectjs-options)
-  - See the [Editors - Wiki](/slickgrid-stellar/angular-slickgrid/wiki/Editors) for more general info about Editors (validators, event handlers, ...)
+  - See the [Editors - Wiki](/ghiscoding/angular-slickgrid/wiki/Editors) for more general info about Editors (validators, event handlers, ...)
 
 ## Select Editors
-The library ships with two select editors: [singleSelectEditor](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/editors/singleSelectEditor.ts) and the [multipleSelectEditor](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/editors/multipleSelectEditor.ts). Both support the [multiple-select](/slickgrid-stellar/angular-slickgrid/tree/master/src/assets/lib/multiple-select) library, but fallback to the bootstrap form-control style if you decide to exclude this library from your build. These editors will work with a list of foreign key values (custom structure not supported) and can be displayed properly with the [collectionFormatter](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/formatters/collectionFormatter.ts). [example 3](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/editor) has all the details for you to get started with these editors.
+The library ships with two select editors: [singleSelectEditor](/ghiscoding/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/editors/singleSelectEditor.ts) and the [multipleSelectEditor](/ghiscoding/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/editors/multipleSelectEditor.ts). Both support the [multiple-select](/ghiscoding/angular-slickgrid/tree/master/src/assets/lib/multiple-select) library, but fallback to the bootstrap form-control style if you decide to exclude this library from your build. These editors will work with a list of foreign key values (custom structure not supported) and can be displayed properly with the [collectionFormatter](/ghiscoding/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/formatters/collectionFormatter.ts). [example 3](https://ghiscoding.github.io/Angular-Slickgrid/#/editor) has all the details for you to get started with these editors.
 
 Here's an example with a `collection`, `collectionFilterBy` and `collectionSortBy`
 
@@ -35,7 +35,7 @@ this.columnDefinitions = [
 ```
 
 ### Editor Options (`MultipleSelectOption` interface)
-All the available options that can be provided as `editorOptions` to your column definitions can be found under this [multipleSelectOption interface](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/models/multipleSelectOption.interface.ts) and you should cast your `editorOptions` to that interface to make sure that you use only valid options of the `multiple-select.js` library. 
+All the available options that can be provided as `editorOptions` to your column definitions can be found under this [multipleSelectOption interface](/ghiscoding/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/models/multipleSelectOption.interface.ts) and you should cast your `editorOptions` to that interface to make sure that you use only valid options of the `multiple-select.js` library. 
 
 ```ts
 editor: {

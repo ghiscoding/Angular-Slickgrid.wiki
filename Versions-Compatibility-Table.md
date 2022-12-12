@@ -6,7 +6,7 @@
 
 ---
 
-### Angular-Slickgrid and [Slickgrid-Universal](https://github.com/slickgrid-stellar/slickgrid-universal)
+### Angular-Slickgrid and [Slickgrid-Universal](https://github.com/ghiscoding/slickgrid-universal)
 
 Whenever you want to update your Angular-Slickgrid, you should also **always** update any Slickgrid-Universal package you might have at the same time as your Angular-Slickgrid and you should be fine. If you have problem, below is a list of compatible versions. 
 
@@ -15,14 +15,14 @@ It's not on purpose and I believe the biggest reason is because Angular-Slickgri
 
 | Angular-Slickgrid | Slickgrid-Universal | Angular requirement |
 |-----------------|---------------------| ----------------------|
-|  5.1.3          | [2.1.3](https://github.com/slickgrid-stellar/slickgrid-universal/releases/tag/v2.1.3) | 14+ |
-|  5.1.1          | [2.1.1](https://github.com/slickgrid-stellar/slickgrid-universal/releases/tag/v2.1.1) | 14+ |
-|  5.0.2          | [2.0.0](https://github.com/slickgrid-stellar/slickgrid-universal/releases/tag/v2.0.0) | 14+ |
-|  4.3.1          | [1.4.0](https://github.com/slickgrid-stellar/slickgrid-universal/releases/tag/v1.4.0) | 13+ | 
-|  4.2.7          | [1.3.7](https://github.com/slickgrid-stellar/slickgrid-universal/releases/tag/v1.3.7) | 13+ |
-|  4.1.4          | [1.2.6](https://github.com/slickgrid-stellar/slickgrid-universal/releases/tag/v1.2.6) | 13+ |
-|  4.0.0          | [1.1.1](https://github.com/slickgrid-stellar/slickgrid-universal/releases/tag/v1.1.1) | 13+ |
-|  3.3.2          | [0.19.2](https://github.com/slickgrid-stellar/slickgrid-universal/releases/tag/v0.19.2) | 12+ |
+|  5.1.3          | [2.1.3](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.1.3) | 14+ |
+|  5.1.1          | [2.1.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.1.1) | 14+ |
+|  5.0.2          | [2.0.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.0.0) | 14+ |
+|  4.3.1          | [1.4.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.4.0) | 13+ | 
+|  4.2.7          | [1.3.7](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.3.7) | 13+ |
+|  4.1.4          | [1.2.6](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.2.6) | 13+ |
+|  4.0.0          | [1.1.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.1.1) | 13+ |
+|  3.3.2          | [0.19.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v0.19.2) | 12+ |
 
 ### ngx-translate Compatibility
 
@@ -38,7 +38,7 @@ If you are facing any issues with `ngx-translate` library while building your An
 ---
 
 ### Build Warnings (Angular 8+)
-You might get warnings about SlickGrid while doing a production build, most of them are fine and the best way to fix them, is to simply remove/ignore the warnings, all you have to do is to add a file named `ngcc.config.js` in your project root (same location as the `angular.json` file) with the following content (you can also see this [commit](https://github.com/slickgrid-stellar/angular-slickgrid-demos/commit/1fe8092bcd2e99ede5ab048f4a7ebe6254e4bee0) which fixes the Angular-Slickgrid-Demos prod build):
+You might get warnings about SlickGrid while doing a production build, most of them are fine and the best way to fix them, is to simply remove/ignore the warnings, all you have to do is to add a file named `ngcc.config.js` in your project root (same location as the `angular.json` file) with the following content (you can also see this [commit](https://github.com/ghiscoding/angular-slickgrid-demos/commit/1fe8092bcd2e99ede5ab048f4a7ebe6254e4bee0) which fixes the Angular-Slickgrid-Demos prod build):
 ```js
 module.exports = {
   packages: {

@@ -2,10 +2,10 @@
 We use `ngx-translate` because the `i18n` from Angular core is yet to support dynamic translation (without reloading the page) which is a must for our project. However it is ~~suppose to land in Angular `6.x`~~ (still postponed) as the `ngx-translate` author wrote [here](https://github.com/ngx-translate/core/issues/495#issuecomment-325570932), he is also 1 of the guy working on implementing it in the Angular core. When the `i18n` Service supports dynamic translation, I will revisit this implementation but in the mean time we will stick with `ngx-translate`.
 
 ### Demo
-[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/localization) / [Demo Component](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-localization.component.ts) / [Translation Files](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/assets/i18n)
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/localization) / [Demo Component](/ghiscoding/angular-slickgrid/blob/master/src/app/examples/grid-localization.component.ts) / [Translation Files](https://github.com/ghiscoding/angular-slickgrid/blob/master/src/assets/i18n)
 
 #### ngx-translate setup
-[Demo Component](/slickgrid-stellar/angular-slickgrid-bs4-demo/tree/master/src/app)
+[Demo Component](/ghiscoding/angular-slickgrid-bs4-demo/tree/master/src/app)
 
 ### Angular Versions
 ##### Angular 7
@@ -22,7 +22,7 @@ npm install @ngx-translate/http-loader@2.0.0 # change to the version that works 
 ~#### If you are only using 1 locale, you still need to import/configure `ngx-translate` to use `Angular-Slickgrid`~
 ~Since `ngx-translate` is now a dependency of `Angular-Slickgrid`, you will need to add `ngx-translate` to your bundle and import/configure it in your App Module. The minimum setup is the following:~
 
-Actually, this is no longer true, if you use only 1 locale, you can now disregard `ngx-translate` completely, head over to the new [Wiki - Providing Custom Locale](/slickgrid-stellar/angular-slickgrid/wiki/Localization-with-Custom-Locales). But if you still wish to install the minimum installation to get `ngx-translate` then continue the reading.
+Actually, this is no longer true, if you use only 1 locale, you can now disregard `ngx-translate` completely, head over to the new [Wiki - Providing Custom Locale](/ghiscoding/angular-slickgrid/wiki/Localization-with-Custom-Locales). But if you still wish to install the minimum installation to get `ngx-translate` then continue the reading.
 
 ##### Install NPM package
 ```javascript
@@ -145,7 +145,7 @@ The final step is that you need the actual translations. Note that `ngx-translat
 ```javascript
 "copy:i18n": "cross-env copyfiles -f node_modules/angular-slickgrid/i18n/*.json src/assets/i18n"
 ```
-If you want to manually re-create the translation in your own files, the list of translations that you will need are displayed in the [asset i18n](https://github.com/slickgrid-stellar/angular-slickgrid/tree/master/src/assets/i18n) translation folder (from that file, you need all translations shown before the 'BILLING', the next few ones are for the demo page only)
+If you want to manually re-create the translation in your own files, the list of translations that you will need are displayed in the [asset i18n](https://github.com/ghiscoding/angular-slickgrid/tree/master/src/assets/i18n) translation folder (from that file, you need all translations shown before the 'BILLING', the next few ones are for the demo page only)
 
 ### Date Picker - Flatpickr Localization
 In order to use different locale, you will have to import whichever Flatpickr locale you need. The best place to do these imports is in your App Module so it's global and you do it only once.

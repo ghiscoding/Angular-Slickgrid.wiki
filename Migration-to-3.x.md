@@ -1,17 +1,17 @@
 Before you start, make sure that you don't have any console log warnings (most of the deprecated code from `2.x` were already displaying some console warnings to advise you of what's being removed). So it will be easier to fix the console warnings first, then move on to the list of changes below.
 
-**NOTE:** Last Angular-Slickgrid 3.x version is [v3.3.2](https://github.com/slickgrid-stellar/angular-slickgrid/releases/tag/v3.3.2) and is compatible **only** with Slickgrid-Universal [v0.19.2](https://github.com/slickgrid-stellar/slickgrid-universal/releases/tag/v0.19.2) 
-- Slickgrid-Universal 1.x versions only works with Angular-Slickgrid 4.x ([Migration Guide 4.x](/slickgrid-stellar/angular-slickgrid/wiki/Migration-to-4.x))
+**NOTE:** Last Angular-Slickgrid 3.x version is [v3.3.2](https://github.com/ghiscoding/angular-slickgrid/releases/tag/v3.3.2) and is compatible **only** with Slickgrid-Universal [v0.19.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v0.19.2) 
+- Slickgrid-Universal 1.x versions only works with Angular-Slickgrid 4.x ([Migration Guide 4.x](/ghiscoding/angular-slickgrid/wiki/Migration-to-4.x))
 
 ## Biggest Breaking Changes
-1. Export to File & Export to Excel are now decoupled and opt-in (see [Export Services](/slickgrid-stellar/angular-slickgrid/wiki/Migration-to-3.x#export-services) below)
+1. Export to File & Export to Excel are now decoupled and opt-in (see [Export Services](/ghiscoding/angular-slickgrid/wiki/Migration-to-3.x#export-services) below)
    - since both exports are opt-in, they are now also both disabled by default 
-2. Backend Service APIs are now decoupled and opt-in (see [Backend Service API](/slickgrid-stellar/angular-slickgrid/wiki/Migration-to-3.x#backend-service-apis) below)
+2. Backend Service APIs are now decoupled and opt-in (see [Backend Service API](/ghiscoding/angular-slickgrid/wiki/Migration-to-3.x#backend-service-apis) below)
 3. Remove `sg` event name prefix (in other words `(sgOnBeforeEditCell)` becomes `(onBeforeEditCell)`)
-   - You can however put them back, in your grid options, to avoid having a lot of refactoring (see [Grid Events](https://github.com/slickgrid-stellar/angular-slickgrid/wiki/Migration-to-3.x#grid-events) below)
-4. Event Emitters are replaced with Custom Events (see [Event Emitters](/slickgrid-stellar/angular-slickgrid/wiki/Migration-to-3.x#event-emitters-are-replaced-with-custom-events-event-data-accessibility-also-changes) below)
+   - You can however put them back, in your grid options, to avoid having a lot of refactoring (see [Grid Events](https://github.com/ghiscoding/angular-slickgrid/wiki/Migration-to-3.x#grid-events) below)
+4. Event Emitters are replaced with Custom Events (see [Event Emitters](/ghiscoding/angular-slickgrid/wiki/Migration-to-3.x#event-emitters-are-replaced-with-custom-events-event-data-accessibility-also-changes) below)
    - the optional data, when provided, must now be accessed via `($event.detail)` instead of previously `($event)`
-5. Styling (css/sass) main files are now under the `@slickgrid-universal/common` monorepo (see [Stylings](https://github.com/slickgrid-stellar/angular-slickgrid/wiki/Migration-to-3.x#stylings) below)
+5. Styling (css/sass) main files are now under the `@slickgrid-universal/common` monorepo (see [Stylings](https://github.com/ghiscoding/angular-slickgrid/wiki/Migration-to-3.x#stylings) below)
 6. RxJS 7 is now the minimum version
    - the biggest change that I saw so far was the [`toPromise` deprecation](https://rxjs.dev/deprecations/to-promise) and that was easy enough to replace with `firstValueFrom`
 
@@ -53,7 +53,7 @@ You will have to update the lib path in your `angular.json`, simply update the p
 ],
 ```
 ##### Allowed CommonJS Dependencies (`angular.json`)
-You also need to modify the `allowedCommonJsDependencies` option include `assign-deep`, `jquery-ui` (and `stream` for WebPack 5) while `angular-slickgrid` itself can be removed, so your updated option should be (for a full sample, take a look at this [angular.json](https://github.com/slickgrid-stellar/angular-slickgrid-demos/blob/master/bootstrap5-demo-with-translate/angular.json#L20) from 1 of the demo)
+You also need to modify the `allowedCommonJsDependencies` option include `assign-deep`, `jquery-ui` (and `stream` for WebPack 5) while `angular-slickgrid` itself can be removed, so your updated option should be (for a full sample, take a look at this [angular.json](https://github.com/ghiscoding/angular-slickgrid-demos/blob/master/bootstrap5-demo-with-translate/angular.json#L20) from 1 of the demo)
 ```diff
 "allowedCommonJsDependencies": [
 +  "assign-deep",
@@ -62,7 +62,7 @@ You also need to modify the `allowedCommonJsDependencies` option include `assign
 +  "stream"
 ]
 ```
-and you should also update/create the `ngcc.config.js` in the root of your project (or copy the code live [demo](https://github.com/slickgrid-stellar/angular-slickgrid-demos/blob/master/bootstrap5-demo-with-translate/ngcc.config.js))
+and you should also update/create the `ngcc.config.js` in the root of your project (or copy the code live [demo](https://github.com/ghiscoding/angular-slickgrid-demos/blob/master/bootstrap5-demo-with-translate/ngcc.config.js))
 ```diff
 module.exports = {
   packages: {

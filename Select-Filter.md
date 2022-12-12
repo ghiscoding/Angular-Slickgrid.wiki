@@ -20,8 +20,8 @@
    - [Display shorter selected label text](#display-shorter-selected-label-text)
 - [Query against a different field](#query-against-another-field-property)
 - [UI Sample](#ui-sample-1)
-- [Filter Complex Object](https://github.com/slickgrid-stellar/angular-slickgrid/wiki/Input-Filter#filter-complex-object)
-- [Update Filters Dynamically](/slickgrid-stellar/angular-slickgrid/wiki/Input-Filter#update-filters-dynamically)
+- [Filter Complex Object](https://github.com/ghiscoding/angular-slickgrid/wiki/Input-Filter#filter-complex-object)
+- [Update Filters Dynamically](/ghiscoding/angular-slickgrid/wiki/Input-Filter#update-filters-dynamically)
 
 ### Description
 Multiple Select (dropdown) filter is useful when we want to filter the grid 1 or more search term value.
@@ -30,10 +30,10 @@ Multiple Select (dropdown) filter is useful when we want to filter the grid 1 or
 For this filter to work you will need to add [Multiple-Select.js](http://wenzhixin.net.cn/p/multiple-select) to your `angular-cli.json` file, however this is a customized version of the original (thought all the original [lib options](http://wenzhixin.net.cn/p/multiple-select/docs/) are available so you can still consult the original site for all options). See [Multiple-Select.js Options](#multiple-selectjs-options) down below for more info.
 
 ### Demo
-[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/clientside) / [Demo Component](https://github.com/ghiscoding/angular-slickgrid/blob/master/src/app/examples/grid-clientside.component.ts)
 
 ##### Demo with Localization 
-[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/localization) / [Demo Component](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/localization) / [Demo Component](https://github.com/ghiscoding/angular-slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
 
 ##### UI Sample
 Scroll down below to see the [UI Print Screens](#ui-sample-1)
@@ -48,7 +48,7 @@ There are 3 types of select filter
   - this one is less recommended, it is a simple and plain select dropdown. There are no styling applied and will be different in every browser. If you want a more consistent visual UI, it's suggested to use the other 2 filters (`multipleSelect` or `singleSelect`)
 
 ### SASS Styling
-You can change the `multipleSelect` and `singleSelect` styling with SASS [variables](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/_variables.scss#L124) for styling. For more info on how to use SASS in your project, read the [Wiki - Styling](https://github.com/slickgrid-stellar/angular-slickgrid/wiki/Styling)
+You can change the `multipleSelect` and `singleSelect` styling with SASS [variables](https://github.com/ghiscoding/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/_variables.scss#L124) for styling. For more info on how to use SASS in your project, read the [Wiki - Styling](https://github.com/ghiscoding/angular-slickgrid/wiki/Styling)
 
 ### How to use Select Filter
 Simply set the flag `filterable` to True and and enable the filters in the Grid Options. Here is an example with a full column definition: 
@@ -86,10 +86,10 @@ If you want to load the grid with certain default filter(s), you can use the fol
 - `searchTerms` (array of values)
 
 #### Note
-Even though the option of `searchTerms` it is much better to use the more powerful `presets` grid options, please refer to the [Grid State & Presets](/slickgrid-stellar/angular-slickgrid/wiki/Grid-State-&-Preset#grid-presets) for more info.
+Even though the option of `searchTerms` it is much better to use the more powerful `presets` grid options, please refer to the [Grid State & Presets](/ghiscoding/angular-slickgrid/wiki/Grid-State-&-Preset#grid-presets) for more info.
 
 **NOTE**
-If you also have `presets` in the grid options, then your `searchTerms` will be ignored completely (even if it's a different column) since `presets` have higher priority over `searchTerms`. See [Grid State & Grid Presets](/slickgrid-stellar/angular-slickgrid/wiki/Grid-State-&-Preset) from more info.
+If you also have `presets` in the grid options, then your `searchTerms` will be ignored completely (even if it's a different column) since `presets` have higher priority over `searchTerms`. See [Grid State & Grid Presets](/ghiscoding/angular-slickgrid/wiki/Grid-State-&-Preset) from more info.
 
 #### Sample
 ```ts
@@ -464,7 +464,7 @@ If you want to modify the `collection` afterward (can be `collection` or even `c
 
 For conveniences, we will use the `collectionAsync` property for that behavior (every Filter that support `collection` automatically have this `Subject` assigned as `collectionAsync`). So you will need to find the associated `column` which has the `collectionAsync` attached to it. 
 
-_For a live demo, visit [Example 3](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/editor) and click on "Add Item" button, then open the "Prerequisites" Filter and you will see the collection includes the newly added Task._
+_For a live demo, visit [Example 3](https://ghiscoding.github.io/Angular-Slickgrid/#/editor) and click on "Add Item" button, then open the "Prerequisites" Filter and you will see the collection includes the newly added Task._
 
 For example
 ```ts
@@ -503,7 +503,7 @@ For example
 **Note:** to my knowledge, Angular 4+ does not seem to support collection observers, unless someone knows how to do it without a `Subject` please reach out. 
 
 ### Filter Options (`MultipleSelectOption` interface)
-All the available options that can be provided as `filterOptions` to your column definitions can be found under this [multipleSelectOption interface](/slickgrid-stellar/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/models/multipleSelectOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the `multiple-select.js` library. 
+All the available options that can be provided as `filterOptions` to your column definitions can be found under this [multipleSelectOption interface](/ghiscoding/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/models/multipleSelectOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the `multiple-select.js` library. 
 
 ```ts
 filter: {
@@ -630,12 +630,12 @@ this.columnDefinitions = [
 
 ### UI Sample
 ##### Filters.multipleSelect
-![Multiple-Select](/slickgrid-stellar/angular-slickgrid/blob/master/screenshots/multipleSelectFilter.png)
+![Multiple-Select](/ghiscoding/angular-slickgrid/blob/master/screenshots/multipleSelectFilter.png)
 
 ##### Filters.singleSelect
-![Single-Select](/slickgrid-stellar/angular-slickgrid/blob/master/screenshots/singleFilter.png)
+![Single-Select](/ghiscoding/angular-slickgrid/blob/master/screenshots/singleFilter.png)
 
 ##### Filters.select (regular dropdown select)
 This one is less recommended, it is a plain and simple select dropdown. Depending on your browser, the styling is expected to be different. If you want a more consistent styling, then it's suggested to use the other 2 filters (`multipleSelect` or `singleSelect`)
 
-![Select](/slickgrid-stellar/angular-slickgrid/blob/master/screenshots/selectFilter.png)
+![Select](/ghiscoding/angular-slickgrid/blob/master/screenshots/selectFilter.png)

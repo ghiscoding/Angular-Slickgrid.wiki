@@ -1,6 +1,6 @@
 #### Index
-- [Row Selection](/slickgrid-stellar/angular-slickgrid/wiki/SlickGrid-Controls-%26-Plugins/_edit#row-selection)
-- [Register a Plugin](/slickgrid-stellar/angular-slickgrid/wiki/SlickGrid-Controls-&-Plugins#register-a-plugin)
+- [Row Selection](/ghiscoding/angular-slickgrid/wiki/SlickGrid-Controls-%26-Plugins/_edit#row-selection)
+- [Register a Plugin](/ghiscoding/angular-slickgrid/wiki/SlickGrid-Controls-&-Plugins#register-a-plugin)
 
 #### Event
 You can `subscribe` to a SlickGrid Event (not an `Observable`) named `onSelectedRowsChanged` and hook a callback function to it. 
@@ -10,7 +10,7 @@ grid.onSelectedRowsChanged.subscribe((e, args) => {
   console.log('onSelectedRowsChanged', args);
 });
 ```
-Refer to the [Wiki - Grid On Events](https://github.com/slickgrid-stellar/angular-slickgrid/wiki/Grid-&-DataView-Events) to know how to connect an Event.
+Refer to the [Wiki - Grid On Events](https://github.com/ghiscoding/angular-slickgrid/wiki/Grid-&-DataView-Events) to know how to connect an Event.
 
 ## Register a Plugin
 You can register a Plugin or multiple Plugins by calling `registerPlugins` from the Grid Options. The property accept a single Plugin or an array of Plugins.

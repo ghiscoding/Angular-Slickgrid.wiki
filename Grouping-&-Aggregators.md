@@ -13,10 +13,10 @@
 
 ## Demo
 ##### Regular Grouping
-[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/grouping) / [Demo Component](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-grouping.component.ts)
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/grouping) / [Demo Component](https://github.com/ghiscoding/angular-slickgrid/blob/master/src/app/examples/grid-grouping.component.ts)
 
 ##### Draggable Grouping
-[Demo Page](https://slickgrid-stellar.github.io/Angular-Slickgrid/#/draggrouping) / [Demo Component](https://github.com/slickgrid-stellar/angular-slickgrid/blob/master/src/app/examples/grid-draggrouping.component.ts)
+[Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/draggrouping) / [Demo Component](https://github.com/ghiscoding/angular-slickgrid/blob/master/src/app/examples/grid-draggrouping.component.ts)
 
 
 ### Description
@@ -210,4 +210,4 @@ $group-totals-formatter-bgcolor:        white;
 $group-totals-formatter-font-size:      14px;
 ```
 
-For more info on SASS styling and variables, please read the [Wiki - SASS Styling](/slickgrid-stellar/angular-slickgrid/wiki/Styling),
+For more info on SASS styling and variables, please read the [Wiki - SASS Styling](/ghiscoding/angular-slickgrid/wiki/Styling),
