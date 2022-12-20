@@ -1,5 +1,3 @@
-##### updated doc to `3.x` version
-
 #### index
 - [Grid Options](#grid-options)
 - [Column Definition & Options](#column-definition-and-options)
