@@ -248,8 +248,7 @@ You can customize the cell styling via `excelExportOptions` and `groupTotalsExce
 
 Please note the following 
 - styling are applied on the entire column (not by cell).
-- styling will override any format that might have been detected 
-- only works when `exportWithExcelFormat` is enabled (which is enabled by default in the global grid options)
+- custom styling will override any format that might have been detected 
 
 ##### ViewModel
 ```ts
@@ -298,39 +297,6 @@ this.gridOptions = {
   },
   registerExternalResources: [new ExcelExportService()],
 };
-```
-
-##### Cell Value Parser 
-This is not recommended but if you have no other ways, you can also provide a cell value parser function callback to override what the system detected.
-
-```ts
-this.columnDefinitions = [
-  {
-    id: 'cost', name: 'Cost', field: 'cost', width: 80,
-    type: FieldType.number,
-    formatter: Formatters.currency,
-    groupTotalsFormatter: GroupTotalFormatters.sumTotalsCurrency,
-    params: { displayNegativeNumberWithParentheses: true, currencyPrefix: '€', groupFormatterCurrencyPrefix: '€', minDecimal: 2, maxDecimal: 4, groupFormatterPrefix: '<b>Total</b>: ' },
-    excelExportOptions: {
-      valueParserCallback: (data, col, excelFormatterId, excelStylesheet) => {
-        // when returned as string, it will skip Excel style format
-        return `Total: ${data}`; 
-
-        // to keep Excel style format, you can use detected "excelFormatterId" OR use "excelStylesheet.createFormat()"
-        return {
-          value: isNaN(data as number) ? data : +data,
-          metadata: { style: excelFormatterId } // the excelFormatterId was created internally from the custom format 
-        };
-      }
-    },
-    groupTotalsExcelExportOptions: {
-      valueParserCallback: (totals, columnDef) => {
-        const groupType = 'sum';
-        const fieldName = columnDef.field;
-        return totals[groupType][fieldName];
-    },
-  }
-];
 ```
 
 ##### Export Preview
