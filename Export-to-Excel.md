@@ -18,6 +18,9 @@ Side note, the idea of how to implement it comes from the AngularJS [UI-Grid Exp
 ### Demo
 [Demo Page](https://ghiscoding.github.io/Angular-Slickgrid/#/localization) / [Demo Component](/ghiscoding/angular-slickgrid/blob/master/src/app/examples/grid-localization.component.ts)
 
+##### with Excel Custom Styling
+[Demo page](https://ghiscoding.github.io/Angular-Slickgrid/#/grouping) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-grouping.component.ts)
+
 ### Grid Menu (hamburger menu)
 The Grid Menu already has the "Export to Excel" enabled by default, so you will see it automatically in your Grid Menu. You still have the options to show/hide from the Grid Menu if you wish
 - `hideExportExcelCommand` false by default, so it's optional
@@ -249,6 +252,9 @@ You can customize the cell styling via `excelExportOptions` and `groupTotalsExce
 Please note the following 
 - styling are applied on the entire column (not by cell).
 - custom styling will override any format that might have been detected 
+
+##### Demo with Excel Custom Styling
+[Demo page](https://ghiscoding.github.io/Angular-Slickgrid/#/grouping) / [Demo Component](https://github.com/ghiscoding/Angular-Slickgrid/blob/master/src/app/examples/grid-grouping.component.ts)
 
 ##### ViewModel
 ```ts
