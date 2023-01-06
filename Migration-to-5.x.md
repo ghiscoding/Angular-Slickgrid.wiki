@@ -54,6 +54,18 @@ this.gridOptions = {
   },
 ```
 
+### Slickgrid-Universal
+If you use any of the Slickgrid-Universal extra dependencies then make sure to upgrade them to `2.0.0` so that they work with Aurelia-Slickgrid `5.0.0`
+
+```diff
+  "dependencies": {
+-   "@slickgrid-universal/excel-export": "^1.4.0",
++   "@slickgrid-universal/excel-export": "^2.0.0",
+-   "angular-slickgrid": "^4.3.4",
++   "angular-slickgrid": "^5.0.0",
+}
+```
+
 ### `angular.json` config
 Since we dropped jQueryUI, you then need to remove it from your `angular.json` and anywhere else that might reference it, but you also need to add SortableJS 
 
@@ -81,18 +93,6 @@ Since we dropped jQueryUI, you then need to remove it from your `angular.json` a
          "node_modules/multiple-select-modified/src/multiple-select.js",
 +        "node_modules/sortablejs/Sortable.min.js"
      ],
-
-### Text Export Service
-
-Here's an example of the code change that you need to do
-```diff
-this.gridOptions = {
-- enableExport: true,
-- exportOptions: {
-+ enableTextExport: true,
-+ textExportOptions: {
-    sanitizeDataExport: true
-  },
 ```
 
 ### Replaced JqueryUI Autocomplete with [Kraaden Autocomplete](https://github.com/kraaden/autocomplete)
