@@ -19,9 +19,9 @@ This new release is rather small for the developer, but a lot have changed inter
 2. `BsDropdownService` was also removed, the alternative is simply to use the built-in [Cell Menu](/ghiscoding/angular-slickgrid/wiki/Cell-Menu)
 
 ### @deprecated Code
-##### Text Export Service
-- `exportOptions` was renamed to `textExportOptions`
+##### Text Export Service (see [code change](#text-export-service) sample below)
 - `enableExport` was renamed to `enableTextExport`
+- `exportOptions` was renamed to `textExportOptions`
 
 ##### SASS - Autocomplete 
 Since we replaced the jQueryUI Autocomplete with the 3rd party lib [Kraaden Autocomplete](https://github.com/kraaden/autocomplete) (see below), there are a few SASS/CSS variables that we no longer need and were removed.
