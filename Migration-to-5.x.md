@@ -41,6 +41,19 @@ Since we replaced the jQueryUI Autocomplete with the 3rd party lib [Kraaden Auto
 
 ## Changes
 
+### Text Export Service
+
+Here's an example of the code change that you need to do
+```diff
+this.gridOptions = {
+- enableExport: true,
+- exportOptions: {
++ enableTextExport: true,
++ textExportOptions: {
+    sanitizeDataExport: true
+  },
+```
+
 ### `angular.json` config
 Since we dropped jQueryUI, you then need to remove it from your `angular.json` and anywhere else that might reference it, but you also need to add SortableJS 
 
