@@ -109,7 +109,7 @@ editor: {
 You could also use external 3rd party Web API (can be JSONP query or regular JSON). This will make a much shorter result since it will only return a small subset of what will be displayed in the AutoComplete Editor or Filter. For example, we could use GeoBytes which provide a JSONP Query API for the cities of the world, you can imagine the entire list of cities would be way too big to download locally, so this is why we use such API.
 
 ### Remote API (basic)
-The basic functionality will use built-in jQuery UI styling that is to display a label/value pair item result.
+The basic functionality will use built-in styling that is to display a label/value pair item result.
 
 ##### Component
 ```javascript
@@ -456,7 +456,7 @@ this.columnDefinitions = [
 ```
 
 ## Animated Gif Demo
-### Basic (default jQuery UI layout)
+### Basic (default layout)
 ![](https://user-images.githubusercontent.com/643976/50624023-d5e16c80-0ee9-11e9-809c-f98967953ba4.gif)
 
 ### with `twoRows` custom layout (without optional left icon)
