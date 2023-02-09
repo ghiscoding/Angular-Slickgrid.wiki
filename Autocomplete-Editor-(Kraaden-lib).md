@@ -6,8 +6,7 @@
 - [Using Remote API](#using-external-remote-api)
   - [Basic Usage](#remote-api-basic)
   - [Basic Usage with Object Result (**preferred way**)](#remote-api-basic-with-object-result)
-  - [with `renderItem` + custom Layout (`twoRows` or `fourCorners`)](#remote-api-with-renderitem--custom-layout-tworows-or-fourcorners)
-  - [with jQueryUI `_renderItem` callback + custom Layout (`twoRows` or `fourCorners`)](#remote-api-with-jquery-ui-_renderitem-callback--custom-layout-tworows-or-fourcorners)
+  - [with `renderItem` + custom Layout (`twoRows` or `fourCorners`)](#remote-api-renderitem-callback--custom-layout-tworows-or-fourcorners)
   - [Custom Styling - SASS variables](/ghiscoding/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/_variables.scss#L138)
 - [Force User Input](#autocomplete---force-user-input)
 - [How to change drop container dimensions?](#how-to-change-drop-container-dimensions)
@@ -177,74 +176,12 @@ this.columnDefinitions = [
     ];
 ```
 
-### Remote API with `renderItem` + custom layout (`twoRows` or `fourCorners`)
-#### See animated gif ([twoRows](/ghiscoding/slickgrid-universal/wiki/AutoComplete-Editor#with-tworows-custom-layout-without-optional-left-icon) or [fourCorners](/ghiscoding/slickgrid-universal/wiki/AutoComplete-Editor#with-fourcorners-custom-layout-with-extra-optional-left-icon))
-The lib comes with 2 built-in custom layouts, these 2 layouts also have SASS variables if anyone wants to style it differently. When using the `renderItem`, it will require the user to provide a `layout` (2 possible options `twoRows` or `fourCorners`) and also a `templateCallback` that will be executed when rendering the AutoComplete Search List Item. For example:
+### Remote API `renderItem` callback + custom layout (`twoRows` or `fourCorners`)
+#### See animated gif ([twoRows](#with-tworows-custom-layout-without-optional-left-icon) or [fourCorners](#with-fourcorners-custom-layout-with-extra-optional-left-icon))
+The previous example can also be written using the `renderItem` callback and adding `classes`, this is actually what Slickgrid-Universal does internally, you can do it yourself if you wish to have more control on the render callback result. 
 
 ##### Component
-```javascript
-export class GridBasicComponent {
-  columnDefinitions: Column[];
-  gridOptions: GridOption;
-  dataset: any[];
-
-  initializeGrid() {
-      // your columns definition
-    this.columnDefinitions = [
-      {
-        id: 'product', name: 'Product', field: 'product',
-        filterable: true,
-        minWidth: 100,
-        editor: {
-          model: Editors.autocompleter,
-          alwaysSaveOnEnterKey: true,
-          customStructure: {
-            label: 'itemName',
-            value: 'id'
-          },
-          editorOptions: {
-            showOnFocus: true,
-            minLength: 1,
-            fetch: (searchText, updateCallback) => {
-              yourAsyncApiCall(searchText) // typically you'll want to return no more than 10 results
-                 .then(result => updateCallback((results.length > 0) ? results : [{ label: 'No match found.', value: '' }]); })
-                 .catch(error => console.log('Error:', error);
-            },
-            renderItem: {
-              layout: 'twoRows',
-              templateCallback: (item: any) => `<div class="autocomplete-container-list">
-                <div class="autocomplete-left">
-                  <span class="mdi ${item.icon} mdi-26px"></span>
-                </div>
-                <div>
-                  <span class="autocomplete-top-left">
-                    <span class="mdi ${item.itemTypeName === 'I' ? 'mdi-information-outline' : 'mdi-content-copy'} mdi-14px"></span>
-                    ${item.itemName}
-                  </span>
-                <div>
-              </div>
-              <div>
-                <div class="autocomplete-bottom-left">${item.itemNameTranslated}</div>
-              </div>`,
-            },
-          } as AutocompleterOption,
-        },
-      }
-    ];
-
-    this.gridOptions = {
-      // your grid options config
-    }
-  }
-}
-```
-
-### Remote API with jQuery UI `_renderItem` callback + custom layout (`twoRows` or `fourCorners`)
-#### See animated gif ([twoRows](/ghiscoding/slickgrid-universal/wiki/AutoComplete-Editor#with-tworows-custom-layout-without-optional-left-icon) or [fourCorners](/ghiscoding/slickgrid-universal/wiki/AutoComplete-Editor#with-fourcorners-custom-layout-with-extra-optional-left-icon))
-The previous example can also be written using the jQuery UI `_renderItem` callback and adding `classes`, this is actually what Slickgrid-Universal does internally, you can do it yourself if you wish to have more control on the render callback result. 
-
-##### Component
-```javascript
+```typescript
 export class GridBasicComponent {
   columnDefinitions: Column[];
   gridOptions: GridOption;
@@ -296,28 +233,26 @@ export class GridBasicComponent {
             },
           } as AutocompleterOption,
           callbacks: {
-             // callback on the jQuery UI AutoComplete on the instance, example from https://jqueryui.com/autocomplete/#custom-data
-             _renderItem: (ul: HTMLElement, item: any) => {
-                const template = `<div class="autocomplete-container-list">
-                      <div class="autocomplete-left">
-                        <!--<img src="http://i.stack.imgur.com/pC1Tv.jpg" width="50" />-->
-                        <span class="mdi ${item.icon} mdi-26px"></span>
-                      </div>
-                      <div>
-                        <span class="autocomplete-top-left">
-                          <span class="mdi ${item.itemTypeName === 'I' ? 'mdi-information-outline' : 'mdi-content-copy'} mdi-14px"></span>
-                          ${item.itemName}
-                        </span>
-                      <div>
+             // callback on the AutoComplete on the instance
+             renderItem: {
+                templateCallback: (item: any) => {
+                  return `<div class="autocomplete-container-list">
+                    <div class="autocomplete-left">
+                      <!--<img src="http://i.stack.imgur.com/pC1Tv.jpg" width="50" />-->
+                      <span class="mdi ${item.icon} mdi-26px"></span>
                     </div>
                     <div>
-                      <div class="autocomplete-bottom-left">${item.itemNameTranslated}</div>
-                    </div>`;
-
-                return $('<li></li>')
-                  .data('item.autocomplete', item)
-                  .append(template)
-                  .appendTo(ul);
+                      <span class="autocomplete-top-left">
+                        <span class="mdi ${item.itemTypeName === 'I' ? 'mdi-information-outline' : 'mdi-content-copy'} mdi-14px"></span>
+                        ${item.itemName}
+                      </span>
+                      <span class="autocomplete-top-right">${formatNumber(item.listPrice, 2, 2, false, '$')}</span>
+                    <div>
+                  </div>
+                  <div>
+                    <div class="autocomplete-bottom-left">${item.itemNameTranslated}</div>
+                    <span class="autocomplete-bottom-right">Type: <b>${item.itemTypeName === 'I' ? 'Item' : item.itemTypeName === 'C' ? 'PdCat' : 'Cat'}</b></span>
+                  </div>`;
               }
           },
         },
@@ -329,6 +264,126 @@ export class GridBasicComponent {
     }
   }
 }
+```
+
+#### with JSONP
+Example from an external remote API (geobytes) returning a JSONP response. 
+
+##### Component
+```javascript
+export class GridBasicComponent {
+  columnDefinitions: Column[];
+  gridOptions: GridOption;
+  dataset: any[];
+
+  attached(): void {
+      // your columns definition
+    this.columnDefinitions = [
+      {
+        id: 'cityOfOrigin', name: 'City of Origin', field: 'cityOfOrigin',
+        filterable: true,
+        minWidth: 100,
+        editor: {
+          model: Editors.autocompleter,
+          placeholder: 'search city', //  you can provide an optional placeholder to help your users
+
+          // use your own autocomplete options, instead of $.ajax, use http
+          // here we use $.ajax just because I'm not sure how to configure http with JSONP and CORS
+          editorOptions: {
+            minLength: 3, // minimum count of character that the user needs to type before it queries to the remote
+            fetch: (searchText, updateCallback) => {
+              $.ajax({
+                url: 'http://gd.geobytes.com/AutoCompleteCity',
+                dataType: 'jsonp',
+                data: {
+                  q: searchText // geobytes requires a query with "q" queryParam representing the chars typed (e.g.:  gd.geobytes.com/AutoCompleteCity?q=van
+                },
+                success: (data) => updateCallback(data)
+              });
+            }
+          },
+        },
+        filter: {
+          model: Editors.autocompleter,
+          // placeholder: '&#128269; search city', // &#128269; is a search icon, this provide an option placeholder
+
+          // use your own autocomplete options, instead of $.ajax, use http
+          // here we use $.ajax just because I'm not sure how to configure http with JSONP and CORS
+          editorOptions: {
+            minLength: 3, // minimum count of character that the user needs to type before it queries to the remote
+            fetch: (searchText, updateCallback) => {
+              $.ajax({
+                url: 'http://gd.geobytes.com/AutoCompleteCity',
+                dataType: 'jsonp',
+                data: {
+                  q: searchText
+                },
+                success: (data) => {
+                  updateCallback(data);
+                }
+              });
+            }
+          },
+        }
+      }
+    ];
+
+    this.gridOptions = {
+      // your grid options config
+    }
+  }
+}
+```
+
+## Autocomplete - force user input
+If you want to add the autocomplete functionality but want the user to be able to input a new option, then follow the example below:
+
+```ts
+  this.columnDefinitions = [{
+        id: 'area',
+        name: 'Area',
+        field: 'area',
+        type: FieldType.string,
+        editor: {
+          model: Editors.autocompleter,
+          editorOptions: {
+            minLength: 0,
+            forceUserInput: true,
+            fetch: (searchText, updateCallback) => {
+              updateCallback(this.areas); // add here the array
+            },
+          }
+        }
+      },
+  ];
+```
+You can also use the `minLength` to limit the autocomplete text to `0` characters or more, the default number is `3`.
+
+### How to change drop container dimensions?
+You might want to change the dimensions of the drop container, this 3rd party library has a `customize` method to deal with such a thing. Slickgrid-Universal itself is removing the width using this method, you can however override this method to change the drop container dimensions
+
+```ts
+this.columnDefinitions = [
+  {
+    id: 'product', name: 'Product', field: 'product', filterable: true, 
+    editor: {
+      model: Editors.autocompleter,
+      alwaysSaveOnEnterKey: true,
+
+      // example with a Remote API call
+      editorOptions: {
+        minLength: 1,
+        fetch: (searchTerm, callback) => {
+          // ...
+        },
+        customize: (_input, _inputRect, container) => {
+          // change drop container dimensions
+          container.style.width = '250px';
+          container.style.height = '325px';
+        },
+      } as AutocompleterOption,
+    },
+];
 ```
 
 #### with JSONP
