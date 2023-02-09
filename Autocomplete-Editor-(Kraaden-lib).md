@@ -10,6 +10,7 @@
   - [with jQueryUI `_renderItem` callback + custom Layout (`twoRows` or `fourCorners`)](#remote-api-with-jquery-ui-_renderitem-callback--custom-layout-tworows-or-fourcorners)
   - [Custom Styling - SASS variables](/ghiscoding/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/styles/_variables.scss#L138)
 - [Force User Input](#autocomplete---force-user-input)
+- [How to change drop container dimensions?](#how-to-change-drop-container-dimensions)
 - [Animated Gif Demo](#animated-gif-demo)
 
 ### Demo
