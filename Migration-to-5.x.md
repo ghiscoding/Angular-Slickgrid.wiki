@@ -1,6 +1,6 @@
 ## Bye Bye jQueryUI... 👋🏻 welcome [SortableJS](https://sortablejs.github.io/Sortable/) 🚀
 
-This new release is rather small for the developer, but a lot have changed internally and SortableJS will improve performance and usability since it also works great with touch. The main change for the developer would be if you use the `Editors.autoComplete` which has changed to `Editors.autocompleter` (same for Filters), and that's about it since the rest of the changes are mostly removal of deprecated things. If you want to know more about the reason behind the removal of jQueryUI (internally), then read the "Why replace jQueryUI with SortableJS?" section below. 
+This new release is rather small for the developer, but a lot changed internally and SortableJS will improve performance and usability since it also works great with touch. The main change for the developer would be if you use the `Editors.autoComplete` that changed to `Editors.autocompleter` (same goes for associated Filters)... and that's about it for changes since the rest are mostly removal of deprecated things. If you want to know more about the reason behind the removal of jQueryUI (internally), then read the "Why replace jQueryUI with SortableJS?" section below. 
 
 #### Major Changes - Quick Summary
 - minimum requirements
@@ -12,10 +12,10 @@ This new release is rather small for the developer, but a lot have changed inter
 
 ---
 
-**NOTE:** if you come from a version earlier than 4.x, it is very important that you follow the migrations in order
+**NOTE:** if you come from a version earlier than 4.x, it is very important that you follow each migration in the respected order
 
 ### Removed Code
-1. ~Since we dropped jQueryUI, and we were using jQueryUI Slider for the `Filters.SliderRange`, we had to remove the Slider Range and we don't currently have a replacement at the moment, though it might come in the future.~ Slider Range Filter is back in version **[v5.1.0](https://github.com/ghiscoding/angular-slickgrid/releases/tag/v5.1.0)** release (see [Example 25](https://ghiscoding.github.io/Angular-Slickgrid/#/range)).
+1. ~Since we dropped jQueryUI, and we were using jQueryUI Slider for the `Filters.SliderRange`, we had to remove the Slider Range and we don't currently have a replacement at the moment, though it might come in the future.~ The Slider Range Filter got rewritten in pure JS and is back in version **[v5.1.0](https://github.com/ghiscoding/angular-slickgrid/releases/tag/v5.1.0)** release (see [Example 25](https://ghiscoding.github.io/Angular-Slickgrid/#/range)).
 2. `BsDropdownService` was also removed, the alternative is simply to use the built-in [Cell Menu](/ghiscoding/angular-slickgrid/wiki/Cell-Menu)
 
 ### @deprecated Code
@@ -55,7 +55,7 @@ this.gridOptions = {
 ```
 
 ### Slickgrid-Universal
-If you use any of the Slickgrid-Universal extra dependencies then make sure to upgrade them to `2.0.0` so that they work with Aurelia-Slickgrid `5.0.0`
+If you use any of the Slickgrid-Universal extra dependencies then make sure to upgrade them to `2.0.0` so that they work with Angular-Slickgrid `5.0.0`
 
 ```diff
   "dependencies": {
