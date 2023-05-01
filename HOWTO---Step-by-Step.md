@@ -31,17 +31,15 @@ Then modify your `angular.json` file with the following Styles and Scripts:
 
 ```json
 "styles": [
-    "node_modules/bootstrap/dist/css/bootstrap.min.css",
-    "node_modules/font-awesome/css/font-awesome.min.css",
+    "node_modules/bootstrap/dist/css/bootstrap.min.css",    // optional, install when you use Bootstrap
+    "node_modules/font-awesome/css/font-awesome.min.css",   // optional, install when you use Font-Awesome
     "node_modules/flatpickr/dist/flatpickr.css",
     "node_modules/multiple-select-modified/src/multiple-select.css",
     "styles.css"
 ],
 "scripts": [
     "node_modules/jquery/dist/jquery.min.js",
-    "node_modules/jquery-ui/dist/jquery-ui.min.js",
-    "node_modules/slickgrid/lib/jquery.event.drag-2.3.0.js",
-    "node_modules/bootstrap/dist/js/bootstrap.js",
+    "node_modules/bootstrap/dist/js/bootstrap.js",           // optional, install when you use Bootstrap
     "node_modules/multiple-select-modified/src/multiple-select.js"
 ],
 ```
@@ -218,7 +216,6 @@ module.exports = {
       ignorableDeepImportMatchers: [
         /slickgrid\//,
         /flatpickr/,
-        /jquery-ui\//,
       ]
     },
   }
