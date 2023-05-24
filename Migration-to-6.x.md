@@ -1,6 +1,6 @@
 ## SlickGrid is now jQuery free 🌊
 
-In our previous v5.0 release (see [Migration to v5.0](https://github.com/ghiscoding/angular-slickgrid/wiki/Migration-to-5.x), we dropped jQueryUI and now in v6.0 we are going even further and are now dropping [jQuery](https://jquery.com/) entirely. You can still use jQuery but it's no longer a dependency. There are multiple benefits in dropping jQuery and go the vanilla route, the biggest advantages are:
+In our previous v5.0 release (see [Migration to v5.0](https://github.com/ghiscoding/angular-slickgrid/wiki/Migration-to-5.x)), we dropped jQueryUI and now in v6.0 we are going even further and are now dropping [jQuery](https://jquery.com/) entirely. You can still use jQuery but it's no longer a dependency. There are multiple benefits in dropping jQuery and go the vanilla route, the biggest advantages are:
 
 1. it should provide better performance (browser native)
 2. build size should be smaller (see table below) 
@@ -8,8 +8,8 @@ In our previous v5.0 release (see [Migration to v5.0](https://github.com/ghiscod
 #### Major Changes - Quick Summary
 - minimum requirements
   - Angular `>=16.0.0`
-  - RxJS `>=8.7.0`
-- dropped jQuery
+  - RxJS `>=8.7.1`
+- we dropped jQuery requirement
   - it also required us to rewrite the `multiple-select-modified` (jQuery based lib) into a new [`multiple-select-vanilla`](https://github.com/ghiscoding/multiple-select-vanilla) lib which is native and has no dependencies
 
 ---
@@ -19,7 +19,8 @@ In our previous v5.0 release (see [Migration to v5.0](https://github.com/ghiscod
 ## Changes
 
 ### Dynamically Loading Component via `AngularUtilService`
-#### as shown in [Example 21 - Row Detail](https://ghiscoding.github.io/Angular-Slickgrid/#/rowdetail) and [Example 22 - Angular Components](https://ghiscoding.github.io/Angular-Slickgrid/#/angular-components)
+as shown in ([Example 21 - Row Detail](https://ghiscoding.github.io/Angular-Slickgrid/#/rowdetail) / [Example 22 - Angular Components](https://ghiscoding.github.io/Angular-Slickgrid/#/angular-components))
+
 In our `AngularUtilService` we were dynamically creating component by using `ComponentFactoryResolver` but that got removed in Angular 16 and so we had to replace it with `ViewContainerRef` and for that to work you might need to use `providers` to provide it as a singleton
 
 When using AngularUtilService, you now need to add `providers`
@@ -40,10 +41,7 @@ This change was required because the previous library was a jQuery based lib, so
 + import { MultipleSelectOption } from 'multiple-select-vanilla'; // preferred
 
 filterOptions: { 
--  autoDropWidth: true, // removed no longer required
-
--  okButton: true, 
-+  showOkButton: true,
+-  autoDropWidth: true, // removed, no longer required
 } as MultipleSelectOption
 ```
 
@@ -92,3 +90,24 @@ Since we dropped jQuery, you also need to remove it from your `angular.json` as 
      "node_modules/sortablejs/Sortable.min.js"
    ],
 ```
+
+### Editor/Filter `params` should be using `editorOptions`/`filterOptions`
+For better TypeScript support, we now recommend to use either `editorOptions` or `filterOptions` depending if it's an Editor or a Filter.
+
+```diff
+this.columnDefinitions = [{
+  id: 'cost', name: 'Cost', field: 'cost',
+  editor: {
+    model: Editors.slider,
+-    params: { hideSliderNumber: false }
++    editorOptions: { hideSliderNumber: false } as SliderOption
+  },
+  filter: {
+    model: Filters.slider,
+-    params: { hideSliderNumber: false }
++    filterOptions: { hideSliderNumber: false } as SliderOption
+  },
+```
+
+### Final Note
+and that's about it, the migration should be quick to complete
