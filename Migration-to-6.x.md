@@ -80,7 +80,7 @@ Since we dropped jQuery, you also need to remove it from your `angular.json` as 
    "styles": [
      "node_modules/bootstrap/dist/css/bootstrap.min.css",
      "node_modules/flatpickr/dist/flatpickr.min.css",
--   "node_modules/multiple-select-modified/src/multiple-select.css",
+-    "node_modules/multiple-select-modified/src/multiple-select.css",
      "src/styles.scss"
    ],
    "scripts": [
