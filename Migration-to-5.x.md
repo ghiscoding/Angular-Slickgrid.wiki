@@ -7,7 +7,7 @@ This new release is rather small for the developer, but a lot changed internally
   - Angular `>=14.0.0`
   - RxJS `>=7.5.0`
 - replaced jQueryUI with [SortableJS](https://sortablejs.github.io/Sortable/)
-  - it requires us to replace jQueryUI Autocomplete Editor/Filter, see [Kraaden Autocomplete](#replace-jqueryui-autocomplete-with-kraaden-autocomplete) below
+  - it required us to replace jQueryUI Autocomplete Editor/Filter, see [Kraaden Autocomplete](#replace-jqueryui-autocomplete-with-kraaden-autocomplete) below
 - [Why replace jQueryUI with SortableJS?](#why-replace-jqueryui-with-sortablejs)
 
 ---
