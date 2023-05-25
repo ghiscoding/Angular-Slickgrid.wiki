@@ -41,7 +41,7 @@ This change was required because the previous library was a jQuery based lib, so
 + import { MultipleSelectOption } from 'multiple-select-vanilla'; // preferred
 
 filterOptions: { 
--  autoDropWidth: true, // removed, no longer required
+-  autoDropWidth: true, // removed and no longer required
 } as MultipleSelectOption
 ```
 
