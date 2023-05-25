@@ -112,6 +112,8 @@ this.columnDefinitions = [{
 ### Final Note
 and that's about it, the migration should be quick to complete
 
+---
+
 ### File Size Comparisons
 Comparing with the folder properties with "size on disk" on Windows
 
