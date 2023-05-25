@@ -10,7 +10,7 @@ In our previous v5.0 release (see [Migration to v5.0](https://github.com/ghiscod
   - Angular `>=16.0.0`
   - RxJS `>=8.7.1`
 - we dropped jQuery requirement
-  - it also required us to rewrite the `multiple-select-modified` (jQuery based lib) into a new [`multiple-select-vanilla`](https://github.com/ghiscoding/multiple-select-vanilla) lib which is native and has no dependencies
+  - it also required us to rewrite the `multiple-select-modified` (jQuery based lib) into a new [`multiple-select-vanilla`](https://github.com/ghiscoding/multiple-select-vanilla) lib which is native and has zero dependencies
 
 ---
 
