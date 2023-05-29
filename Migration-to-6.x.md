@@ -21,9 +21,9 @@ In our previous v5.0 release (see [Migration to v5.0](https://github.com/ghiscod
 ### Dynamically Loading Component via `AngularUtilService`
 as shown in ([Example 21 - Row Detail](https://ghiscoding.github.io/Angular-Slickgrid/#/rowdetail) / [Example 22 - Angular Components](https://ghiscoding.github.io/Angular-Slickgrid/#/angular-components))
 
-In our `AngularUtilService` we were dynamically creating component by using `ComponentFactoryResolver` but that got removed in Angular 16 and so we had to replace it with `ViewContainerRef` and for that to work you might need to use `providers` to provide it as a singleton
+In our `AngularUtilService` we were dynamically creating component by using `ComponentFactoryResolver` but that got removed in Angular 16 and so we had to replace it with `ViewContainerRef` and for that to work you might need to add `providers` to use it as a singleton
 
-When using AngularUtilService, you now need to add `providers`
+When using AngularUtilService, you might need to add it in your `providers` list
 ```diff
 @Component({
   // ...
@@ -32,7 +32,7 @@ When using AngularUtilService, you now need to add `providers`
 export class GridComponent
 ```
 
-### replaced `multiple-select-modified` with [`multiple-select-vanilla`](https://github.com/ghiscoding/multiple-select-vanilla)
+### replaced `multiple-select` with [`multiple-select-vanilla`](https://github.com/ghiscoding/multiple-select-vanilla)
 This change was required because the previous library was a jQuery based lib, so I rewrote the lib as a new native lib to drop jQuery. However with this change, there were a couple of options that were dropped and/or modified. 
 
 ```diff
@@ -60,7 +60,7 @@ If you use any of the Slickgrid-Universal extra dependencies then make sure to u
 ```
 
 ### `angular.json` config
-Since we dropped jQuery, you also need to remove it from your `angular.json` as well and anywhere else that might reference it. Also the `multiple-select-modified` now uses SASS and is now imported directly in Slickgrid-Universal, you no longer need to import any CSS anymore
+Since we dropped jQuery, you can also remove it from your `angular.json` list of scripts as well and anywhere else that might be referencing it. Also the `multiple-select-modified` now uses SASS and is now imported directly in Slickgrid-Universal, so CSS imports are no longer needed
 
 ```diff
 # angular.json
@@ -115,7 +115,7 @@ and that's about it, the migration is relatively simple as you can see :)
 ---
 
 ### File Size Comparisons
-Comparing with the folder properties with "size on disk" on Windows, it looks we're averaging 4-5% smaller in our new release without jQuery.
+The comparison below was made by looking at the folder properties from "size on disk" on Windows, and it looks like we're averaging 4-5% smaller size in our new release by removing jQuery.
 
 ###### Slickgrid-Universal
 | File                        | before | after | diff | % diff |
