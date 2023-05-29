@@ -27,7 +27,7 @@ Then modify your `angular.json` file with the following Styles and Scripts:
 
 **Note 3:** [Multiple-Select.js](http://wenzhixin.net.cn/p/multiple-select) is a customized version of the original. Couple of small options were added to suit Angular-SlickGrid needs, which is why it points to `angular-slickgrid/lib` folder. This lib is required if you plan to use `multipleSelect` or `singleSelect` Filters (see [Wiki - Filter](/ghiscoding/angular-slickgrid/wiki/Select-Filter)).
 
-```json
+```js
 "styles": [
     "node_modules/bootstrap/dist/css/bootstrap.min.css",    // optional, install when you use Bootstrap
     "node_modules/font-awesome/css/font-awesome.min.css",   // optional, install when you use Font-Awesome
