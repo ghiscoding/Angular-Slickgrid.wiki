@@ -1,19 +1,17 @@
 ### 1. Install NPM Package
-Install the `Angular-Slickgrid`, `jQuery 3.x`, `Bootstrap` and `Font-Awesome` NPM packages with
+Install the `Angular-Slickgrid`, and other external packages like `Bootstrap` and `Font-Awesome` 
 (Bootstrap, Font-Awesome are optional, you can choose other lib if you wish)
 ```bash
-npm install --save angular-slickgrid jquery bootstrap font-awesome
-# or with yarn add
+npm install --save angular-slickgrid bootstrap font-awesome
 ```
 #### Important note about `ngx-translate`
 #### Now optional
 `ngx-translate` is now optional as of version `2.10.0`, see more info below at [step 5](/ghiscoding/angular-slickgrid/wiki/HOWTO---Step-by-Step#5-installsetup-ngx-translate-for-localization-optional)
-**NOTE** please note however that you still need to install `@ngx-translate` (since it is a peer dependency) but it should be removed after doing a production build since it's optional. 
-
-If you are facing any issue with `ngx-translate` library while building your Angular Project. You need to make sure `@ngx-translate/core` is part of your dependencies, even if you just use 1 Locale, because it is a `peerDependency` of Angular-Slickgrid (we use `@Optional() TranslateService` in the lib and for that to work, we still need it to be installed, but don't worry it should be removed by tree shaking process after a running a build). See their version compatibility table below
+**NOTE** please note however that `@ngx-translate` it will still be installed behind the scene to make DI (dependency injection) not complaining when using `@Optional()` but it should be removed by the tree shaking process once you run a production build. See their version compatibility table below
 
 | Angular Version     | @ngx-translate/core |
 |---------------------|---------------------|
+|  16+                |        15.x         |
 |  13+ (**Ivy only**) |        14.x         |
 |  10-13              |        13.x         |
 |  8-9                |        12.x         |
@@ -34,17 +32,14 @@ Then modify your `angular.json` file with the following Styles and Scripts:
     "node_modules/bootstrap/dist/css/bootstrap.min.css",    // optional, install when you use Bootstrap
     "node_modules/font-awesome/css/font-awesome.min.css",   // optional, install when you use Font-Awesome
     "node_modules/flatpickr/dist/flatpickr.css",
-    "node_modules/multiple-select-modified/src/multiple-select.css",
     "styles.css"
 ],
 "scripts": [
-    "node_modules/jquery/dist/jquery.min.js",
-    "node_modules/bootstrap/dist/js/bootstrap.js",           // optional, install when you use Bootstrap
-    "node_modules/multiple-select-modified/src/multiple-select.js"
+    "node_modules/bootstrap/dist/js/bootstrap.js"           // optional, install when you use Bootstrap
 ],
 ```
 
-#### `tsconfig.app.json` change to include `jszip` path
+#### change `tsconfig.app.json` change to include `jszip` path (only required if you use Slickgrid-Universal [Excel-Export](https://github.com/ghiscoding/slickgrid-universal/tree/master/packages/excel-export) package)
 With the addition of Excel Export, you **need to modify** your `tsconfig.app.json` and add the following line. If you forget to do this then your Angular Build will fail with a `jszip` error. This lib is a used by the Excel Export and it seems that the Build has some problems finding the correct path unless we tell it where to find it.
 ```js
 "compilerOptions": {
@@ -55,15 +50,9 @@ With the addition of Excel Export, you **need to modify** your `tsconfig.app.jso
   },
 ```
 
-#### Bootstrap 4
-Bootstrap 4 doesn't require the `bootstrap.css` since it uses SASS, so you can remove that line. So from the previous code, just remove this line (as this is only for BS3)
-```json
-"node_modules/bootstrap/dist/css/bootstrap.css",
-```
-
 <a name="step3"></a>
 ### 3. CSS / SASS Styles
-Load the default Bootstrap theme style and/or customize it to your taste (customization requires SASS)
+Load the default Bootstrap theme style and/or customize it to your taste (either by using SASS or CSS variables)
 
 #### CSS
 Default compiled `css` (if you use the plain Bootstrap Theme CSS, you could simply add it to your `.angular-cli.json` file and be done with it).
@@ -109,7 +98,7 @@ export class AppModule { }
 ```
 
 #### Angular 7+
-The new updated version of `ng-packagr` use strict metadata and you might get errors about `Lambda not supported`, to bypass this problem you can add the `@dynamic` over the `@NgModule` as so:
+The new updated version of `ng-packagr` use strict metadata and you might get errors about `Lambda not supported`, to bypass this problem you can add the `@dynamic` over the `@NgModule` as shown below:
 ```ts
 // @dynamic
 @NgModule({
@@ -117,7 +106,7 @@ The new updated version of `ng-packagr` use strict metadata and you might get er
 })
 ```
 
-And finally use it your code, for example let's create a `grid-basic.component.html` example.
+And finally you are now ready to use it your code, for example let's create a `grid-basic.component.html` example.
 ```html
 <div class="container">
   <angular-slickgrid gridId="grid1"
@@ -136,15 +125,15 @@ To provide locales other than English (default locale), you have 2 options that 
 3. **NOTE** you still need to install `@ngx-translate` (since it is a peer dependency) but it should be removed after doing a production build since it's optional. 
 
 ##### Translation Keys 
-Also note that every time you want to use a translation key, you simply have to use a property with the `Key` suffix. For example if you wish to have a column definition `name` with a translation, just use the `nameKey: 'TRANSLATE_KEY'`. Here's a list of keys that can be used in the lib
+Also note that every time you want to use a translation key, you simply have to use a property with the `Key` suffix. For example if you wish to have a column definition `name` with a translation, just use the `nameKey: 'TRANSLATE_KEY'` instead of `name`. Below is a list of keys that can be used in the lib
 
 | without Translate | with Translate |
 | ----------------- | -------------- |
-| name             | nameKey |
-| label | labelKey |
-| title | titleKey |
-| columnGroup | columnGroupKey |
-| optionTitle | optionTitleKey |
+| name              | nameKey        |
+| label             | labelKey       |
+| title             | titleKey       |
+| columnGroup       | columnGroupKey |
+| optionTitle       | optionTitleKey |
 
 ##### Date Picker - Flatpickr Localization
 If you use multiple locale, you will also need to import necessary Flatpickr Locale, for more info see this [Flatpickr Localization Wiki](https://github.com/ghiscoding/angular-slickgrid/wiki/Compound-Filters#date-picker---flatpickr-localization)
