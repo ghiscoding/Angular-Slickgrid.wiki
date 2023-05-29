@@ -110,7 +110,7 @@ this.columnDefinitions = [{
 ```
 
 ### Final Note
-and that's about it, the migration should be quick to complete
+and that's about it, the migration is relatively simple as you can see :)
 
 ---
 
