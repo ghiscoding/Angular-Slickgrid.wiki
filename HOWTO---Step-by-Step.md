@@ -1,3 +1,5 @@
+> **NOTE** these instructions are for the latest Angular-Slickgrid v6.x and might be different for earlier versions of the lib.
+
 ### 1. Install NPM Package
 Install the `Angular-Slickgrid`, and other external packages like `Bootstrap` and `Font-Awesome` 
 (Bootstrap, Font-Awesome are optional, you can choose other lib if you wish)
