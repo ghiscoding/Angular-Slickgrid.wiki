@@ -25,7 +25,7 @@
 **Note:** For the Float Editor, you can provide decimal places with your column definition, defaults to 0 decimal places (e.g. `editor: { params: { decimalPlaces: 2 }}`)
 
 ### Required Grid Option
-Editors won't work without the flag `enableCellNavigation: true` and `editable: true` must both be set in your Grid Options, so make sure to always add that enabled.
+Editors won't work without these 2 flags `enableCellNavigation: true` and `editable: true` enabled in your Grid Options, so make sure to always to always defined them. Also note that you can toggle the grid to read only (not editable) via the `editable` grid option flag.
 
 ### Demo
 ##### with plain javascript/jQuery
