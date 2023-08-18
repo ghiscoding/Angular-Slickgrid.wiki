@@ -351,7 +351,7 @@ this.columnDefinitions = [
 ```
 
 ### Cell Format Auto-Detect Disable
-##### requires `v3.2.0` or higher
+##### requires `v6.2.0` or higher
 The system will auto-detect the Excel format to use for Date and Number field types, if for some reason you wish to disable it then you provide the excel export options below
 
 ```ts
