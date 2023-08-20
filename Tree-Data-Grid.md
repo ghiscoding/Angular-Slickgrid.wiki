@@ -1,5 +1,3 @@
-##### updated doc to `3.x` version
-
 #### Index
 - [Parent/Child Relation Dataset](#parentchild-relation-dataset)
 - [Hierarchical (Tree) Dataset](#hierarchical-tree-dataset)
