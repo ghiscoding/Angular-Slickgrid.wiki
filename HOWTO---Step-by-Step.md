@@ -46,6 +46,7 @@ Then modify your `angular.json` file with the following Styles and Scripts:
 With the addition of Excel Export, you **need to modify** your `tsconfig.app.json` and add the following line. If you forget to do this then your Angular Build will fail with a `jszip` error. This lib is a used by the Excel Export and it seems that the Build has some problems finding the correct path unless we tell it where to find it.
 ```js
 "compilerOptions": {
+    "allowSyntheticDefaultImports": true,
     // ...
     "paths": {
       "jszip": ["../node_modules/jszip/dist/jszip.min.js"]
