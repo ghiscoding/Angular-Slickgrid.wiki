@@ -37,7 +37,7 @@ Then modify your `angular.json` file with the following Styles and Scripts:
     "styles.css"
 ],
 "scripts": [
-    "node_modules/sortablejs/Sortable.min.js"                // REQUIRED in 6.x and higher
+    "node_modules/sortablejs/Sortable.min.js"                // REQUIRED in 5.x and higher
     "node_modules/bootstrap/dist/js/bootstrap.js",           // optional, install when you use Bootstrap
 ],
 ```
