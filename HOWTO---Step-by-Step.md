@@ -4,7 +4,7 @@
 Install the `Angular-Slickgrid`, and other external packages like `Bootstrap` and `Font-Awesome` 
 (Bootstrap, Font-Awesome are optional, you can choose other lib if you wish)
 ```bash
-npm install --save angular-slickgrid bootstrap font-awesome
+npm install --save angular-slickgrid bootstrap font-awesome @types/sortablejs @types/dompurify
 ```
 #### Important note about `ngx-translate`
 #### Now optional
@@ -216,7 +216,7 @@ module.exports = {
 You should also add `Angular-Slickgrid` as an allowed CommonJS dependency to your `angular.json` file to silent the warnings.
 ```json
 "options": {
-  "allowedCommonJsDependencies": ["angular-slickgrid"]
+  "allowedCommonJsDependencies": ["angular-slickgrid", "autocompleter", "moment-mini", "dompurify"]
 }
 ```
 
