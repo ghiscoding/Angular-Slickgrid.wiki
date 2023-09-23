@@ -4,7 +4,8 @@
 Install the `Angular-Slickgrid`, and other external packages like `Bootstrap` and `Font-Awesome` 
 (Bootstrap, Font-Awesome are optional, you can choose other lib if you wish)
 ```bash
-npm install --save angular-slickgrid bootstrap font-awesome @types/sortablejs @types/dompurify
+npm install --save angular-slickgrid bootstrap font-awesome
+npm install --save-dev @types/sortablejs @types/dompurify
 ```
 #### Important note about `ngx-translate`
 #### Now optional
@@ -43,11 +44,11 @@ Then modify your `angular.json` file with the following Styles and Scripts:
 ```
 
 #### change `tsconfig.app.json` change to include `jszip` path (only required if you use Slickgrid-Universal [Excel-Export](https://github.com/ghiscoding/slickgrid-universal/tree/master/packages/excel-export) package)
-With the addition of Excel Export, you **need to modify** your `tsconfig.app.json` and add the following line. If you forget to do this then your Angular Build will fail with a `jszip` error. This lib is a used by the Excel Export and it seems that the Build has some problems finding the correct path unless we tell it where to find it.
+With the addition of Excel Export, you **need to modify** your `tsconfig.app.json` and add the following lines. If you forget to do this then your Angular Build will fail with a `jszip` error or `Sortable` due to default exports. This lib is a used by the Excel Export and it seems that the Build has some problems finding the correct path unless we tell it where to find it.
 ```js
 "compilerOptions": {
-    "allowSyntheticDefaultImports": true,
     // ...
+    "allowSyntheticDefaultImports": true,
     "paths": {
       "jszip": ["../node_modules/jszip/dist/jszip.min.js"]
     }
