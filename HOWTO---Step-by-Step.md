@@ -4,7 +4,9 @@
 Install the `Angular-Slickgrid`, and other external packages like `Bootstrap` and `Font-Awesome` 
 (Bootstrap, Font-Awesome are optional, you can choose other lib if you wish)
 ```bash
-npm install --save angular-slickgrid bootstrap font-awesome
+npm install --save angular-slickgrid bootstrap font-awesome # the last deps are optional
+
+# install required @types
 npm install --save-dev @types/sortablejs @types/dompurify
 ```
 #### Important note about `ngx-translate`
