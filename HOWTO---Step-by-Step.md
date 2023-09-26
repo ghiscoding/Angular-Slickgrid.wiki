@@ -12,7 +12,7 @@ npm install --save-dev @types/sortablejs @types/dompurify
 #### Important note about `ngx-translate`
 #### Now optional
 `ngx-translate` is now optional as of version `2.10.0`, see more info below at [step 5](/ghiscoding/angular-slickgrid/wiki/HOWTO---Step-by-Step#5-installsetup-ngx-translate-for-localization-optional)
-**NOTE** please note however that `@ngx-translate` it will still be installed behind the scene to make DI (dependency injection) not complaining when using `@Optional()` but it should be removed by the tree shaking process once you run a production build. See their version compatibility table below
+**NOTE** please note however that `@ngx-translate` will still be installed behind the scene to make DI (dependency injection) not complaining when using `@Optional()` but it should be removed by the build tree shaking process once you run a production build. See their version compatibility table below
 
 | Angular Version     | @ngx-translate/core |
 |---------------------|---------------------|
@@ -28,9 +28,7 @@ Then modify your `angular.json` file with the following Styles and Scripts:
 
 **Note:** The `Scripts` section includes every single controls/plugins, however if you wish to exclude some of them since you might never use some functionalities then just don't include them (for example if you never want to use the column picker, then just delete the `slick.columnpicker.js` file from the `Scripts` list).
 
-**Note 2:** [Flatpickr](https://github.com/chmln/flatpickr) is used by the date inline editor. If you are not planning to use it, you can skip including `flatpickr.css` in your `styles`.
-
-**Note 3:** [Multiple-Select.js](http://wenzhixin.net.cn/p/multiple-select) is a customized version of the original. Couple of small options were added to suit Angular-SlickGrid needs, which is why it points to `angular-slickgrid/lib` folder. This lib is required if you plan to use `multipleSelect` or `singleSelect` Filters (see [Wiki - Filter](/ghiscoding/angular-slickgrid/wiki/Select-Filter)).
+**Note 2:** [Flatpickr](https://github.com/chmln/flatpickr) is used by the date inline editor. If you are not planning to use it, but it's rarely the case, you can skip including `flatpickr.css` in your `styles`.
 
 ```js
 "styles": [
@@ -40,13 +38,13 @@ Then modify your `angular.json` file with the following Styles and Scripts:
     "styles.css"
 ],
 "scripts": [
-    "node_modules/sortablejs/Sortable.min.js"                // REQUIRED in 5.x and higher
+    "node_modules/sortablejs/Sortable.min.js"                // REQUIRED in Angular-Slickgrid 5.x and higher
     "node_modules/bootstrap/dist/js/bootstrap.js",           // optional, install when you use Bootstrap
 ],
 ```
 
-#### change `tsconfig.app.json` change to include `jszip` path (only required if you use Slickgrid-Universal [Excel-Export](https://github.com/ghiscoding/slickgrid-universal/tree/master/packages/excel-export) package)
-With the addition of Excel Export, you **need to modify** your `tsconfig.app.json` and add the following lines. If you forget to do this then your Angular Build will fail with a `jszip` error or `Sortable` due to default exports. JSZip is a used by the Excel Export and if you use that optional package then the build seems to have problems finding the correct path of jszip unless we tell it where to find it.
+#### if you use `@slickgrid-universal/excel-export` you need to update your `tsconfig.app.json`
+You need to change your `tsconfig.app.json` file to include `jszip` path (only required if you use the optional Slickgrid-Universal [Excel-Export](https://github.com/ghiscoding/slickgrid-universal/tree/master/packages/excel-export) package) by adding the following lines. If you forget to do this then your Angular Build will fail with a `jszip` error or `Sortable` error due to default exports that cannot be found. JSZip is used by the Excel Export to compress the data before downloading it and if you use it then the build seems to have problems finding the correct path of jszip unless we tell it where to find it.
 ```js
 "compilerOptions": {
     // ...
@@ -105,23 +103,12 @@ export class AppModule { }
 ```
 
 #### Angular 7+
-The new updated version of `ng-packagr` use strict metadata and you might get errors about `Lambda not supported`, to bypass this problem you can add the `@dynamic` over the `@NgModule` as shown below:
+The new updated version of `ng-packagr` use strict metadata and you might get errors about `Lambda not supported`, to bypass this problem you can add the `@dynamic` comment over the `@NgModule` as shown below:
 ```ts
 // @dynamic
 @NgModule({
   ...
 })
-```
-
-And finally you are now ready to use it your code, for example let's create a `grid-basic.component.html` example.
-```html
-<div class="container">
-  <angular-slickgrid gridId="grid1"
-            [columnDefinitions]="columnDefinitions"
-            [gridOptions]="gridOptions"
-            [dataset]="dataset">
-  </angular-slickgrid>
-</div>
 ```
 
 ### 5. Install/Setup `ngx-translate` for Localization (optional) 
@@ -143,10 +130,10 @@ Also note that every time you want to use a translation key, you simply have to 
 | optionTitle       | optionTitleKey |
 
 ##### Date Picker - Flatpickr Localization
-If you use multiple locale, you will also need to import necessary Flatpickr Locale, for more info see this [Flatpickr Localization Wiki](https://github.com/ghiscoding/angular-slickgrid/wiki/Compound-Filters#date-picker---flatpickr-localization)
+If you use multiple locale, you will also need to define which Flatpickr Locale to import, for more info on how to do that then take a look at the [Flatpickr Localization Wiki](https://github.com/ghiscoding/angular-slickgrid/wiki/Compound-Filters#date-picker---flatpickr-localization)
 
 ### 6. Create a basic grid
-and then configure the Column Definitions, Grid Options and pass a Dataset to the grid:
+And finally, you are now ready to use it in your project, for example let's create both html/ts files for a `grid-basic.component` example, configure the Column Definitions, Grid Options and pass a Dataset to the grid:
 ```ts
 import { Column, GridOption } from 'angular-slickgrid';
 
@@ -173,10 +160,24 @@ export class GridBasicComponent {
       enableSorting: true
     };
 
-    // fill the dataset with your data
-    this.dataset = [ /** ...your data... **/ ];
+    // fill the dataset with your data (or read it from the DB)
+    this.dataset = [
+      { id: 0, title: 'Task 1', duration: 45, percentComplete: 5, start: '2001-01-01', finish: '2001-01-31' },
+      { id: 1, title: 'Task 2', duration: 33, percentComplete: 34, start: '2001-01-11', finish: '2001-02-04' },
+    ];
   }
 }
+```
+
+define Angular-Slickgrid in your View
+```html
+<div class="container">
+  <angular-slickgrid gridId="grid1"
+            [columnDefinitions]="columnDefinitions"
+            [gridOptions]="gridOptions"
+            [dataset]="dataset">
+  </angular-slickgrid>
+</div>
 ```
 
 ### 7. Explore the Wiki page content
@@ -204,8 +205,9 @@ Like to see the code to a particular Example? Just click on the "see code" that 
 What if `Angular-Slickgrid` is missing feature(s) versus the original `SlickGrid`? Fear not and directly use the `SlickGrid` and `DataView` objects that are expose from the start through Custom Events. For more info continue reading on [Wiki - SlickGrid & DataView objects](/ghiscoding/angular-slickgrid/wiki/SlickGrid-&-DataView-Objects) and [Wiki - Grid & DataView Events](/ghiscoding/angular-slickgrid/wiki/Grid-&-DataView-Events)
 
 ### 11. Build Errors/Warnings
-You might also get warnings about SlickGrid while doing a production build, most of them are fine and the best way to fix them, is to simply remove/ignore the warnings, all you have to do is to add a file named `ngcc.config.js` in your project root (same location as the `angular.json` file) with the following content (you can also see this [commit](https://github.com/ghiscoding/angular-slickgrid-demos/commit/1fe8092bcd2e99ede5ab048f4a7ebe6254e4bee0) which fixes the Angular-Slickgrid-Demos prod build):
+You might also get warnings about SlickGrid while doing a production build, most of them are fine and the best way to fix them, is to simply remove/ignore the warnings, all you have to do is to add a file named `ngcc.config.js` (for Angular 8 to 15) in your project root (same location as the `angular.json` file) with the following content (you can also see this [commit](https://github.com/ghiscoding/angular-slickgrid-demos/commit/1fe8092bcd2e99ede5ab048f4a7ebe6254e4bee0) which fixes the Angular-Slickgrid-Demos prod build):
 ```js
+// for Angular 8 to 15 (removed in Angular 16)
 module.exports = {
   packages: {
     'angular-slickgrid': {
@@ -217,7 +219,7 @@ module.exports = {
   }
 };
 ```
-You should also add `Angular-Slickgrid` as an allowed CommonJS dependency to your `angular.json` file to silent the warnings.
+You should also add `Angular-Slickgrid` and any dependency that Angular shows a CommonJS warning, add them as allowed CommonJS dependencies to your `angular.json` file to silence these warnings.
 ```json
 "options": {
   "allowedCommonJsDependencies": ["angular-slickgrid", "autocompleter", "moment-mini", "dompurify"]
@@ -252,3 +254,5 @@ This is no longer the case. Verify if you need this module and configure a polyf
       "angular-slickgrid", "stream"
     ],
 ```
+
+... and that should cover it, now let's code!
