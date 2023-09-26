@@ -32,6 +32,16 @@ When using AngularUtilService, you might need to add it in your `providers` list
 export class GridComponent
 ```
 
+#### `createAngularComponentAppendToDom` signature change (starting from `v6.3.0`)
+Also in the same `AngularUtilService`, the method signature arguments `createAngularComponentAppendToDom` changed slightly, the 3rd argument was previously `clearTargetContent`, to match the signature of `createAngularComponent`, but is now replaced by `data` so that you can provide data to the new Component instance. The `clearTargetContent` was dropped because it is no longer needed since we should always replace the entire html content and that is now the default. 
+
+The new signature, in `v6.3.0`, for both `createAngularComponent` and `createAngularComponentAppendToDom` is now the following:
+```ts
+// the `CreateComponentOption` are the options you can provide to `ViewContainerRef.createComponent`
+createAngularComponent<C>(component: Type<C>, targetElement?: HTMLElement, data?: any, createCompOptions?: CreateComponentOption) {}
+createAngularComponentAppendToDom<C>(component: Type<C>, targetElement?: HTMLElement, data?: any, createCompOptions?: CreateComponentOption) {}
+```
+
 ### replaced `multiple-select` with [`multiple-select-vanilla`](https://github.com/ghiscoding/multiple-select-vanilla)
 This change was required because the previous library was a jQuery based lib, so I rewrote the lib as a new native lib to drop jQuery. However with this change, there were a couple of options that were dropped and/or modified. 
 
