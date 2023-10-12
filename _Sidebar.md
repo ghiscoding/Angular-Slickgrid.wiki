@@ -1,7 +1,7 @@
 **Contents**    
     
 * [Angular-Slickgrid Wiki](/ghiscoding/angular-slickgrid/wiki)
-    * [Migration Guide to 2.x](/ghiscoding/angular-slickgrid/wiki/Migration-from-1.x-to-2.x)
+    * [Migration Guide to 2.x](/ghiscoding/Angular-Slickgrid/wiki/Migration-to-2.x)
     * [Migration Guide to 3.x](/ghiscoding/angular-slickgrid/wiki/Migration-to-3.x)
     * [Migration Guide to 4.x](/ghiscoding/angular-slickgrid/wiki/Migration-to-4.x)
     * [Migration Guide to 5.x](/ghiscoding/angular-slickgrid/wiki/Migration-to-5.x)
