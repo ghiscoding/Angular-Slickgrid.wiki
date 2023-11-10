@@ -22,7 +22,7 @@ For example
   }
 ```
 
-### With Cursor (not fully supported yet)
+### With Cursor `useCursor`
 Pagination with cursor, the query can have any of the 4 arguments:
 - `first`: integer representing how many rows of data to get from the start of dataset
 - `after`: pull data starting at `cursor` "x", where "x" is the last item `cursor`
@@ -30,11 +30,13 @@ Pagination with cursor, the query can have any of the 4 arguments:
 - `before`: pull data before a `cursor` "x", where "x" is the last item `cursor`
 
 For example
-```javascript
+```ts
   users (first:20, after:"YXJyYXljb25uZWN0aW9uOjM=") {
     totalCount
     pageInfo {
+      hasPreviousPage
       hasNextPage
+      startCursor
       endCursor
     }
     edges {
@@ -45,4 +47,31 @@ For example
       }
     }
   }
+```
+
+To retrieve subsequent data, the `pageInfo.endCursor` property should be used as part of the next query.
+eg: 
+```ts
+users (first:20, after:"${pageInfo.endCursor}")
+```
+
+or when navigating backwards
+```ts
+users (last:20, before:"${pageInfo.startCursor}")
+``` 
+
+When using the `paginationService`, this is handled by calling `setCursorPageInfo(pageInfo)`.
+
+Also note the difference in behaviour between `relay` style pagination as it affects the returned `pageInfo` object.
+eg
+```ts
+relay pagination - Infinte scrolling appending data
+  page1: {startCursor: A, endCursor: B }
+  page2: {startCursor: A, endCursor: C }
+  page3: {startCursor: A, endCursor: D }
+  
+non-relay pagination - Getting page chunks
+  page1: {startCursor: A, endCursor: B }
+  page2: {startCursor: B, endCursor: C }
+  page3: {startCursor: C, endCursor: D }
 ```
