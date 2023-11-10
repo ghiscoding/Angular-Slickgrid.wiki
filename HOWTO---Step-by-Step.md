@@ -222,7 +222,14 @@ module.exports = {
 You should also add `Angular-Slickgrid` and any dependency that Angular shows a CommonJS warning, add them as allowed CommonJS dependencies to your `angular.json` file to silence these warnings.
 ```json
 "options": {
-  "allowedCommonJsDependencies": ["angular-slickgrid", "autocompleter", "moment-mini", "dompurify"]
+  "allowedCommonJsDependencies": [
+    "autocompleter",
+    "dompurify",
+    "excel-builder-webpacker",
+    "flatpickr",
+    "slickgrid",
+    "stream"
+  ],
 }
 ```
 
@@ -247,12 +254,19 @@ This is no longer the case. Verify if you need this module and configure a polyf
       "stream": [ "./node_modules/stream-browserify" ]
     },
 ```
-3. Add `stream` to `allowedCommonJsDependencies` in `angular.json`:
+3. Add `stream` (and any other CJS deps) to `allowedCommonJsDependencies` in `angular.json`:
 ```
-  "options": {
-    "allowedCommonJsDependencies": [
-      "angular-slickgrid", "stream"
-    ],
+"options": {
+  "allowedCommonJsDependencies": [
+    "autocompleter",
+    "dompurify",
+    "excel-builder-webpacker",
+    "fetch-jsonp",
+    "flatpickr",
+    "slickgrid",
+    "stream"
+  ],
+],
 ```
 
 ... and that should cover it, now let's code!
