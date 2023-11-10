@@ -90,17 +90,17 @@ This is no longer the case. Verify if you need this module and configure a polyf
       "stream": [ "./node_modules/stream-browserify" ]
     },
 ```
-3. Add `stream` to `allowedCommonJsDependencies` in `angular.json`:
+3. Add `stream` (and any other CJS deps) to `allowedCommonJsDependencies` in your `angular.json` config:
 ```
-  "options": {
-    "allowedCommonJsDependencies": [
-      "assign-deep",
-      "autocompleter",
-      "dompurify",
-      "excel-builder-webpacker",
-      "flatpickr",
-      "jquery",
-      "moment-mini",
-      "stream"
-    ],
+"options": {
+  "allowedCommonJsDependencies": [
+    "autocompleter",
+    "dompurify",
+    "excel-builder-webpacker",
+    "fetch-jsonp",
+    "flatpickr",
+    "slickgrid",
+    "stream"
+  ],
+],
 ```
