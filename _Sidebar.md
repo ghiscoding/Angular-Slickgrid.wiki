@@ -23,8 +23,8 @@
     * [Cell Menu (Action Menu)](/ghiscoding/angular-slickgrid/wiki/Cell-Menu)
     * [Editors](/ghiscoding/angular-slickgrid/wiki/Editors)
       * [AutoComplete (jQueryUI - deprecated)](/ghiscoding/angular-slickgrid/wiki/AutoComplete-Editor)
-      * [Autocomplete-Editor-(Kraaden-lib)](/ghiscoding/angular-slickgrid/wiki/Autocomplete-Editor-(Kraaden-lib))
-      * [Date](/ghiscoding/angular-slickgrid/wiki/Date-Editor-(flatpickr))
+      * [new Autocomplete (Kraaden-lib)](/ghiscoding/angular-slickgrid/wiki/Autocomplete-Editor-(Kraaden-lib))
+      * [Date Picker (flatpickr)](/ghiscoding/angular-slickgrid/wiki/Date-Editor-(flatpickr))
       * [LongText (textarea)](/ghiscoding/angular-slickgrid/wiki/LongText-Editor-(textarea))
       * [Select Dropdown Editor (single/multiple)](/ghiscoding/angular-slickgrid/wiki/Select-Dropdown-Editor-(single,multiple))
     * Filters
