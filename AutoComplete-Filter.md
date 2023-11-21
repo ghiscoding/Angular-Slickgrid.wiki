@@ -1,3 +1,5 @@
+> **Note** Deprecated and probably removed, please use AutoComplete (Kraaden lib) instead
+
 #### Index
 - [Using `collection` or `collectionAsync`](#using-collection-or-collectionasync)
 - [Filter Options (`AutocompleteOption` interface)](#filter-options-autocompleteoption-interface)
