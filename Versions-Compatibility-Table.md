@@ -15,6 +15,7 @@ It's not on purpose and I believe the biggest reason is because Angular-Slickgri
 
 | Angular-Slickgrid | Slickgrid-Universal | Angular requirement | Migration Guide |
 |-----------------|---------------------| ----------------------| --------------- |
+|  6.6.0          | [3.6.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.6.0) | 16+ |
 |  6.5.1          | [3.5.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.5.1) | 16+ |
 |  6.4.0          | [3.4.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.4.2) | 16+ |
 |  6.3.1          | [3.3.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.3.2) | 16+ |
