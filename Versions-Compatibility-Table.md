@@ -33,7 +33,7 @@ It's not on purpose and I believe the biggest reason is because Angular-Slickgri
 |  4.2.7          | [1.3.7](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.3.7) | 13+ |
 |  4.1.4          | [1.2.6](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.2.6) | 13+ |
 |  4.0.0          | [1.1.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.1.1) | 13+ | [Migration Guide to v4.x](https://github.com/ghiscoding/angular-slickgrid/wiki/Migration-to-4.x) | 2021-12-11 |
-|  3.3.2          | [0.19.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v0.19.2) | 12+ | [Migration Guide to v3.x](https://github.com/ghiscoding/angular-slickgrid/wiki/Migration-to-3.x) | 2021-07-2 |
+|  3.3.2          | [0.19.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v0.19.2) | 12+ | [Migration Guide to v3.x](https://github.com/ghiscoding/angular-slickgrid/wiki/Migration-to-3.x) | 2021-07-02 |
 
 ### ngx-translate Compatibility
 
