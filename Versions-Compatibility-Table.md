@@ -13,14 +13,14 @@ Whenever you want to update your Angular-Slickgrid, you should also **always** u
 #### Why do Angular-Slickgrid and Slickgrid-Universal versions go hand in hand?
 It's not on purpose and I believe the biggest reason is because Angular-Slickgrid extends (`GridOption`) interface from Slickgrid-Universal and TypeScript seems to be detecting invalid types and throwing a bunch of errors when they're not updated on the same day, I never figured out a way to avoid these TypeScript errors.
 
-| Angular-Slickgrid | Slickgrid-Universal | Angular requirement | Migration Guide |
-|-----------------|---------------------| ----------------------| --------------- |
-|  6.6.2          | [3.6.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.6.0) | 16+ |
+| Angular-Slickgrid | Slickgrid-Universal | Angular requirement | Migration Guide | Release Date |
+|-----------------|---------------------| ----------------------| --------------- | -------------|
+|  6.6.2          | [3.6.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.6.0) | 16+ | | 
 |  6.5.1          | [3.5.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.5.1) | 16+ |
 |  6.4.0          | [3.4.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.4.2) | 16+ |
 |  6.3.1          | [3.3.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.3.2) | 16+ |
 |  6.1.0          | [3.1.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.1.0) | 16+ |
-|  6.0.1          | [3.0.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.0.1) | 16+ | [Migration Guide to v6.x](https://github.com/ghiscoding/angular-slickgrid/wiki/Migration-to-6.x) |
+|  6.0.1          | [3.0.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.0.1) | 16+ | [Migration Guide to v6.x] | 2023-07-01 |(https://github.com/ghiscoding/angular-slickgrid/wiki/Migration-to-6.x) |
 |  5.6.4          | [2.6.4](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.6.4) | 14+ |
 |  5.5.1          | [2.5.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.5.0) | 14+ |
 |  5.4.1          | [2.4.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.4.1) | 14+ |
@@ -28,12 +28,12 @@ It's not on purpose and I believe the biggest reason is because Angular-Slickgri
 |  5.2.2          | [2.2.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.2.2) | 14+ |
 |  5.1.3          | [2.1.3](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.1.3) | 14+ |
 |  5.1.1          | [2.1.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.1.1) | 14+ |
-|  5.0.2          | [2.0.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.0.0) | 14+ | [Migration Guide to v5.x](https://github.com/ghiscoding/angular-slickgrid/wiki/Migration-to-5.x) |
+|  5.0.2          | [2.0.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.0.0) | 14+ | [Migration Guide to v5.x](https://github.com/ghiscoding/angular-slickgrid/wiki/Migration-to-5.x) | 2022-10-17 |
 |  4.3.1          | [1.4.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.4.0) | 13+ | 
 |  4.2.7          | [1.3.7](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.3.7) | 13+ |
 |  4.1.4          | [1.2.6](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.2.6) | 13+ |
-|  4.0.0          | [1.1.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.1.1) | 13+ | [Migration Guide to v4.x](https://github.com/ghiscoding/angular-slickgrid/wiki/Migration-to-4.x) |
-|  3.3.2          | [0.19.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v0.19.2) | 12+ | [Migration Guide to v3.x](https://github.com/ghiscoding/angular-slickgrid/wiki/Migration-to-3.x) |
+|  4.0.0          | [1.1.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.1.1) | 13+ | [Migration Guide to v4.x](https://github.com/ghiscoding/angular-slickgrid/wiki/Migration-to-4.x) | 2021-12-11 |
+|  3.3.2          | [0.19.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v0.19.2) | 12+ | [Migration Guide to v3.x](https://github.com/ghiscoding/angular-slickgrid/wiki/Migration-to-3.x) | 2021-07-2 |
 
 ### ngx-translate Compatibility
 
