@@ -64,6 +64,9 @@ export interface GraphqlServiceOption extends BackendServiceOption {
   /** Column definitions, you can pass this instead of "columnIds" */
   columnDefinitions?: Column[];
 
+  /** Used for defining the operation name when building the GraphQL query */
+  operationName?: string;
+
   /** Use Pagination Cursor in the GraphQL Server. Note: previously named `isWithCursor */
   useCursor?: boolean;
 
