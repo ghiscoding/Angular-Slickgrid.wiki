@@ -44,13 +44,15 @@
     * [with Custom Locales](/ghiscoding/angular-slickgrid/wiki/Localization-with-Custom-Locales)
     * [with ngx-translate](/ghiscoding/angular-slickgrid/wiki/Localization)
        * [Component Sample](/ghiscoding/angular-slickgrid/wiki/Localization---Component-Sample)
+* Events
+    * [[Available Events]]
+    * [On Events](/ghiscoding/angular-slickgrid/wiki/Grid-&-DataView-Events)
 * Grid Functionalities
     * [Auto-Resize / Resizer Service](/ghiscoding/angular-slickgrid/wiki/Grid-Auto-Resize)
     * [Resize by Cell Content](/ghiscoding/angular-slickgrid/wiki/Resize-by-Cell-Content)
     * [Composite Editor](/ghiscoding/angular-slickgrid/wiki/Composite-Editor-Modal)
     * [Context Menu](/ghiscoding/angular-slickgrid/wiki/Context-Menu)
     * [Custom Tooltip](/ghiscoding/angular-slickgrid/wiki/Custom-Tooltip-(plugin))
-    * [On Events](/ghiscoding/angular-slickgrid/wiki/Grid-&-DataView-Events)
     * [Add/Delete/Update or Highlight item](/ghiscoding/angular-slickgrid/wiki/Add,-Update-or-Highlight-a-Datagrid-Item)
     * [Dynamically Change Row CSS Classes](/ghiscoding/angular-slickgrid/wiki/Dynamically-Add-CSS-Classes-to-Item-Rows)
     * [Excel Copy Buffer](/ghiscoding/angular-slickgrid/wiki/Excel-Copy-Buffer-Plugin)
