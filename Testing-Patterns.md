@@ -38,4 +38,37 @@ describe('Example 3 - Grid with Editors', () => {
 });
 ```
 
-### Angular-Testing-Library
+### Angular Testing Library
+
+As one of the currently trendy approaches to unit/dom testing your application for behavioral vs internal functionality, Tesing-Library and more specifically the Angular wrapper [Angular Testing Library](https://testing-library.com/docs/angular-testing-library/intro/) have emerged.
+
+These tests are typically based on either Jest or Vitest leveraging jsdom, hence a node environment. Slickgrid supports these cases with the `devMode` options.
+
+```typescript
+describe('Example 3 - Grid with Editors', () => {
+  it('should have exact Column Titles in the grid', async () => {
+    const fullTitles = ['Name','Owner','% Complete','Start','Finish','Effort Driven'];
+    await render(GridDemoComponent, {
+      imports: [
+        AppModule,
+        AngularSlickgridModule.forRoot({
+          autoResize: {
+            container: '#container',
+          },
+          devMode: {
+            containerClientWidth: 1000,  // fake the default container clientWidth since that's not available in jsdom
+            ownerNodeIndex: 0 // if no other dynamic stylesheets are created index 0 is fine to workaround an issue with lack of ownerNode
+          },
+        }),
+      ]
+    });
+
+    fullTitles.forEach(async (title) => {
+      const element = await screen.findByText(title);
+
+      expect(element).toHaveClass('slick-header-column');
+    });
+  });
+});
+```
+
