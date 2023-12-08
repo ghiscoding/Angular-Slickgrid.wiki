@@ -1,6 +1,6 @@
 ##### index
 - [E2E (Cypress)](#e2e-cypress)
-- [Angular-Testing-Library](#angular-testing-library)
+- [Angular-Testing-Library](#angular-testing-library) (or Jest)
 
 ---
 
@@ -40,9 +40,9 @@ describe('Example 3 - Grid with Editors', () => {
 
 ### Angular Testing Library
 
-As one of the currently trendy approaches to unit/dom testing your application for behavioral vs internal functionality, Tesing-Library and more specifically the Angular wrapper [Angular Testing Library](https://testing-library.com/docs/angular-testing-library/intro/) have emerged.
+As one of the currently trendy approaches to unit/dom testing your application for behavioral vs internal functionality, Testing-Library and more specifically the Angular wrapper [Angular Testing Library](https://testing-library.com/docs/angular-testing-library/intro/) have emerged.
 
-These tests are typically based on either Jest or Vitest leveraging jsdom, hence a node environment. Slickgrid supports these cases with the `devMode` options.
+These tests are typically based on either Jest or Vitest leveraging JSDOM, hence a node environment. Slickgrid supports these cases with the `devMode` grid option.
 
 ```typescript
 describe('Example 3 - Grid with Editors', () => {
