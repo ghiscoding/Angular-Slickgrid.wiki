@@ -19,6 +19,7 @@
     * [Column](/ghiscoding/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/models/column.interface.ts)
     * [Field Type](/ghiscoding/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/models/fieldType.enum.ts)
     * [Grid Options](/ghiscoding/angular-slickgrid/blob/master/src/app/modules/angular-slickgrid/models/gridOption.interface.ts)
+* [[Testing Patterns]]
 * Column Functionalities
     * [Cell Menu (Action Menu)](/ghiscoding/angular-slickgrid/wiki/Cell-Menu)
     * [Editors](/ghiscoding/angular-slickgrid/wiki/Editors)
