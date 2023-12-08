@@ -1,11 +1,13 @@
 ##### index
-- [E2E (Cypress/Playwright)](#e2e-cypressplaywright)
+- [E2E (Cypress)](#e2e-cypress)
 - [Angular-Testing-Library](#angular-testing-library)
 
 ---
 
-### E2E (Cypress/Playwright)
-The library is fully tested with Cypress, you can take a look at the [test/cypress/e2e](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/test/cypress/e2e) folder to see the full list of Angular-Slickgrid E2E tests that run with every PR. Below is a super small Cypress test
+### E2E (Cypress)
+The library is fully tested with Cypress, you can take a look at the [test/cypress/e2e](https://github.com/ghiscoding/Angular-Slickgrid/tree/master/test/cypress/e2e) folder to see the full list of Angular-Slickgrid E2E tests that run with every PR. You could also use other testing framework like Playwright.
+
+Below is a super small Cypress test
 
 ```ts
 describe('Example 3 - Grid with Editors', () => {
