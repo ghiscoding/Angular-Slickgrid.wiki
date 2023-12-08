@@ -1,5 +1,3 @@
-# Testing Angular-Slickgrid with Angular-Testing-Library
-
 As one of the currently trendy approaches to unit/dom testing your application for behavioral vs internal functionality, Tesing-Library and more specifically the Angular wrapper [Angular Testing Library](https://testing-library.com/docs/angular-testing-library/intro/) have emerged.
 
 These tests are typically based on either Jest or Vitest leveraging jsdom, hence a node environment. Slickgrid supports these cases with the `devMode` options.
