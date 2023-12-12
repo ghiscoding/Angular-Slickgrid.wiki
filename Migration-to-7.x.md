@@ -1,4 +1,4 @@
-## Merging SlickGrid into Slickgrid-Universal (dropping `6pac/slickgrid` dep)
+## Merging SlickGrid into `Slickgrid-Universal` (dropping `6pac/slickgrid` dep)
 ### The aim of this release is to be standalone, improve best practices & move towards CSP compliance while also making the project leaner. 
 
 There are a few changes, but it's for good reasons 😉 
