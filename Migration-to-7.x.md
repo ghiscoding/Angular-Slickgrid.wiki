@@ -23,6 +23,42 @@ With this new major version release, we can now say that the journey to moderniz
 **NOTE:** if you come from an earlier version, please make sure to follow each migration in their respected order (see Wiki index)
 
 ## Changes
+
+### Slickgrid-Universal
+If you use any of the Slickgrid-Universal extra dependencies then make sure to upgrade them as well to the new major `4.0.0` version so that they work with Angular-Slickgrid `7.0.0`
+
+```diff
+  "dependencies": {
+-   "@slickgrid-universal/excel-export": "^3.7.1",
++   "@slickgrid-universal/excel-export": "^4.0.0",
+-   "angular-slickgrid": "^6.6.0",
++   "angular-slickgrid": "^7.0.0",
+}
+```
+
+### `angular.json` config
+Since we moved all the code into the Slickgrid-Universal project and is now written in TypeScript, we can now say for certain that SlickGrid is no longer detected as CommonJS, we also no longer need SortableJS to be preloaded. So we can do the following changes to `angular.json` config
+
+```diff
+# angular.json
+{
+  "allowedCommonJsDependencies": [
+    "autocompleter",
+    "dompurify",
+    "excel-builder-webpacker",
+    "fetch-jsonp",
+    "flatpickr",
+-   "slickgrid",
+    "stream"
+  ],
+  // ...
+  "scripts": [
+    "node_modules/bootstrap/dist/js/bootstrap.min.js",
+-    "node_modules/sortablejs/Sortable.min.js"
+  ],
+  // ...
+```
+
 ### Distribution folder
 The `dist/commonjs` folder was renamed as `dist/cjs` to make it shorter and also to follow the new convention used in the JS world.
 - this should be transparent for most users
@@ -54,29 +90,6 @@ The `CompositeEditor` class got renamed to `SlickCompositeEditor`, so if you wer
 ```
 
 ### Deprecated code removed/renamed
-
-##### `angular.json` config file
-Since we moved all the code into the Slickgrid-Universal project and is now written in TypeScript, we can now say for certain that SlickGrid is no longer detected as CommonJS, we also no longer need SortableJS to be preloaded. So we can do the following changes to `angular.json` config
-
-```diff
-{
-  "allowedCommonJsDependencies": [
-    "autocompleter",
-    "dompurify",
-    "excel-builder-webpacker",
-    "fetch-jsonp",
-    "flatpickr",
--   "slickgrid",
-    "stream"
-  ],
-  // ...
-  "scripts": [
-    "node_modules/bootstrap/dist/js/bootstrap.min.js",
--    "node_modules/sortablejs/Sortable.min.js"
-  ],
-  // ...
-```
-
 ##### Column
 - `exportColumnWidth` was removed, just use `excelExportOptions` instead
 
