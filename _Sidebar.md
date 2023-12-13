@@ -62,9 +62,7 @@
     * [Export to File (CSV/Txt)](/ghiscoding/angular-slickgrid/wiki/Export-to-File)
     * [Grid State & Presets](/ghiscoding/angular-slickgrid/wiki/Grid-State-&-Preset)
     * [Grouping & Aggregators](/ghiscoding/angular-slickgrid/wiki/Grouping-&-Aggregators)
-    * [Row Colspan](/ghiscoding/angular-slickgrid/wiki/Row-Colspan)
     * [Row Detail](/ghiscoding/angular-slickgrid/wiki/Row-Detail)
-    * [Header Title Grouping](/ghiscoding/angular-slickgrid/wiki/Header-Title-Grouping)
     * SlickGrid Controls
       * [Column Picker](/ghiscoding/angular-slickgrid/wiki/Column-Picker)
       * [Grid Menu](/ghiscoding/angular-slickgrid/wiki/Grid-Menu)
