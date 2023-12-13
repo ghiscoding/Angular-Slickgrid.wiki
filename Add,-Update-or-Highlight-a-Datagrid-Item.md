@@ -1,5 +1,3 @@
-##### updated doc to `3.x` version
-
 #### index
 - CRUD Methods
   - [Add Item](#add-an-item-row)
