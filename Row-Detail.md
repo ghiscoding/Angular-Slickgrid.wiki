@@ -1,5 +1,3 @@
-##### updated doc to `4.x` version
-
 #### index
 - [Usage](#usage)
 - [Changing Addon Options Dynamically](#changing-addon-options-dynamically)
