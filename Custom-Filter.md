@@ -30,7 +30,7 @@ this.columnDefinitions = [
   { id: 'description', name: 'Description', field: 'description', type: FieldType.string,
     filterable: true, 
     filter: {
-       model: new CustomInputFilter() // create a new instance to make each Filter independent from each other
+       model: CustomInputFilter // create a new instance to make each Filter independent from each other
     }
   }
 ];
