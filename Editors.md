@@ -1,5 +1,3 @@
-##### updated doc to `3.x` version
-
 ### Index
 - [Inline Editors](#inline-editors)
   - [Demo with Float Editor & Dollar Formatter](#demo-with-float-editor-and-dollar-currency-formatter)
