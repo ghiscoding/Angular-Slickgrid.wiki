@@ -263,3 +263,7 @@ Lastly since we got rid of MomentJS and replaced Flatpickr, you can remove a few
   ],
 }
 ```
+
+### Smaller Size - Full ESM
+
+To compare size, you can take a look at BundlePhobia for previous [v1.4.0](https://bundlephobia.com/package/@slickgrid-universal/common@1.4.0) and [v5.0.0](https://bundlephobia.com/package/@slickgrid-universal/common@1.4.0) and you'll see that the gzip version went down by 17Kb (or 8.9%) and that's just for 1 dependency of the Slickgrid-Universal (there's a few more installed behind the scene). From that website you can also see that removing MomentJS & Flatpickr had a large impact.
