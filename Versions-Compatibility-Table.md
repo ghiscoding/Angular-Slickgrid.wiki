@@ -99,12 +99,7 @@ This is no longer the case. Verify if you need this module and configure a polyf
 ```
 "options": {
   "allowedCommonJsDependencies": [
-    "autocompleter",
-    "dompurify",
-    "excel-builder-webpacker",
     "fetch-jsonp",
-    "flatpickr",
-    "slickgrid",
     "stream"
   ],
 ],
