@@ -28,7 +28,7 @@ With this release, and after 7 years of development as a single developer (mysel
 #### Major Changes - Quick Summary
 - minimum requirements bump
   - Angular v18.0+
-  - Node v18.0+
+  - Node v18.19.1+
   - Bootstrap v5.0+ (or any other UI framework)
   - SASS v1.35+ (`dart-sass`)
   - migrated from Flatpickr to Vanilla-Calendar (visit [Vanilla-Calendar-Pro](https://vanilla-calendar.pro/) for demos and docs)
