@@ -15,32 +15,33 @@ It's not on purpose and I believe the biggest reason is because Angular-Slickgri
 
 | Angular-Slickgrid | Slickgrid-Universal | Angular requirement | Migration Guide | Release Date |
 |-----------------|---------------------| ----------------------| --------------- | -------------|
-|  7.7.0          | [4.7.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v4.7.0) | 17+ | 
-|  7.6.1          | [4.6.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v4.6.1) | 17+ | 
-|  7.5.0          | [4.5.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v4.5.0) | 17+ | 
-|  7.4.1          | [4.4.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v4.4.1) | 17+ | 
-|  7.3.0          | [4.3.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v4.3.0) | 17+ | | 
-|  7.2.0          | [4.2.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v4.2.0) | 17+ | | 
-|  7.1.0          | [4.1.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v4.1.0) | 17+ | | 
+|  8.0.0          | [5.0.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v5.0.1) | 18+ | [Migration Guide to v8.x](https://ghiscoding.gitbook.io/angular-slickgrid/migrations/migration-to-8.x) | 2024-05-22 |
+|  7.7.0          | [4.7.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v4.7.0) |  | 
+|  7.6.1          | [4.6.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v4.6.1) |  | 
+|  7.5.0          | [4.5.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v4.5.0) |  | 
+|  7.4.1          | [4.4.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v4.4.1) |  | 
+|  7.3.0          | [4.3.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v4.3.0) |  | | 
+|  7.2.0          | [4.2.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v4.2.0) |  | | 
+|  7.1.0          | [4.1.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v4.1.0) |  | | 
 |  7.0.3          | [4.0.3](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v4.0.3) | 17+ | [Migration Guide to v7.x](https://ghiscoding.gitbook.io/angular-slickgrid/migrations/migration-to-7.x) | 2023-12-15 |
-|  6.6.5          | [3.7.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.7.2) | 16+ | | 
-|  6.6.2          | [3.6.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.6.0) | 16+ | | 
-|  6.5.1          | [3.5.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.5.1) | 16+ |
-|  6.4.0          | [3.4.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.4.2) | 16+ |
-|  6.3.1          | [3.3.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.3.2) | 16+ |
-|  6.1.0          | [3.1.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.1.0) | 16+ |
+|  6.6.5          | [3.7.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.7.2) |  | | 
+|  6.6.2          | [3.6.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.6.0) |  | | 
+|  6.5.1          | [3.5.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.5.1) |  |
+|  6.4.0          | [3.4.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.4.2) |  |
+|  6.3.1          | [3.3.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.3.2) |  |
+|  6.1.0          | [3.1.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.1.0) |  |
 |  6.0.1          | [3.0.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v3.0.1) | 16+ | [Migration Guide to v6.x](https://github.com/ghiscoding/angular-slickgrid/wiki/Migration-to-6.x) | 2023-07-01 |
-|  5.6.4          | [2.6.4](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.6.4) | 14+ |
-|  5.5.1          | [2.5.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.5.0) | 14+ |
-|  5.4.1          | [2.4.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.4.1) | 14+ |
-|  5.3.0          | [2.3.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.3.0) | 14+ |
-|  5.2.2          | [2.2.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.2.2) | 14+ |
-|  5.1.3          | [2.1.3](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.1.3) | 14+ |
-|  5.1.1          | [2.1.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.1.1) | 14+ |
+|  5.6.4          | [2.6.4](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.6.4) |  |
+|  5.5.1          | [2.5.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.5.0) |  |
+|  5.4.1          | [2.4.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.4.1) |  |
+|  5.3.0          | [2.3.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.3.0) |  |
+|  5.2.2          | [2.2.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.2.2) |  |
+|  5.1.3          | [2.1.3](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.1.3) |  |
+|  5.1.1          | [2.1.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.1.1) |  |
 |  5.0.2          | [2.0.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v2.0.0) | 14+ | [Migration Guide to v5.x](https://github.com/ghiscoding/angular-slickgrid/wiki/Migration-to-5.x) | 2022-10-17 |
-|  4.3.1          | [1.4.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.4.0) | 13+ | 
-|  4.2.7          | [1.3.7](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.3.7) | 13+ |
-|  4.1.4          | [1.2.6](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.2.6) | 13+ |
+|  4.3.1          | [1.4.0](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.4.0) |  | 
+|  4.2.7          | [1.3.7](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.3.7) |  |
+|  4.1.4          | [1.2.6](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.2.6) |  |
 |  4.0.0          | [1.1.1](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v1.1.1) | 13+ | [Migration Guide to v4.x](https://github.com/ghiscoding/angular-slickgrid/wiki/Migration-to-4.x) | 2021-12-11 |
 |  3.3.2          | [0.19.2](https://github.com/ghiscoding/slickgrid-universal/releases/tag/v0.19.2) | 12+ | [Migration Guide to v3.x](https://github.com/ghiscoding/angular-slickgrid/wiki/Migration-to-3.x) | 2021-07-02 |
 
