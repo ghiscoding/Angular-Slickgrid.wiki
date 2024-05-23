@@ -49,7 +49,7 @@ If you use any of the Slickgrid-Universal extra dependencies then make sure to u
 ```diff
   "dependencies": {
 -   "@slickgrid-universal/excel-export": "^4.7.0",
-+   "@slickgrid-universal/excel-export": "^5.0.0",
++   "@slickgrid-universal/excel-export": "^5.0.1",
 -   "angular-slickgrid": "^7.7.0",
 +   "angular-slickgrid": "^8.0.0",
 }
