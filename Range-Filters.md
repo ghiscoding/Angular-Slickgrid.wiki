@@ -148,7 +148,7 @@ export class GridBasicComponent implement OnInit {
           model: Filters.dateRange,
 
           // override any of the Flatpickr options through "filterOptions"
-          editorOptions: { minDate: 'today' } as FlatpickrOption
+          filterOptions: { minDate: 'today' } as FlatpickrOption
         }
       },
     ];
