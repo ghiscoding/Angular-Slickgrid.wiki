@@ -131,8 +131,8 @@ The reason is because Angular-Slickgrid uses Custom Event for all its events and
 ```
 
 ```ts
-angularGridReady(event: CustomEvent) {
-  this.angularGrid = event.detail as AngularGridInstance;
+angularGridReady(event: CustomEvent<AngularGridInstance>) {
+  this.angularGrid = event.detail;
   this.gridObj = this.angularGrid.slickGrid;
 }
 ```
