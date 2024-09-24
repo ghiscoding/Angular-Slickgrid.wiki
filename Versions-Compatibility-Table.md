@@ -1,7 +1,7 @@
 ##### index
 - [Angular-Slickgrid & Slickgrid-Universal compatibility](#angular-slickgrid-and-slickgrid-universal)
 - [ngx-translate compatibility](#ngx-translate-compatibility)
-- [Build Warnings (Angular >=8.x)](#build-warnings-angular-8)
+- [ngcc Build Warnings (Angular >=8.0 && <16.0)](#ngcc-build-warnings-angular-80--160)
 - [Angular >=12.x with WebPack 5 polyfill error](#angular-12-with-webpack-5---how-to-fix-polyfill-error)
 
 ---
