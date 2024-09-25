@@ -97,22 +97,24 @@ This is no longer the case. Verify if you need this module and configure a polyf
 #### Steps to fix it
 1. `npm install stream-browserify`
 2. Add a path mapping in `tsconfig.json`:
-```
+```ts
 {
   ...
   "compilerOptions": {
     "paths": {
       "stream": [ "./node_modules/stream-browserify" ]
     },
+  }
+}
 ```
 3. Add `stream` (and any other CJS deps) to `allowedCommonJsDependencies` in your `angular.json` config:
-```
+```ts
 "options": {
   "allowedCommonJsDependencies": [
     "fetch-jsonp",
     "stream"
   ],
-],
+},
 ```
 
 #### `strictTemplates` error
