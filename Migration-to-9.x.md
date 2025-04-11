@@ -16,7 +16,7 @@ This new release is focused around 2 things, we now ship ESM-only builds (in oth
 
 ### Removed @deprecated code
 
-`colspanCallback` was deprecated and removed, please use the `globalItemMetadataProvider` instead
+1. `colspanCallback` was deprecated and removed, please use the `globalItemMetadataProvider` instead
 
 ```diff
 gridOptions = {
@@ -26,6 +26,16 @@ gridOptions = {
 +     getRowMetadata: this.renderDifferentColspan.bind(this) 
 +   }
 + }
+}
+```
+
+2. `groupingService` from `AngularGridInstance` was deprecate and removed, but I would be very surprised if anyone used it. Simply use `headerGroupingService` instead.
+
+```diff
+function angularGridReady(angularGrid: AngularGridInstance) {
+  this.angularGrid = angularGrid;
+-  angularGrid.groupingService.renderPreHeaderRowGroupingTitles();
++  angularGrid.headerGroupingService.renderPreHeaderRowGroupingTitles();
 }
 ```
 
