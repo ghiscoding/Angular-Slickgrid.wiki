@@ -164,3 +164,4 @@ columns = [{
 + type: 'number',
 }];
 ```
+> Note that migrating from `FieldType` to string types was already doable since couple years already 
