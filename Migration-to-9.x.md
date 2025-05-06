@@ -7,7 +7,7 @@ I also decided to align all SlickGrid examples in all frameworks and Angular-Sli
 #### Major Changes - Quick Summary
 - minimum requirements bump
   - Angular v19+
-  - Node v20.0+
+  - Node v20+
 - upgrade Vanilla-Calendar-Pro to v3 with [flat config](#date-editorfilter-flat-config)
 - [shorter attribute names](#shorter-attribute-names)
 - now using `clipboard` API, used in ExcelCopyBuffer/ContextMenu/CellCopy, which might requires end user permissions
